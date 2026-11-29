@@ -1,10 +1,10 @@
-Run 2026-11-29 15:07 took 1300s; 825 matches, 4 new this run
+Run 2026-11-29 23:51 took 1198s; 810 matches, 7 new this run
   AQR: 2 jobs
   Acko: 8 jobs
   Adobe: 4 jobs
   Agoda: 0 jobs
   Airbnb: 0 jobs
-  Amazon: 348 jobs
+  Amazon: 346 jobs
   American Express: 2 jobs
   Apple: 7 jobs
   Arcesium: 7 jobs
@@ -29,14 +29,14 @@ Run 2026-11-29 15:07 took 1300s; 825 matches, 4 new this run
   Fi Money: 0 jobs
   Fidelity: 1 jobs
   Freshworks: 0 jobs
-  Goldman Sachs: 34 jobs
+  Goldman Sachs: 33 jobs
   Google: 31 jobs
   Groww: 0 jobs
-  HSBC: 11 jobs
+  HSBC: 7 jobs
   InMobi: 6 jobs
   Intel: 0 jobs
-  Intuit: 2 jobs
-  Invesco: 8 jobs
+  Intuit: 3 jobs
+  Invesco: 3 jobs
   JPMorgan Chase: 51 jobs
   Jupiter: 2 jobs
   Juspay: 9 jobs
@@ -44,7 +44,7 @@ Run 2026-11-29 15:07 took 1300s; 825 matches, 4 new this run
   Lenskart: 2 jobs
   Licious: 1 jobs
   LinkedIn: 0 jobs
-  Lowe's: 5 jobs
+  Lowe's: 4 jobs
   Mastercard: 0 jobs
   Meesho: 16 jobs
   Microsoft: 6 jobs
@@ -54,7 +54,7 @@ Run 2026-11-29 15:07 took 1300s; 825 matches, 4 new this run
   Nasdaq: 4 jobs
   Navi: 20 jobs
   Nike: 0 jobs
-  Northern Trust: 10 jobs
+  Northern Trust: 4 jobs
   Novartis: 6 jobs
   Nvidia: 0 jobs
   Okta: 6 jobs
@@ -68,7 +68,7 @@ Run 2026-11-29 15:07 took 1300s; 825 matches, 4 new this run
   Razorpay: 7 jobs
   Rippling: 10 jobs
   SS&C: 1 jobs
-  Salesforce: 2 jobs
+  Salesforce: 5 jobs
   Samsung: 0 jobs
   ServiceNow: 4 jobs
   ShareChat: 0 jobs
@@ -78,7 +78,7 @@ Run 2026-11-29 15:07 took 1300s; 825 matches, 4 new this run
   Sprinklr: 0 jobs
   Squarepoint: 0 jobs
   Standard Chartered: 13 jobs
-  State Street: 12 jobs
+  State Street: 13 jobs
   Stripe: 7 jobs
   Swiggy: 6 jobs
   Target: 4 jobs
@@ -87,7 +87,7 @@ Run 2026-11-29 15:07 took 1300s; 825 matches, 4 new this run
   Unacademy: 0 jobs
   Urban Company: 0 jobs
   Visa: 7 jobs
-  Wells Fargo: 3 jobs
+  Wells Fargo: 1 jobs
   Whatfix: 0 jobs
   Workday: 0 jobs
   WorldQuant: 0 jobs
