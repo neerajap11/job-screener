@@ -1,4 +1,4 @@
-Run 2026-11-28 23:31 took 1407s; 802 matches, 0 new this run
+Run 2026-11-29 05:02 took 1266s; 822 matches, 0 new this run
   AQR: 2 jobs
   Acko: 8 jobs
   Adobe: 4 jobs
@@ -52,7 +52,7 @@ Run 2026-11-28 23:31 took 1407s; 802 matches, 0 new this run
   Mindtickle: 1 jobs
   Morgan Stanley: 1 jobs
   Nasdaq: 4 jobs
-  Navi: 0 jobs  ERROR ValueError: no JSON from https://thapi.azurewebsites.net/api/token/noauth: 'Service Unavailable due to planned maintenance'
+  Navi: 20 jobs
   Nike: 0 jobs
   Northern Trust: 10 jobs
   Novartis: 6 jobs
@@ -77,15 +77,15 @@ Run 2026-11-28 23:31 took 1407s; 802 matches, 0 new this run
   Snowflake: 0 jobs
   Sprinklr: 0 jobs
   Squarepoint: 0 jobs
-  Standard Chartered: 10 jobs
+  Standard Chartered: 11 jobs
   State Street: 12 jobs
   Stripe: 7 jobs
   Swiggy: 6 jobs
   Target: 4 jobs
-  Tesco: 12 jobs
+  Tesco: 11 jobs
   Twilio: 0 jobs
   Unacademy: 0 jobs
-  Urban Company: 0 jobs  ERROR KeyError: 'jobs'
+  Urban Company: 0 jobs
   Visa: 7 jobs
   Wells Fargo: 3 jobs
   Whatfix: 0 jobs
