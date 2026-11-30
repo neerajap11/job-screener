@@ -99,7 +99,7 @@
   "first_seen": "2026-10-30",
   "years": null,
   "title": "Product Owner",
-  "last_seen": "2026-11-04"
+  "last_seen": "2026-11-30"
  },
  "Barclays:/job/Bengaluru-Maruthi-Onyx---TESCO-TSA/Business-Analyst_JR-0000137253-1": {
   "first_seen": "2026-10-30",
@@ -4569,7 +4569,7 @@
   "first_seen": "2026-11-02",
   "years": null,
   "title": "Business Risk Project Management Office",
-  "last_seen": "2026-11-25"
+  "last_seen": "2026-11-30"
  },
  "HSBC:563774612467863": {
   "first_seen": "2026-11-02",
@@ -5745,7 +5745,7 @@
   "first_seen": "2026-11-03",
   "years": 2,
   "title": "Senior CIBLO CRE Middle Office - Loan IQ, Risk management",
-  "last_seen": "2026-11-26"
+  "last_seen": "2026-11-30"
  },
  "Wells Fargo:/job/Hyderabad-India/CIBLO-CRE-Middle-Office_R-582208": {
   "first_seen": "2026-11-03",
@@ -5757,7 +5757,7 @@
   "first_seen": "2026-11-03",
   "years": 4,
   "title": "Senior Product Specialist - Analytics Services PD",
-  "last_seen": "2026-11-04"
+  "last_seen": "2026-11-30"
  },
  "Oracle:347675": {
   "first_seen": "2026-11-03",
@@ -5895,7 +5895,7 @@
   "first_seen": "2026-11-04",
   "years": 4,
   "title": "Senior Process Associate, PTP",
-  "last_seen": "2026-11-29"
+  "last_seen": "2026-11-30"
  },
  "FactSet:/job/Hyderabad-IND/Associate-Product-Manager_R33156": {
   "first_seen": "2026-11-04",
@@ -7215,13 +7215,13 @@
   "first_seen": "2026-11-12",
   "years": 4,
   "title": "Senior Risk Analytics Consultant",
-  "last_seen": "2026-11-13"
+  "last_seen": "2026-11-30"
  },
  "Wells Fargo:/job/Bengaluru-India/Business-Execution-Associate_R-566649": {
   "first_seen": "2026-11-12",
   "years": null,
   "title": "Business Execution Associate",
-  "last_seen": "2026-11-25"
+  "last_seen": "2026-11-30"
  },
  "JPMorgan Chase:210784840": {
   "first_seen": "2026-11-12",
@@ -7233,7 +7233,7 @@
   "first_seen": "2026-11-13",
   "years": null,
   "title": "Product Owner Risk Analytics",
-  "last_seen": "2026-11-29"
+  "last_seen": "2026-11-30"
  },
  "Salesforce:/job/India---Hyderabad/Technical-Business-Analyst--Product---Pricing-Operations_JR366420": {
   "first_seen": "2026-11-13",
@@ -8397,7 +8397,7 @@
   "first_seen": "2026-11-20",
   "years": null,
   "title": "CIB Lending Operations Administration Associate-P1",
-  "last_seen": "2026-11-27"
+  "last_seen": "2026-11-30"
  },
  "Standard Chartered:65824": {
   "first_seen": "2026-11-20",
@@ -8739,7 +8739,7 @@
   "first_seen": "2026-11-23",
   "years": null,
   "title": "Associate Consultant, Capital Markets Operations",
-  "last_seen": "2026-11-29"
+  "last_seen": "2026-11-30"
  },
  "Invesco:/job/Hyderabad-Telangana/Associate-Analyst--Delivery-Strategy-Services_R-16133": {
   "first_seen": "2026-11-23",
@@ -8793,7 +8793,7 @@
   "first_seen": "2026-11-23",
   "years": null,
   "title": "Risk Manager, Tech TPRM",
-  "last_seen": "2026-11-29"
+  "last_seen": "2026-11-30"
  },
  "Amazon:10611254": {
   "first_seen": "2026-11-23",
@@ -8955,7 +8955,7 @@
   "first_seen": "2026-11-24",
   "years": null,
   "title": "Senior Business Analyst - Markets and Securities Services",
-  "last_seen": "2026-11-29"
+  "last_seen": "2026-11-30"
  },
  "HSBC:563774612318750": {
   "first_seen": "2026-11-24",
@@ -9801,6 +9801,150 @@
   "first_seen": "2026-11-30",
   "years": 3,
   "title": "Manager II, Risk Mining, Account Integrity",
+  "last_seen": "2026-11-30"
+ },
+ "Target:/job/BangaloreIndia/Lead-Specialist-CRE-Corp-Ops_R0000482297": {
+  "first_seen": "2026-11-30",
+  "years": 3,
+  "title": "Lead Specialist CRE Corp Ops",
+  "last_seen": "2026-11-30"
+ },
+ "Wells Fargo:/job/Bengaluru-India/Senior-Product-Manager_R-583209-1": {
+  "first_seen": "2026-11-30",
+  "years": 4,
+  "title": "Senior Product Manager",
+  "last_seen": "2026-11-30"
+ },
+ "Wells Fargo:/job/Hyderabad-India/Risk-Analytics-Manager--Home-Lending-Portfolio-Credit-Organization_R-588482-1": {
+  "first_seen": "2026-11-30",
+  "years": 2,
+  "title": "Risk Analytics Manager -Home Lending Portfolio Credit Organization",
+  "last_seen": "2026-11-30"
+ },
+ "Morgan Stanley:/job/Bengaluru-India/Institutional-Equity-Division----Associate--Investor-Services--Bangalore-_JR047153": {
+  "first_seen": "2026-11-30",
+  "years": null,
+  "title": "Institutional Equity Division  - Associate, Investor Services (Bangalore)",
+  "last_seen": "2026-11-30"
+ },
+ "Visa:/job/IN---Bengaluru-India/Senior-Product-Manager--Cyber-Product-Management_REF085004W": {
+  "first_seen": "2026-11-30",
+  "years": null,
+  "title": "Senior Product Manager, Cyber Product Management",
+  "last_seen": "2026-11-30"
+ },
+ "Lowe's:/job/Bengaluru/Sr-Product-Manager_JR-02678439": {
+  "first_seen": "2026-11-30",
+  "years": 3,
+  "title": "Sr Product Manager",
+  "last_seen": "2026-11-30"
+ },
+ "State Street:/job/Bangalore-India/Exchange-Trade-Funds-Operations--Associate-2_R-797574-1": {
+  "first_seen": "2026-11-30",
+  "years": null,
+  "title": "Exchange Trade Funds Operations, Associate 2",
+  "last_seen": "2026-11-30"
+ },
+ "Northern Trust:/job/Bangalore-India/Associate-Consultant--Sec-Fin_R164063-1": {
+  "first_seen": "2026-11-30",
+  "years": 4,
+  "title": "Associate Consultant, Sec Fin",
+  "last_seen": "2026-11-30"
+ },
+ "Arcesium:5309047007": {
+  "first_seen": "2026-11-30",
+  "years": 4,
+  "title": "Senior Analyst / Manager - Project Management, CPD",
+  "last_seen": "2026-11-30"
+ },
+ "Razorpay:4757682005": {
+  "first_seen": "2026-11-30",
+  "years": 4,
+  "title": "Senior Associate, New Initiatives Sales",
+  "last_seen": "2026-11-30"
+ },
+ "CRED:69a07ab2-3bf1-4b67-9e90-07bd0b47ae2d": {
+  "first_seen": "2026-11-30",
+  "years": 5,
+  "title": "collections strategy",
+  "last_seen": "2026-11-30"
+ },
+ "PhonePe:1000000000007021": {
+  "first_seen": "2026-11-30",
+  "years": 2,
+  "title": "Business Analyst (2 to 4 Years) - Merchant",
+  "last_seen": "2026-11-30"
+ },
+ "JPMorgan Chase:210792923": {
+  "first_seen": "2026-11-30",
+  "years": 3,
+  "title": "Valuation Controller - Associate",
+  "last_seen": "2026-11-30"
+ },
+ "JPMorgan Chase:210808654": {
+  "first_seen": "2026-11-30",
+  "years": null,
+  "title": "Applied AI ML Senior Associate",
+  "last_seen": "2026-11-30"
+ },
+ "American Express:26016614": {
+  "first_seen": "2026-11-30",
+  "years": 1,
+  "title": "Manager-Digital Product Management",
+  "last_seen": "2026-11-30"
+ },
+ "HSBC:563774612708616": {
+  "first_seen": "2026-11-30",
+  "years": null,
+  "title": "Manager - Business Analyst Tax",
+  "last_seen": "2026-11-30"
+ },
+ "Standard Chartered:65810": {
+  "first_seen": "2026-11-30",
+  "years": null,
+  "title": "Product Owner, SME Banking Digital",
+  "last_seen": "2026-11-30"
+ },
+ "Amazon:10616235": {
+  "first_seen": "2026-11-30",
+  "years": 3,
+  "title": "Business Analyst II, SPTO Tools, Systems and Automation",
+  "last_seen": "2026-11-30"
+ },
+ "Amazon:10615860": {
+  "first_seen": "2026-11-30",
+  "years": null,
+  "title": "Campaign Sourcing Project Manager, Global Shared Services - Prime Video",
+  "last_seen": "2026-11-30"
+ },
+ "Amazon:10615153": {
+  "first_seen": "2026-11-30",
+  "years": 2,
+  "title": "Program Management, ReCommerce",
+  "last_seen": "2026-11-30"
+ },
+ "Amazon:10616259": {
+  "first_seen": "2026-11-30",
+  "years": null,
+  "title": "Sales Associate, In Stock Management",
+  "last_seen": "2026-11-30"
+ },
+ "Amazon:10615158": {
+  "first_seen": "2026-11-30",
+  "years": 2,
+  "title": "GTM Strategy Manager, Display Ads, Amazon Ads",
+  "last_seen": "2026-11-30"
+ },
+ "Google:115736691280356038": {
+  "first_seen": "2026-11-30",
+  "years": null,
+  "title": "Technical Program Manager Iii Aiml",
+  "last_seen": "2026-11-30"
+ },
+ "Tesco:221381": {
+  "first_seen": "2026-11-30",
+  "years": 3,
+  "title": "Senior Associate-Fulfilment Planner",
   "last_seen": "2026-11-30"
  }
 }

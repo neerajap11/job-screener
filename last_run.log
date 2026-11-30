@@ -1,22 +1,22 @@
-Run 2026-11-30 05:34 took 1234s; 804 matches, 3 new this run
+Run 2026-11-30 12:45 took 1407s; 828 matches, 24 new this run
   AQR: 2 jobs
   Acko: 8 jobs
-  Adobe: 4 jobs
+  Adobe: 3 jobs
   Agoda: 0 jobs
   Airbnb: 0 jobs
   Amazon: 347 jobs
-  American Express: 2 jobs
+  American Express: 3 jobs
   Apple: 7 jobs
-  Arcesium: 7 jobs
+  Arcesium: 8 jobs
   Atlan: 0 jobs
   Atlassian: 1 jobs
   Autodesk: 0 jobs
-  Barclays: 0 jobs
+  Barclays: 1 jobs
   BlackRock: 1 jobs
   Bosch: 38 jobs
   Broadridge: 0 jobs
   BrowserStack: 0 jobs
-  CRED: 2 jobs
+  CRED: 3 jobs
   Cars24: 8 jobs
   Cashfree: 7 jobs
   Cisco: 14 jobs
@@ -25,19 +25,19 @@ Run 2026-11-30 05:34 took 1234s; 804 matches, 3 new this run
   Databricks: 2 jobs
   Deutsche Bank: 2 jobs
   Expedia: 0 jobs
-  FactSet: 2 jobs
+  FactSet: 3 jobs
   Fi Money: 0 jobs
   Fidelity: 1 jobs
   Freshworks: 0 jobs
   Goldman Sachs: 33 jobs
-  Google: 31 jobs
+  Google: 29 jobs
   Groww: 0 jobs
-  HSBC: 7 jobs
+  HSBC: 10 jobs
   InMobi: 6 jobs
   Intel: 0 jobs
   Intuit: 3 jobs
-  Invesco: 3 jobs
-  JPMorgan Chase: 45 jobs
+  Invesco: 4 jobs
+  JPMorgan Chase: 47 jobs
   Jupiter: 2 jobs
   Juspay: 9 jobs
   Lendingkart: 0 jobs
@@ -50,11 +50,11 @@ Run 2026-11-30 05:34 took 1234s; 804 matches, 3 new this run
   Microsoft: 6 jobs
   Millennium: 0 jobs
   Mindtickle: 1 jobs
-  Morgan Stanley: 1 jobs
+  Morgan Stanley: 2 jobs
   Nasdaq: 4 jobs
   Navi: 20 jobs
   Nike: 0 jobs
-  Northern Trust: 4 jobs
+  Northern Trust: 6 jobs
   Novartis: 6 jobs
   Nvidia: 0 jobs
   Okta: 6 jobs
@@ -62,13 +62,13 @@ Run 2026-11-30 05:34 took 1234s; 804 matches, 3 new this run
   PayPal: 1 jobs
   Paytm: 19 jobs
   Philips: 4 jobs
-  PhonePe: 23 jobs
+  PhonePe: 24 jobs
   Postman: 0 jobs
   Qualcomm: 12 jobs
   Razorpay: 7 jobs
   Rippling: 10 jobs
   SS&C: 1 jobs
-  Salesforce: 4 jobs
+  Salesforce: 3 jobs
   Samsung: 0 jobs
   ServiceNow: 4 jobs
   ShareChat: 0 jobs
@@ -77,17 +77,17 @@ Run 2026-11-30 05:34 took 1234s; 804 matches, 3 new this run
   Snowflake: 0 jobs
   Sprinklr: 0 jobs
   Squarepoint: 0 jobs
-  Standard Chartered: 11 jobs
-  State Street: 13 jobs
+  Standard Chartered: 13 jobs
+  State Street: 14 jobs
   Stripe: 7 jobs
   Swiggy: 6 jobs
-  Target: 5 jobs
-  Tesco: 11 jobs
+  Target: 6 jobs
+  Tesco: 12 jobs
   Twilio: 0 jobs
   Unacademy: 0 jobs
   Urban Company: 0 jobs
-  Visa: 7 jobs
-  Wells Fargo: 1 jobs
+  Visa: 8 jobs
+  Wells Fargo: 7 jobs
   Whatfix: 0 jobs
   Workday: 0 jobs
   WorldQuant: 0 jobs
