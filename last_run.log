@@ -1,10 +1,10 @@
-Run 2026-11-30 12:45 took 1407s; 828 matches, 24 new this run
+Run 2026-11-30 18:12 took 1362s; 830 matches, 6 new this run
   AQR: 2 jobs
   Acko: 8 jobs
   Adobe: 3 jobs
   Agoda: 0 jobs
   Airbnb: 0 jobs
-  Amazon: 347 jobs
+  Amazon: 344 jobs
   American Express: 3 jobs
   Apple: 7 jobs
   Arcesium: 8 jobs
@@ -19,7 +19,7 @@ Run 2026-11-30 12:45 took 1407s; 828 matches, 24 new this run
   CRED: 3 jobs
   Cars24: 8 jobs
   Cashfree: 7 jobs
-  Cisco: 14 jobs
+  Cisco: 13 jobs
   Citi: 1 jobs
   D. E. Shaw: 8 jobs
   Databricks: 2 jobs
@@ -29,10 +29,10 @@ Run 2026-11-30 12:45 took 1407s; 828 matches, 24 new this run
   Fi Money: 0 jobs
   Fidelity: 1 jobs
   Freshworks: 0 jobs
-  Goldman Sachs: 33 jobs
+  Goldman Sachs: 32 jobs
   Google: 29 jobs
   Groww: 0 jobs
-  HSBC: 10 jobs
+  HSBC: 12 jobs
   InMobi: 6 jobs
   Intel: 0 jobs
   Intuit: 3 jobs
@@ -61,11 +61,11 @@ Run 2026-11-30 12:45 took 1407s; 828 matches, 24 new this run
   Oracle: 5 jobs
   PayPal: 1 jobs
   Paytm: 19 jobs
-  Philips: 4 jobs
+  Philips: 5 jobs
   PhonePe: 24 jobs
   Postman: 0 jobs
   Qualcomm: 12 jobs
-  Razorpay: 7 jobs
+  Razorpay: 8 jobs
   Rippling: 10 jobs
   SS&C: 1 jobs
   Salesforce: 3 jobs
@@ -77,17 +77,17 @@ Run 2026-11-30 12:45 took 1407s; 828 matches, 24 new this run
   Snowflake: 0 jobs
   Sprinklr: 0 jobs
   Squarepoint: 0 jobs
-  Standard Chartered: 13 jobs
+  Standard Chartered: 12 jobs
   State Street: 14 jobs
   Stripe: 7 jobs
   Swiggy: 6 jobs
   Target: 6 jobs
-  Tesco: 12 jobs
+  Tesco: 14 jobs
   Twilio: 0 jobs
   Unacademy: 0 jobs
   Urban Company: 0 jobs
   Visa: 8 jobs
-  Wells Fargo: 7 jobs
+  Wells Fargo: 10 jobs
   Whatfix: 0 jobs
   Workday: 0 jobs
   WorldQuant: 0 jobs
