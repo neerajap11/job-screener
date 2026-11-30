@@ -22,16 +22,6 @@
   },
   {
    "company": "Salesforce",
-   "id": "Salesforce:/job/India---Hyderabad/Technical-Business-Analyst--Product---Pricing-Operations_JR366420",
-   "title": "Technical Business Analyst, Product & Pricing Operations",
-   "location": "India - Hyderabad",
-   "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Technical-Business-Analyst--Product---Pricing-Operations_JR366420",
-   "posted": "2026-11-13",
-   "closes": "",
-   "years": 1
-  },
-  {
-   "company": "Salesforce",
    "id": "Salesforce:/job/India---Hyderabad/Salesforce-Project-Manager_JR354366",
    "title": "Salesforce Project Manager",
    "location": "India - Hyderabad, India - Bangalore, India - Pune, India - Gurgaon",
@@ -89,6 +79,16 @@
    "posted": "2026-11-25",
    "closes": "",
    "years": null
+  },
+  {
+   "company": "Target",
+   "id": "Target:/job/BangaloreIndia/Sr-Procurement-Ops-Professnl_R0000480084",
+   "title": "Sr Procurement Ops Professnl",
+   "location": "Bangalore,India",
+   "url": "https://target.wd5.myworkdayjobs.com/targetcareers/job/BangaloreIndia/Sr-Procurement-Ops-Professnl_R0000480084",
+   "posted": "2026-11-30",
+   "closes": "2026-12-02",
+   "years": 6
   },
   {
    "company": "Target",
@@ -657,7 +657,7 @@
    "location": "Bangalore, India",
    "url": "https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Bangalore-India/NTAM-Invest-Ops-Blr-Sr-Analyst_R163499-1",
    "posted": "2026-11-18",
-   "closes": "2026-12-05",
+   "closes": "2026-12-12",
    "years": 2
   },
   {
@@ -942,20 +942,20 @@
   },
   {
    "company": "InMobi",
-   "id": "InMobi:7995193",
+   "id": "InMobi:8138503",
    "title": "Senior Associate - Deal Desk",
    "location": "Bangalore",
-   "url": "https://job-boards.greenhouse.io/inmobi/jobs/7995193",
+   "url": "https://job-boards.greenhouse.io/inmobi/jobs/8138503",
    "posted": "2026-08-18",
    "closes": "",
    "years": null
   },
   {
    "company": "InMobi",
-   "id": "InMobi:8138503",
+   "id": "InMobi:7995193",
    "title": "Senior Associate - Deal Desk",
    "location": "Bangalore",
-   "url": "https://job-boards.greenhouse.io/inmobi/jobs/8138503",
+   "url": "https://job-boards.greenhouse.io/inmobi/jobs/7995193",
    "posted": "2026-08-18",
    "closes": "",
    "years": null
@@ -2152,6 +2152,16 @@
   },
   {
    "company": "JPMorgan Chase",
+   "id": "JPMorgan Chase:210809769",
+   "title": "Senior Product Associate - Digital Account Opening",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809769",
+   "posted": "2026-11-30",
+   "closes": "",
+   "years": 3
+  },
+  {
+   "company": "JPMorgan Chase",
    "id": "JPMorgan Chase:210784365",
    "title": "Alternative Fund Services - Private Fund Services - Fund Accounting - Analyst/Associate - Bangalore",
    "location": "Bengaluru, Karnataka, India, Hyderabad, Telangana, India",
@@ -2169,26 +2179,6 @@
    "posted": "2026-11-23",
    "closes": "",
    "years": 6
-  },
-  {
-   "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210811097",
-   "title": "Applied AI AM Associate",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811097",
-   "posted": "2026-11-26",
-   "closes": "",
-   "years": 3
-  },
-  {
-   "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210811553",
-   "title": "Valuation Controller-Associate",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811553",
-   "posted": "2026-11-26",
-   "closes": "",
-   "years": 3
   },
   {
    "company": "JPMorgan Chase",
@@ -2252,6 +2242,26 @@
   },
   {
    "company": "JPMorgan Chase",
+   "id": "JPMorgan Chase:210811097",
+   "title": "Applied AI AM Associate",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811097",
+   "posted": "2026-11-26",
+   "closes": "",
+   "years": 3
+  },
+  {
+   "company": "JPMorgan Chase",
+   "id": "JPMorgan Chase:210811553",
+   "title": "Valuation Controller-Associate",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811553",
+   "posted": "2026-11-26",
+   "closes": "",
+   "years": 3
+  },
+  {
+   "company": "JPMorgan Chase",
    "id": "JPMorgan Chase:210811537",
    "title": "AI/ML Senior Associate-Transformation",
    "location": "Bengaluru, Karnataka, India",
@@ -2292,10 +2302,10 @@
   },
   {
    "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210803766",
-   "title": "Applied AI ML Lead RISK MODELING",
+   "id": "JPMorgan Chase:210807860",
+   "title": "Fund Services Associate",
    "location": "Bengaluru, Karnataka, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803766",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807860",
    "posted": "2026-11-17",
    "closes": "",
    "years": 8
@@ -2332,16 +2342,6 @@
   },
   {
    "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210808650",
-   "title": "Tech Risk and Controls Senior Associate",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808650",
-   "posted": "2026-11-20",
-   "closes": "",
-   "years": 3
-  },
-  {
-   "company": "JPMorgan Chase",
    "id": "JPMorgan Chase:210799593",
    "title": "Associate - Analytics Solutions",
    "location": "Bengaluru, Karnataka, India",
@@ -2362,23 +2362,13 @@
   },
   {
    "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210803295",
-   "title": "Data Owner - Senior Associate -Business Banking",
-   "location": "Hyderabad, Telangana, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803295",
-   "posted": "2026-10-27",
+   "id": "JPMorgan Chase:210807816",
+   "title": "Billing Ops Payment Lifecycle Associate",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807816",
+   "posted": "2026-11-10",
    "closes": "",
-   "years": 8
-  },
-  {
-   "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210803765",
-   "title": "Valuation Controller-Associate",
-   "location": "Bengaluru, Karnataka, India, Mumbai, Maharashtra, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210803765",
-   "posted": "2026-11-02",
-   "closes": "",
-   "years": 3
+   "years": null
   },
   {
    "company": "JPMorgan Chase",
@@ -2522,16 +2512,6 @@
   },
   {
    "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210801656",
-   "title": "Data Governance Associate",
-   "location": "Hyderabad, Telangana, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801656",
-   "posted": "2026-10-28",
-   "closes": "",
-   "years": 5
-  },
-  {
-   "company": "JPMorgan Chase",
    "id": "JPMorgan Chase:210801311",
    "title": "Chief Data Office - Records Retention & Destruction - Associate",
    "location": "Bengaluru, Karnataka, India",
@@ -2562,13 +2542,13 @@
   },
   {
    "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210807860",
-   "title": "Fund Services Associate",
+   "id": "JPMorgan Chase:210808225",
+   "title": "Commercial & Investment Bank Risk Associate",
    "location": "Bengaluru, Karnataka, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807860",
-   "posted": "2026-11-17",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808225",
+   "posted": "2026-11-24",
    "closes": "",
-   "years": 8
+   "years": 3
   },
   {
    "company": "JPMorgan Chase",
@@ -2577,16 +2557,6 @@
    "location": "Bengaluru, Karnataka, India",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809506",
    "posted": "2026-11-20",
-   "closes": "",
-   "years": 3
-  },
-  {
-   "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210793061",
-   "title": "Quant Analytics Associate",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210793061",
-   "posted": "2026-11-09",
    "closes": "",
    "years": 3
   },
@@ -2602,16 +2572,6 @@
   },
   {
    "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210807816",
-   "title": "Billing Ops Payment Lifecycle Associate",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807816",
-   "posted": "2026-11-10",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "JPMorgan Chase",
    "id": "JPMorgan Chase:210730296",
    "title": "Senior Associate -Applied AI ML -Digital",
    "location": "Bengaluru, Karnataka, India",
@@ -2619,16 +2579,6 @@
    "posted": "2026-04-01",
    "closes": "",
    "years": 2
-  },
-  {
-   "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210808225",
-   "title": "Commercial & Investment Bank Risk Associate",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808225",
-   "posted": "2026-11-24",
-   "closes": "",
-   "years": 3
   },
   {
    "company": "American Express",
@@ -2652,6 +2602,16 @@
   },
   {
    "company": "Microsoft",
+   "id": "Microsoft:1970393557047351",
+   "title": "Group Product Manager",
+   "location": "India, Karnataka, Bangalore",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557047351",
+   "posted": "2026-10-28",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Microsoft",
    "id": "Microsoft:1970393557075027",
    "title": "Senior Product Manager",
    "location": "India, Karnataka, Bangalore",
@@ -2667,16 +2627,6 @@
    "location": "India, Karnataka, Bangalore; India, Telangana, Hyderabad",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557040598",
    "posted": "2026-10-16",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Microsoft",
-   "id": "Microsoft:1970393557047351",
-   "title": "Group Product Manager",
-   "location": "India, Karnataka, Bangalore",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557047351",
-   "posted": "2026-10-28",
    "closes": "",
    "years": null
   },
@@ -2842,6 +2792,16 @@
   },
   {
    "company": "HSBC",
+   "id": "HSBC:563774612351718",
+   "title": "Senior Associate Equity - Research",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612351718",
+   "posted": "2026-09-25",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "HSBC",
    "id": "HSBC:563774612672182",
    "title": "Senior Associate - Employee Workplace Solutions",
    "location": "Bangalore, Karnataka, India",
@@ -2877,16 +2837,6 @@
    "location": "Bangalore, Karnataka, India",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612672369",
    "posted": "2026-11-20",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "HSBC",
-   "id": "HSBC:563774612351718",
-   "title": "Senior Associate Equity - Research",
-   "location": "Bangalore, Karnataka, India",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612351718",
-   "posted": "2026-09-25",
    "closes": "",
    "years": null
   },
@@ -3022,32 +2972,22 @@
   },
   {
    "company": "Standard Chartered",
-   "id": "Standard Chartered:60236",
-   "title": "Product Owner Risk Analytics",
-   "location": "Bangalore, IND ",
-   "url": "https://jobs.standardchartered.com/job/Product-Owner-Risk-Analytics/60236-en_GB",
-   "posted": "2026-11-23",
-   "closes": "2026-11-30",
-   "years": null
-  },
-  {
-   "company": "Standard Chartered",
-   "id": "Standard Chartered:66213",
-   "title": "Risk Manager, Tech TPRM",
-   "location": "Bangalore, IND ",
-   "url": "https://jobs.standardchartered.com/job/Risk-Manager%2C-Tech-TPRM/66213-en_GB",
-   "posted": "2026-11-23",
-   "closes": "2026-12-19",
-   "years": null
-  },
-  {
-   "company": "Standard Chartered",
    "id": "Standard Chartered:63913",
    "title": "Spl'st, Ops Excellence",
    "location": "Bangalore, IND ",
    "url": "https://jobs.standardchartered.com/job/Spl&apos;st%2C-Ops-Excellence/63913-en_GB",
    "posted": "2026-11-23",
    "closes": "2026-12-07",
+   "years": null
+  },
+  {
+   "company": "Standard Chartered",
+   "id": "Standard Chartered:64511",
+   "title": "Associate Manager, Group Capital Reporting",
+   "location": "Bangalore, IND ",
+   "url": "https://jobs.standardchartered.com/job/Associate-Manager%2C-Group-Capital-Reporting/64511-en_GB",
+   "posted": "2026-11-20",
+   "closes": "2026-12-05",
    "years": null
   },
   {
@@ -3062,12 +3002,12 @@
   },
   {
    "company": "Standard Chartered",
-   "id": "Standard Chartered:64511",
-   "title": "Associate Manager, Group Capital Reporting",
+   "id": "Standard Chartered:65358",
+   "title": "Regulatory Conduct Risk Governance Lead",
    "location": "Bangalore, IND ",
-   "url": "https://jobs.standardchartered.com/job/Associate-Manager%2C-Group-Capital-Reporting/64511-en_GB",
-   "posted": "2026-11-20",
-   "closes": "2026-12-05",
+   "url": "https://jobs.standardchartered.com/job/Regulatory-Conduct-Risk-Governance-Lead/65358-en_GB",
+   "posted": "2026-11-27",
+   "closes": "2026-12-04",
    "years": null
   },
   {
@@ -3088,16 +3028,6 @@
    "url": "https://jobs.standardchartered.com/job/Associate-Manager%2C-Product-Control/66639-en_GB",
    "posted": "2026-11-27",
    "closes": "2026-12-05",
-   "years": null
-  },
-  {
-   "company": "Standard Chartered",
-   "id": "Standard Chartered:65358",
-   "title": "Regulatory Conduct Risk Governance Lead",
-   "location": "Bangalore, IND ",
-   "url": "https://jobs.standardchartered.com/job/Regulatory-Conduct-Risk-Governance-Lead/65358-en_GB",
-   "posted": "2026-11-27",
-   "closes": "2026-12-04",
    "years": null
   },
   {
@@ -3819,6 +3749,26 @@
    "posted": "2026-11-27",
    "closes": "",
    "years": 2
+  },
+  {
+   "company": "Amazon",
+   "id": "Amazon:10616218",
+   "title": "Risk Analyst II, Account Integrity",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10616218/risk-analyst-ii-account-integrity",
+   "posted": "2026-11-30",
+   "closes": "",
+   "years": 5
+  },
+  {
+   "company": "Amazon",
+   "id": "Amazon:10616217",
+   "title": "Manager II, Risk Mining, Account Integrity",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10616217/manager-ii-risk-mining-account-integrity",
+   "posted": "2026-11-30",
+   "closes": "",
+   "years": 3
   },
   {
    "company": "Amazon",
@@ -7052,16 +7002,6 @@
   },
   {
    "company": "Amazon",
-   "id": "Amazon:10461554",
-   "title": "Sr. Technical Program Manager, Ship With Amazon",
-   "location": "Hyderabad, Telangana, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10461554/sr-technical-program-manager-ship-with-amazon",
-   "posted": "2026-06-29",
-   "closes": "",
-   "years": 3
-  },
-  {
-   "company": "Amazon",
    "id": "Amazon:10458117",
    "title": "Sr. Product Manager, Returns, Worldwide Returns and Recommerce",
    "location": "Hyderabad, Telangana, IND",
@@ -7302,20 +7242,20 @@
   },
   {
    "company": "Goldman Sachs",
-   "id": "Goldman Sachs:188162_GS_MID_CAREER",
-   "title": "Tax Operations-New Bus & Tax Reg Compliance-Associate-Bengaluru",
+   "id": "Goldman Sachs:189668_GS_MID_CAREER",
+   "title": "Tax-Data Analytics & Reporting-Associate-Bengaluru",
    "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/188162",
+   "url": "https://higher.gs.com/roles/189668",
    "posted": "",
    "closes": "",
    "years": null
   },
   {
    "company": "Goldman Sachs",
-   "id": "Goldman Sachs:189668_GS_MID_CAREER",
-   "title": "Tax-Data Analytics & Reporting-Associate-Bengaluru",
+   "id": "Goldman Sachs:188162_GS_MID_CAREER",
+   "title": "Tax Operations-New Bus & Tax Reg Compliance-Associate-Bengaluru",
    "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/189668",
+   "url": "https://higher.gs.com/roles/188162",
    "posted": "",
    "closes": "",
    "years": null
@@ -7372,26 +7312,6 @@
   },
   {
    "company": "Goldman Sachs",
-   "id": "Goldman Sachs:186251_GS_MID_CAREER",
-   "title": "Asset & Wealth Management- MAS PMR - Associate- Bengaluru",
-   "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/186251",
-   "posted": "",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Goldman Sachs",
-   "id": "Goldman Sachs:189669_GS_MID_CAREER",
-   "title": "Tax-Core Tax Process Management-Associate-Bengaluru",
-   "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/189669",
-   "posted": "",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Goldman Sachs",
    "id": "Goldman Sachs:186313_GS_MID_CAREER",
    "title": "Corporate Planning & Management - Product Finance - Associate - Bengaluru",
    "location": "Bengaluru",
@@ -7406,6 +7326,26 @@
    "title": "Asset & Wealth Management - MAS Research- Associate- Bengaluru",
    "location": "Bengaluru",
    "url": "https://higher.gs.com/roles/186253",
+   "posted": "",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Goldman Sachs",
+   "id": "Goldman Sachs:186251_GS_MID_CAREER",
+   "title": "Asset & Wealth Management- MAS PMR - Associate- Bengaluru",
+   "location": "Bengaluru",
+   "url": "https://higher.gs.com/roles/186251",
+   "posted": "",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Goldman Sachs",
+   "id": "Goldman Sachs:189669_GS_MID_CAREER",
+   "title": "Tax-Core Tax Process Management-Associate-Bengaluru",
+   "location": "Bengaluru",
+   "url": "https://higher.gs.com/roles/189669",
    "posted": "",
    "closes": "",
    "years": null
@@ -7452,30 +7392,10 @@
   },
   {
    "company": "Goldman Sachs",
-   "id": "Goldman Sachs:187896_GS_MID_CAREER",
-   "title": "Global Banking & Markets - Dcs & Listed Derivatives Ops-Senior Analyst-Bengaluru",
-   "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/187896",
-   "posted": "",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Goldman Sachs",
    "id": "Goldman Sachs:188546_GS_MID_CAREER",
    "title": "Global Banking and Market Operations-Exotic Trade Review-Associate-Bengaluru",
    "location": "Bengaluru",
    "url": "https://higher.gs.com/roles/188546",
-   "posted": "",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Goldman Sachs",
-   "id": "Goldman Sachs:188834_GS_MID_CAREER",
-   "title": "Global Banking & Markets Operations - Liquidity Trade Management - Associate- Hyderabad",
-   "location": "Hyderabad",
-   "url": "https://higher.gs.com/roles/188834",
    "posted": "",
    "closes": "",
    "years": null
@@ -7502,10 +7422,20 @@
   },
   {
    "company": "Goldman Sachs",
-   "id": "Goldman Sachs:187894_GS_MID_CAREER",
-   "title": "Global Banking and Market Operations - FCO Analytics - Associate - Hyderabad",
+   "id": "Goldman Sachs:187896_GS_MID_CAREER",
+   "title": "Global Banking & Markets - Dcs & Listed Derivatives Ops-Senior Analyst-Bengaluru",
+   "location": "Bengaluru",
+   "url": "https://higher.gs.com/roles/187896",
+   "posted": "",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Goldman Sachs",
+   "id": "Goldman Sachs:188834_GS_MID_CAREER",
+   "title": "Global Banking & Markets Operations - Liquidity Trade Management - Associate- Hyderabad",
    "location": "Hyderabad",
-   "url": "https://higher.gs.com/roles/187894",
+   "url": "https://higher.gs.com/roles/188834",
    "posted": "",
    "closes": "",
    "years": null
@@ -7516,6 +7446,16 @@
    "title": "Global Banking & Markets Operations-TxB Ops Enablement-Associate-Bengaluru",
    "location": "Bengaluru",
    "url": "https://higher.gs.com/roles/186705",
+   "posted": "",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Goldman Sachs",
+   "id": "Goldman Sachs:187894_GS_MID_CAREER",
+   "title": "Global Banking and Market Operations - FCO Analytics - Associate - Hyderabad",
+   "location": "Hyderabad",
+   "url": "https://higher.gs.com/roles/187894",
    "posted": "",
    "closes": "",
    "years": null
@@ -8012,16 +7952,6 @@
   },
   {
    "company": "Tesco",
-   "id": "Tesco:218928",
-   "title": "Technical Programme Manager Tagetik SaaS Platform",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Technical-Programme-Manager-Tagetik-SaaS-Platform/218928",
-   "posted": "2026-11-06",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Tesco",
    "id": "Tesco:204833",
    "title": "Senior Associate-Digital Transformation",
    "location": "Bengaluru, Karnataka, India",
@@ -8039,6 +7969,16 @@
    "posted": "2026-09-10",
    "closes": "",
    "years": 1
+  },
+  {
+   "company": "Tesco",
+   "id": "Tesco:218928",
+   "title": "Technical Programme Manager Tagetik SaaS Platform",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Technical-Programme-Manager-Tagetik-SaaS-Platform/218928",
+   "posted": "2026-11-06",
+   "closes": "",
+   "years": null
   },
   {
    "company": "Tesco",
@@ -8103,7 +8043,7 @@
  ],
  "status": {
   "Salesforce": [
-   5,
+   4,
    null
   ],
   "Adobe": [
@@ -8123,7 +8063,7 @@
    null
   ],
   "Target": [
-   4,
+   5,
    null
   ],
   "Novartis": [
@@ -8375,7 +8315,7 @@
    null
   ],
   "JPMorgan Chase": [
-   51,
+   45,
    null
   ],
   "American Express": [
@@ -8407,7 +8347,7 @@
    null
   ],
   "Standard Chartered": [
-   13,
+   11,
    null
   ],
   "Juspay": [
@@ -8455,7 +8395,7 @@
    null
   ],
   "Amazon": [
-   346,
+   347,
    null
   ],
   "Goldman Sachs": [
@@ -8476,13 +8416,9 @@
   ]
  },
  "latest": [
-  "State Street:/job/Bangalore-India/Investment-Performance-Analysis--Senior-Associate_R-800885",
-  "State Street:/job/Bangalore-India/OCIO-Client-Analyst--Senior-Associate--Team-Lead-_R-801290",
-  "State Street:/job/Bangalore-India/Java-Full-Stack-Developer---Emerging-Lead_R-801385",
-  "State Street:/job/Bangalore-India/BU-Compliance---Senior-Associate_R-801432",
-  "State Street:/job/Bangalore-India/Financing-Solutions-Loan-Returns-Settlements--Senior-Associate_R-801508-1",
-  "State Street:/job/Mumbai-India/FX-Confirmations---Settlements--Senior-Associate_R-795043",
-  "Intuit:103959605904"
+  "JPMorgan Chase:210809769",
+  "Amazon:10616218",
+  "Amazon:10616217"
  ],
- "latest_at": "29 Nov, 11:51 PM"
+ "latest_at": "30 Nov, 05:34 AM"
 }
