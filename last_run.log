@@ -1,71 +1,71 @@
-Run 2026-12-16 08:43 took 1573s; 784 matches, 31 new this run
+Run 2026-12-16 20:55 took 1102s; 783 matches, 25 new this run
   AQR: 3 jobs
   Acko: 9 jobs
-  Adobe: 0 jobs  ERROR ValueError: no JSON from https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
+  Adobe: 4 jobs
   Agoda: 0 jobs
   Airbnb: 0 jobs
-  Amazon: 345 jobs
-  American Express: 3 jobs
+  Amazon: 343 jobs
+  American Express: 2 jobs
   Apple: 9 jobs
   Arcesium: 8 jobs
   Atlan: 0 jobs
   Atlassian: 0 jobs
-  Autodesk: 0 jobs  ERROR ValueError: no JSON from https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
-  Barclays: 0 jobs  ERROR ValueError: no JSON from https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Site_Ba: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
-  BlackRock: 0 jobs  ERROR ValueError: no JSON from https://blackrock.wd1.myworkdayjobs.com/wday/cxs/blackrock/BlackRock_Professiona: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
-  Bosch: 36 jobs
-  Broadridge: 0 jobs  ERROR ValueError: no JSON from https://broadridge.wd5.myworkdayjobs.com/wday/cxs/broadridge/Careers/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
+  Autodesk: 0 jobs
+  Barclays: 1 jobs
+  BlackRock: 2 jobs
+  Bosch: 35 jobs
+  Broadridge: 1 jobs
   BrowserStack: 0 jobs  ERROR ValueError: no JSON from https://browserstack.wd3.myworkdayjobs.com/wday/cxs/browserstack/External/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
-  CRED: 3 jobs
+  CRED: 4 jobs
   Cars24: 10 jobs
-  Cashfree: 8 jobs
+  Cashfree: 9 jobs
   Cisco: 0 jobs  ERROR ValueError: no JSON from https://cisco.wd5.myworkdayjobs.com/wday/cxs/cisco/Cisco_Careers/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
-  Citi: 0 jobs  ERROR ValueError: no JSON from https://citi.wd5.myworkdayjobs.com/wday/cxs/citi/2/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
+  Citi: 0 jobs
   D. E. Shaw: 7 jobs
   Databricks: 2 jobs
-  Deutsche Bank: 0 jobs  ERROR ValueError: no JSON from https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
+  Deutsche Bank: 6 jobs
   Expedia: 0 jobs
-  FactSet: 5 jobs
+  FactSet: 7 jobs
   Fi Money: 0 jobs
-  Fidelity: 0 jobs  ERROR ValueError: no JSON from https://fmr.wd1.myworkdayjobs.com/wday/cxs/fmr/FidelityCareers/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
+  Fidelity: 0 jobs
   Freshworks: 0 jobs
-  Goldman Sachs: 42 jobs
-  Google: 37 jobs
-  Groww: 1 jobs
-  HSBC: 7 jobs
+  Goldman Sachs: 41 jobs
+  Google: 36 jobs
+  Groww: 2 jobs
+  HSBC: 4 jobs
   InMobi: 14 jobs
-  Intel: 0 jobs  ERROR ValueError: no JSON from https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
+  Intel: 0 jobs
   Intuit: 4 jobs
-  Invesco: 0 jobs  ERROR ValueError: no JSON from https://invesco.wd1.myworkdayjobs.com/wday/cxs/invesco/IVZ/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
-  JPMorgan Chase: 44 jobs
+  Invesco: 6 jobs
+  JPMorgan Chase: 0 jobs  ERROR ValueError: no JSON from https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequi: '<html><head><meta http-equiv="Content-Type" content="text/ht'
   Jupiter: 2 jobs
   Juspay: 10 jobs
   Lendingkart: 0 jobs
   Lenskart: 2 jobs
   Licious: 1 jobs
   LinkedIn: 0 jobs
-  Lowe's: 0 jobs  ERROR ValueError: no JSON from https://lowes.wd5.myworkdayjobs.com/wday/cxs/lowes/LWS_External_CS/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
-  Mastercard: 0 jobs  ERROR ValueError: no JSON from https://mastercard.wd1.myworkdayjobs.com/wday/cxs/mastercard/CorporateCareers/jo: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
+  Lowe's: 4 jobs
+  Mastercard: 0 jobs
   Meesho: 15 jobs
-  Microsoft: 8 jobs
-  Millennium: 0 jobs  ERROR ValueError: no JSON from https://mlp.wd5.myworkdayjobs.com/wday/cxs/mlp/mlpcareers/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
+  Microsoft: 9 jobs
+  Millennium: 0 jobs
   Mindtickle: 1 jobs
-  Morgan Stanley: 0 jobs  ERROR ValueError: no JSON from https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
-  Nasdaq: 0 jobs  ERROR ValueError: no JSON from https://nasdaq.wd1.myworkdayjobs.com/wday/cxs/nasdaq/Global_External_Site/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
-  Navi: 21 jobs
+  Morgan Stanley: 4 jobs
+  Nasdaq: 0 jobs
+  Navi: 22 jobs
   Nike: 0 jobs  ERROR ValueError: no JSON from https://nike.wd1.myworkdayjobs.com/wday/cxs/nike/nke/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
-  Northern Trust: 0 jobs  ERROR ValueError: no JSON from https://ntrs.wd1.myworkdayjobs.com/wday/cxs/ntrs/northerntrust/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
+  Northern Trust: 7 jobs
   Novartis: 0 jobs  ERROR ValueError: no JSON from https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
-  Nvidia: 0 jobs  ERROR ValueError: no JSON from https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jo: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
+  Nvidia: 0 jobs
   Okta: 6 jobs
-  Oracle: 3 jobs
-  PayPal: 0 jobs  ERROR ValueError: no JSON from https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
+  Oracle: 4 jobs
+  PayPal: 4 jobs
   Paytm: 20 jobs
   Philips: 0 jobs  ERROR ValueError: no JSON from https://philips.wd3.myworkdayjobs.com/wday/cxs/philips/jobs-and-careers/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
-  PhonePe: 25 jobs
+  PhonePe: 24 jobs
   Postman: 1 jobs
   Qualcomm: 13 jobs
-  Razorpay: 11 jobs
+  Razorpay: 10 jobs
   Rippling: 10 jobs
   SS&C: 2 jobs
   Salesforce: 2 jobs
@@ -75,20 +75,20 @@ Run 2026-12-16 08:43 took 1573s; 784 matches, 31 new this run
   Shell: 0 jobs  ERROR ValueError: no JSON from https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/ShellCareers/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
   Slice: 0 jobs
   Snowflake: 0 jobs
-  Sprinklr: 0 jobs  ERROR ValueError: no JSON from https://sprinklr.wd1.myworkdayjobs.com/wday/cxs/sprinklr/careers/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
+  Sprinklr: 0 jobs
   Squarepoint: 0 jobs
-  Standard Chartered: 14 jobs
+  Standard Chartered: 12 jobs
   State Street: 0 jobs  ERROR ValueError: no JSON from https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
   Stripe: 6 jobs
   Swiggy: 8 jobs
   Target: 0 jobs  ERROR ValueError: no JSON from https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
-  Tesco: 16 jobs
+  Tesco: 15 jobs
   Twilio: 0 jobs
   Unacademy: 0 jobs
   Urban Company: 0 jobs
-  Visa: 0 jobs  ERROR ValueError: no JSON from https://visa.wd5.myworkdayjobs.com/wday/cxs/visa/Visa/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
-  Wells Fargo: 0 jobs  ERROR ValueError: no JSON from https://wf.wd1.myworkdayjobs.com/wday/cxs/wf/WellsFargoJobs/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
+  Visa: 5 jobs
+  Wells Fargo: 5 jobs
   Whatfix: 0 jobs
-  Workday: 0 jobs  ERROR ValueError: no JSON from https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
+  Workday: 0 jobs
   WorldQuant: 0 jobs
   ixigo: 0 jobs
