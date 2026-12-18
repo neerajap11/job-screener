@@ -1,10 +1,10 @@
-Run 2026-12-18 12:13 took 1596s; 749 matches, 16 new this run
+Run 2026-12-18 17:30 took 1407s; 744 matches, 2 new this run
   AQR: 3 jobs
   Acko: 9 jobs
   Adobe: 0 jobs  ERROR ValueError: no JSON from https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
   Agoda: 0 jobs
   Airbnb: 0 jobs
-  Amazon: 355 jobs
+  Amazon: 351 jobs
   American Express: 2 jobs
   Apple: 10 jobs
   Arcesium: 7 jobs
@@ -15,7 +15,7 @@ Run 2026-12-18 12:13 took 1596s; 749 matches, 16 new this run
   BlackRock: 2 jobs
   Bosch: 36 jobs
   Broadridge: 0 jobs  ERROR ValueError: no JSON from https://broadridge.wd5.myworkdayjobs.com/wday/cxs/broadridge/Careers/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
-  BrowserStack: 0 jobs
+  BrowserStack: 0 jobs  ERROR ValueError: no JSON from https://browserstack.wd3.myworkdayjobs.com/wday/cxs/browserstack/External/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
   CRED: 4 jobs
   Cars24: 10 jobs
   Cashfree: 10 jobs
@@ -29,8 +29,8 @@ Run 2026-12-18 12:13 took 1596s; 749 matches, 16 new this run
   Fi Money: 0 jobs
   Fidelity: 0 jobs  ERROR ValueError: no JSON from https://fmr.wd1.myworkdayjobs.com/wday/cxs/fmr/FidelityCareers/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
   Freshworks: 0 jobs
-  Goldman Sachs: 42 jobs
-  Google: 35 jobs
+  Goldman Sachs: 41 jobs
+  Google: 34 jobs
   Groww: 3 jobs
   HSBC: 5 jobs
   InMobi: 11 jobs
@@ -72,7 +72,7 @@ Run 2026-12-18 12:13 took 1596s; 749 matches, 16 new this run
   Samsung: 0 jobs  ERROR ValueError: no JSON from https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
   ServiceNow: 0 jobs
   ShareChat: 0 jobs
-  Shell: 0 jobs
+  Shell: 0 jobs  ERROR ValueError: no JSON from https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/ShellCareers/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
   Slice: 0 jobs
   Snowflake: 0 jobs
   Sprinklr: 0 jobs  ERROR ValueError: no JSON from https://sprinklr.wd1.myworkdayjobs.com/wday/cxs/sprinklr/careers/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
@@ -80,7 +80,7 @@ Run 2026-12-18 12:13 took 1596s; 749 matches, 16 new this run
   Standard Chartered: 16 jobs
   State Street: 0 jobs  ERROR ValueError: no JSON from https://statestreet.wd1.myworkdayjobs.com/wday/cxs/statestreet/Global/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
   Stripe: 6 jobs
-  Swiggy: 8 jobs
+  Swiggy: 9 jobs
   Target: 0 jobs  ERROR ValueError: no JSON from https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
   Tesco: 16 jobs
   Twilio: 0 jobs
