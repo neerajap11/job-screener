@@ -4773,7 +4773,7 @@
   "first_seen": "2026-11-03",
   "years": null,
   "title": "Senior Technical Program Manager",
-  "last_seen": "2026-12-07"
+  "last_seen": "2026-12-21"
  },
  "Expedia:/job/India---Gurgaon/Senior-Product-manager_R-110203": {
   "first_seen": "2026-11-03",
@@ -7161,7 +7161,7 @@
   "first_seen": "2026-11-12",
   "years": null,
   "title": "Senior Business Analyst - Counterparty Credit Risk",
-  "last_seen": "2026-12-03"
+  "last_seen": "2026-12-21"
  },
  "Standard Chartered:59247": {
   "first_seen": "2026-11-12",
@@ -7287,7 +7287,7 @@
   "first_seen": "2026-11-13",
   "years": 5,
   "title": "Senior Product Associate",
-  "last_seen": "2026-11-16"
+  "last_seen": "2026-12-21"
  },
  "HSBC:563774612563211": {
   "first_seen": "2026-11-13",
@@ -9465,7 +9465,7 @@
   "first_seen": "2026-11-26",
   "years": null,
   "title": "Product Manager II",
-  "last_seen": "2026-12-15"
+  "last_seen": "2026-12-21"
  },
  "InMobi:8138503": {
   "first_seen": "2026-11-26",
@@ -10665,7 +10665,7 @@
   "first_seen": "2026-12-04",
   "years": 7,
   "title": "Sr Product Manager - Tech, Basket Building",
-  "last_seen": "2026-12-14"
+  "last_seen": "2026-12-21"
  },
  "Amazon:10619801": {
   "first_seen": "2026-12-04",
@@ -10875,7 +10875,7 @@
   "first_seen": "2026-12-07",
   "years": null,
   "title": "Senior Manager, Non-Financial Risk Reporting (Contract role)",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-21"
  },
  "Razorpay:4759101005": {
   "first_seen": "2026-12-07",
@@ -11139,7 +11139,7 @@
   "first_seen": "2026-12-08",
   "years": null,
   "title": "Business Analyst",
-  "last_seen": "2026-12-09"
+  "last_seen": "2026-12-21"
  },
  "Cashfree:32869": {
   "first_seen": "2026-12-08",
@@ -12039,13 +12039,13 @@
   "first_seen": "2026-12-15",
   "years": 2,
   "title": "Senior Product Analyst",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-21"
  },
  "FactSet:/job/Hyderabad-IND/Associate-Product-Specialist_R34059": {
   "first_seen": "2026-12-15",
   "years": 3,
   "title": "Associate Product Specialist",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-21"
  },
  "Broadridge:/job/Hyderabad-Hi-Tec-City/Technology-Lead---Technology-Risk_JR1086623": {
   "first_seen": "2026-12-15",
@@ -13041,6 +13041,84 @@
   "first_seen": "2026-12-21",
   "years": 2,
   "title": "Business Analyst",
+  "last_seen": "2026-12-21"
+ },
+ "InMobi:8493823": {
+  "first_seen": "2026-12-21",
+  "years": 5,
+  "title": "Senior Associate - Payroll",
+  "last_seen": "2026-12-21"
+ },
+ "Bosch:744000168174154": {
+  "first_seen": "2026-12-21",
+  "years": 5,
+  "title": "HRIT_SNOW-Release-Management-Senior-Associate-Ban",
+  "last_seen": "2026-12-21"
+ },
+ "JPMorgan Chase:210814687": {
+  "first_seen": "2026-12-21",
+  "years": 7,
+  "title": "Credit Strategy Manager - Card Portfolio Risk Strategy",
+  "last_seen": "2026-12-21"
+ },
+ "JPMorgan Chase:210817343": {
+  "first_seen": "2026-12-21",
+  "years": 4,
+  "title": "Credit Strategy Senior Associate - Card Portfolio Risk",
+  "last_seen": "2026-12-21"
+ },
+ "JPMorgan Chase:210818116": {
+  "first_seen": "2026-12-21",
+  "years": null,
+  "title": "Payment Lifecycle Associate II",
+  "last_seen": "2026-12-21"
+ },
+ "JPMorgan Chase:210814688": {
+  "first_seen": "2026-12-21",
+  "years": 2,
+  "title": "Credit Strategy Associate - Card Portfolio Risk Strategy",
+  "last_seen": "2026-12-21"
+ },
+ "JPMorgan Chase:210773697": {
+  "first_seen": "2026-12-21",
+  "years": 3,
+  "title": "Quant Analytics Associate - Cards",
+  "last_seen": "2026-12-21"
+ },
+ "Qualcomm:446722808094": {
+  "first_seen": "2026-12-21",
+  "years": null,
+  "title": "Senior Project Manager : OSTT Programs & Operations",
+  "last_seen": "2026-12-21"
+ },
+ "Qualcomm:446721049044": {
+  "first_seen": "2026-12-21",
+  "years": null,
+  "title": "Associate Project Analyst",
+  "last_seen": "2026-12-21"
+ },
+ "Licious:1664": {
+  "first_seen": "2026-12-21",
+  "years": 1,
+  "title": "Business Analyst",
+  "last_seen": "2026-12-21"
+ },
+ "Amazon:10620754": {
+  "first_seen": "2026-12-21",
+  "years": 5,
+  "title": "Sr. Program Manager- Last Mile, Amazon Flex & Hub Delivery- Last Mile Ops",
+  "last_seen": "2026-12-21"
+ },
+ "Google:88058002174550726": {
+  "first_seen": "2026-12-21",
+  "years": null,
+  "title": "Senior Product Manager Merchant Foundations",
+  "last_seen": "2026-12-21"
+ },
+ "Tesco:223193": {
+  "first_seen": "2026-12-21",
+  "years": null,
+  "title": "Associate - Assets & Estates Operations",
   "last_seen": "2026-12-21"
  }
 }
