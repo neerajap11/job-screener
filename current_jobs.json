@@ -61,6 +61,36 @@
    "years": null
   },
   {
+   "company": "BlackRock",
+   "id": "BlackRock:/job/Bengaluru-India/Fund-Accounting--Aladdin-Data--Associate_R267483",
+   "title": "Fund Accounting, Aladdin Data, Associate",
+   "location": "Bengaluru, India",
+   "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Bengaluru-India/Fund-Accounting--Aladdin-Data--Associate_R267483",
+   "posted": "2026-12-21",
+   "closes": "2027-01-21",
+   "years": 4
+  },
+  {
+   "company": "BlackRock",
+   "id": "BlackRock:/job/Bengaluru-India/Associate---Fund-Accounting_R267305",
+   "title": "Associate - Fund Accounting",
+   "location": "Bengaluru, India",
+   "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Bengaluru-India/Associate---Fund-Accounting_R267305",
+   "posted": "2026-12-08",
+   "closes": "2027-01-31",
+   "years": 4
+  },
+  {
+   "company": "BlackRock",
+   "id": "BlackRock:/job/Bengaluru-India/Associate---Fund-Accounting_R266780",
+   "title": "Associate - Fund Accounting",
+   "location": "Bengaluru, India",
+   "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Bengaluru-India/Associate---Fund-Accounting_R266780",
+   "posted": "2026-11-21",
+   "closes": "",
+   "years": 4
+  },
+  {
    "company": "Postman",
    "id": "Postman:/job/Bangalore-India/Senior-Product-Manager_JR1000177",
    "title": "Senior Product Manager",
@@ -77,6 +107,36 @@
    "location": "India, Hyderabad, India, Bengaluru",
    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/India-Hyderabad/Senior-Technical-Program-Manager_JR2023373",
    "posted": "2026-12-21",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Shell",
+   "id": "Shell:/job/Bangalore-RMZ-ECO-WORLD/Digital-Forensics---Insider-Risk-Analyst_R212326",
+   "title": "Digital Forensics & Insider Risk Analyst",
+   "location": "Bangalore RMZ-ECO WORLD",
+   "url": "https://shell.wd3.myworkdayjobs.com/ShellCareers/job/Bangalore-RMZ-ECO-WORLD/Digital-Forensics---Insider-Risk-Analyst_R212326",
+   "posted": "2026-12-21",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Fidelity",
+   "id": "Fidelity:/job/Bangalore-Karnataka/Product-Manager---Senior-Manager-Product-Support_2133900",
+   "title": "Senior Manager, Platform Product Management & Agentic AI",
+   "location": "Bangalore, Karnataka",
+   "url": "https://fmr.wd1.myworkdayjobs.com/FidelityCareers/job/Bangalore-Karnataka/Product-Manager---Senior-Manager-Product-Support_2133900",
+   "posted": "2026-12-20",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Fidelity",
+   "id": "Fidelity:/job/Bangalore-Karnataka/Product-Manager---Digital-Assets-Trading_2138109",
+   "title": "Product Manager - Digital Assets Trading",
+   "location": "Bangalore, Karnataka",
+   "url": "https://fmr.wd1.myworkdayjobs.com/FidelityCareers/job/Bangalore-Karnataka/Product-Manager---Digital-Assets-Trading_2138109",
+   "posted": "2026-12-18",
    "closes": "",
    "years": null
   },
@@ -159,6 +219,26 @@
    "posted": "2026-12-15",
    "closes": "2026-12-23",
    "years": 5
+  },
+  {
+   "company": "SS&C",
+   "id": "SS&C:/job/WeWork-Bengaluru/Sales-Associate_R41707",
+   "title": "Sales Associate",
+   "location": "WeWork, Bengaluru",
+   "url": "https://ssctech.wd1.myworkdayjobs.com/SSCTechnologies/job/WeWork-Bengaluru/Sales-Associate_R41707",
+   "posted": "2026-11-01",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "SS&C",
+   "id": "SS&C:/job/Hyderabad-India/AR-Associate_R47611",
+   "title": "AR Associate",
+   "location": "Hyderabad, India",
+   "url": "https://ssctech.wd1.myworkdayjobs.com/SSCTechnologies/job/Hyderabad-India/AR-Associate_R47611",
+   "posted": "2026-12-08",
+   "closes": "",
+   "years": 4
   },
   {
    "company": "Arcesium",
@@ -942,6 +1022,16 @@
   },
   {
    "company": "Paytm",
+   "id": "Paytm:ad86b3f8-98f6-4bbe-b36e-46bd33308f0a",
+   "title": "Product Management - Lending Product(Flexi loan) | Experience : 3 -6 yrs",
+   "location": "Bengaluru, Karnataka, Bengaluru, Karnataka, Noida, Uttar Pradesh",
+   "url": "https://jobs.lever.co/paytm/ad86b3f8-98f6-4bbe-b36e-46bd33308f0a",
+   "posted": "2026-12-21",
+   "closes": "",
+   "years": 3
+  },
+  {
+   "company": "Paytm",
    "id": "Paytm:d73b511b-ae92-46f0-9aa1-ac10f2fbb84a",
    "title": "Product Management - Paytm Money (Experience : 4-9 yrs)",
    "location": "Bangalore, Karnataka, Bangalore, Karnataka, Mumbai, Maharashtra",
@@ -1672,6 +1762,16 @@
   },
   {
    "company": "Oracle",
+   "id": "Oracle:354748",
+   "title": "Project Manager 3 - Ops",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/354748",
+   "posted": "2026-12-18",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Oracle",
    "id": "Oracle:346215",
    "title": "Accounts Receivable COE Project Manager",
    "location": "BENGALURU, KARNATAKA, India",
@@ -1772,16 +1872,6 @@
   },
   {
    "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210818664",
-   "title": "Associate - Strategic Analytics - Mumbai / Bengaluru 2027 ReEntry Program",
-   "location": "Mumbai, Maharashtra, India, Bengaluru, Karnataka, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818664",
-   "posted": "2026-12-18",
-   "closes": "",
-   "years": 3
-  },
-  {
-   "company": "JPMorgan Chase",
    "id": "JPMorgan Chase:210817343",
    "title": "Credit Strategy Senior Associate - Card Portfolio Risk",
    "location": "Bengaluru, Karnataka, India, Mumbai, Maharashtra, India",
@@ -1842,6 +1932,16 @@
   },
   {
    "company": "JPMorgan Chase",
+   "id": "JPMorgan Chase:210818664",
+   "title": "Associate - Strategic Analytics - Mumbai / Bengaluru 2027 ReEntry Program",
+   "location": "Mumbai, Maharashtra, India, Bengaluru, Karnataka, India",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818664",
+   "posted": "2026-12-18",
+   "closes": "",
+   "years": 3
+  },
+  {
+   "company": "JPMorgan Chase",
    "id": "JPMorgan Chase:210812326",
    "title": "Associate - Financial Planning and Analysis",
    "location": "Bengaluru, Karnataka, India",
@@ -1869,16 +1969,6 @@
    "posted": "2026-12-17",
    "closes": "",
    "years": 4
-  },
-  {
-   "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210801656",
-   "title": "Data Governance Associate",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801656",
-   "posted": "2026-12-07",
-   "closes": "",
-   "years": 5
   },
   {
    "company": "JPMorgan Chase",
@@ -1922,13 +2012,13 @@
   },
   {
    "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210815936",
-   "title": "Associate - Control Manager, Finance Controls",
+   "id": "JPMorgan Chase:210801656",
+   "title": "Data Governance Associate",
    "location": "Bengaluru, Karnataka, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815936",
-   "posted": "2026-12-18",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801656",
+   "posted": "2026-12-07",
    "closes": "",
-   "years": 3
+   "years": 5
   },
   {
    "company": "JPMorgan Chase",
@@ -1937,6 +2027,16 @@
    "location": "Bengaluru, Karnataka, India, Mumbai, Maharashtra, India",
    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210773697",
    "posted": "2026-12-21",
+   "closes": "",
+   "years": 3
+  },
+  {
+   "company": "JPMorgan Chase",
+   "id": "JPMorgan Chase:210815936",
+   "title": "Associate - Control Manager, Finance Controls",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815936",
+   "posted": "2026-12-18",
    "closes": "",
    "years": 3
   },
@@ -2102,16 +2202,6 @@
   },
   {
    "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210793061",
-   "title": "Quant Analytics Associate",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210793061",
-   "posted": "2026-12-18",
-   "closes": "",
-   "years": 3
-  },
-  {
-   "company": "JPMorgan Chase",
    "id": "JPMorgan Chase:210815162",
    "title": "Operational Risk Controller Associate",
    "location": "Bengaluru, Karnataka, India",
@@ -2119,6 +2209,16 @@
    "posted": "2026-12-16",
    "closes": "",
    "years": 2
+  },
+  {
+   "company": "JPMorgan Chase",
+   "id": "JPMorgan Chase:210793061",
+   "title": "Quant Analytics Associate",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210793061",
+   "posted": "2026-12-18",
+   "closes": "",
+   "years": 3
   },
   {
    "company": "JPMorgan Chase",
@@ -2432,6 +2532,16 @@
   },
   {
    "company": "HSBC",
+   "id": "HSBC:563774612741860",
+   "title": "Business Analyst",
+   "location": "Bangalore, Karnataka, India; Chennai, Tamil Nadu, India; Gurugram, Haryana, India",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612741860",
+   "posted": "2026-12-03",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "HSBC",
    "id": "HSBC:563774612648906",
    "title": "Senior Business Analyst - Markets and Securities Services",
    "location": "Bangalore, Karnataka, India",
@@ -2447,16 +2557,6 @@
    "location": "Bangalore, Karnataka, India",
    "url": "https://portal.careers.hsbc.com/careers/job/563774612662858",
    "posted": "2026-11-18",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "HSBC",
-   "id": "HSBC:563774612741860",
-   "title": "Business Analyst",
-   "location": "Bangalore, Karnataka, India; Chennai, Tamil Nadu, India; Gurugram, Haryana, India",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612741860",
-   "posted": "2026-12-03",
    "closes": "",
    "years": null
   },
@@ -2622,12 +2722,12 @@
   },
   {
    "company": "Standard Chartered",
-   "id": "Standard Chartered:67918",
-   "title": "Associate, Surv. Effectiveness & Data",
+   "id": "Standard Chartered:65833",
+   "title": "Associate Lead, IRRBB Reporting",
    "location": "Bangalore, IND ",
-   "url": "https://jobs.standardchartered.com/job/Associate%2C-Surv_-Effectiveness-&amp;-Data/67918-en_GB",
-   "posted": "2026-12-15",
-   "closes": "2026-12-21",
+   "url": "https://jobs.standardchartered.com/job/Associate-Lead%2C-IRRBB-Reporting/65833-en_GB",
+   "posted": "2026-12-01",
+   "closes": "2027-01-07",
    "years": null
   },
   {
@@ -2662,26 +2762,6 @@
   },
   {
    "company": "Standard Chartered",
-   "id": "Standard Chartered:67407",
-   "title": "Associate Manager, FM GCM FP&A",
-   "location": "Bangalore, IND ",
-   "url": "https://jobs.standardchartered.com/job/Associate-Manager%2C-FM-GCM-FP&amp;A/67407-en_GB",
-   "posted": "2026-12-07",
-   "closes": "2026-12-21",
-   "years": null
-  },
-  {
-   "company": "Standard Chartered",
-   "id": "Standard Chartered:65833",
-   "title": "Associate Lead, IRRBB Reporting",
-   "location": "Bangalore, IND ",
-   "url": "https://jobs.standardchartered.com/job/Associate-Lead%2C-IRRBB-Reporting/65833-en_GB",
-   "posted": "2026-12-01",
-   "closes": "2027-01-07",
-   "years": null
-  },
-  {
-   "company": "Standard Chartered",
    "id": "Standard Chartered:64127",
    "title": "Associate Manager",
    "location": "Bangalore, IND ",
@@ -2692,22 +2772,12 @@
   },
   {
    "company": "Standard Chartered",
-   "id": "Standard Chartered:65311",
-   "title": "Associate Manager, Sourcing Services",
+   "id": "Standard Chartered:65618",
+   "title": "Process Lead - Market Ops Reference Data",
    "location": "Bangalore, IND ",
-   "url": "https://jobs.standardchartered.com/job/Associate-Manager%2C-Sourcing-Services/65311-en_GB",
-   "posted": "2026-12-01",
-   "closes": "2026-12-31",
-   "years": null
-  },
-  {
-   "company": "Standard Chartered",
-   "id": "Standard Chartered:67338",
-   "title": "Senior Manager, Non-Financial Risk Reporting (Contract role)",
-   "location": "Bangalore, IND ",
-   "url": "https://jobs.standardchartered.com/job/Senior-Manager%2C-Non-Financial-Risk-Reporting-%28Contract-role%29/67338-en_GB",
-   "posted": "2026-12-07",
-   "closes": "2026-12-21",
+   "url": "https://jobs.standardchartered.com/job/Process-Lead-Market-Ops-Reference-Data/65618-en_GB",
+   "posted": "2026-12-17",
+   "closes": "2027-01-10",
    "years": null
   },
   {
@@ -2732,12 +2802,12 @@
   },
   {
    "company": "Standard Chartered",
-   "id": "Standard Chartered:65618",
-   "title": "Process Lead - Market Ops Reference Data",
+   "id": "Standard Chartered:68155",
+   "title": "Manager, OTCR, Risk Reporting",
    "location": "Bangalore, IND ",
-   "url": "https://jobs.standardchartered.com/job/Process-Lead-Market-Ops-Reference-Data/65618-en_GB",
-   "posted": "2026-12-17",
-   "closes": "2027-01-10",
+   "url": "https://jobs.standardchartered.com/job/Manager%2C-OTCR%2C-Risk-Reporting/68155-en_GB",
+   "posted": "2026-12-15",
+   "closes": "2026-12-31",
    "years": null
   },
   {
@@ -6772,20 +6842,20 @@
   },
   {
    "company": "Goldman Sachs",
-   "id": "Goldman Sachs:189668_GS_MID_CAREER",
-   "title": "Tax-Data Analytics & Reporting-Associate-Bengaluru",
+   "id": "Goldman Sachs:188162_GS_MID_CAREER",
+   "title": "Tax Operations-New Bus & Tax Reg Compliance-Associate-Bengaluru",
    "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/189668",
+   "url": "https://higher.gs.com/roles/188162",
    "posted": "",
    "closes": "",
    "years": null
   },
   {
    "company": "Goldman Sachs",
-   "id": "Goldman Sachs:188162_GS_MID_CAREER",
-   "title": "Tax Operations-New Bus & Tax Reg Compliance-Associate-Bengaluru",
+   "id": "Goldman Sachs:189668_GS_MID_CAREER",
+   "title": "Tax-Data Analytics & Reporting-Associate-Bengaluru",
    "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/188162",
+   "url": "https://higher.gs.com/roles/189668",
    "posted": "",
    "closes": "",
    "years": null
@@ -6832,20 +6902,20 @@
   },
   {
    "company": "Goldman Sachs",
-   "id": "Goldman Sachs:189174_GS_MID_CAREER",
-   "title": "Asset & Wealth Management - Institutional Oversight Shared - Associate - Bengaluru",
+   "id": "Goldman Sachs:187879_GS_MID_CAREER",
+   "title": "Global Banking & Markets Operations- Dcs & Listed Derivatives Ops-Associate-Bengaluru",
    "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/189174",
+   "url": "https://higher.gs.com/roles/187879",
    "posted": "",
    "closes": "",
    "years": null
   },
   {
    "company": "Goldman Sachs",
-   "id": "Goldman Sachs:187879_GS_MID_CAREER",
-   "title": "Global Banking & Markets Operations- Dcs & Listed Derivatives Ops-Associate-Bengaluru",
+   "id": "Goldman Sachs:189174_GS_MID_CAREER",
+   "title": "Asset & Wealth Management - Institutional Oversight Shared - Associate - Bengaluru",
    "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/187879",
+   "url": "https://higher.gs.com/roles/189174",
    "posted": "",
    "closes": "",
    "years": null
@@ -6892,16 +6962,6 @@
   },
   {
    "company": "Goldman Sachs",
-   "id": "Goldman Sachs:180909_GS_MID_CAREER",
-   "title": "Controllers - AWM Public Fund Accounting - Associate - Hyderabad",
-   "location": "Hyderabad",
-   "url": "https://higher.gs.com/roles/180909",
-   "posted": "",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Goldman Sachs",
    "id": "Goldman Sachs:191098_GS_MID_CAREER",
    "title": "Global Banking & Markets - Loan Management & Due Diligence - Associate - Bengaluru",
    "location": "Bengaluru",
@@ -6932,6 +6992,16 @@
   },
   {
    "company": "Goldman Sachs",
+   "id": "Goldman Sachs:180909_GS_MID_CAREER",
+   "title": "Controllers - AWM Public Fund Accounting - Associate - Hyderabad",
+   "location": "Hyderabad",
+   "url": "https://higher.gs.com/roles/180909",
+   "posted": "",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Goldman Sachs",
    "id": "Goldman Sachs:a9dd85ce-d5ef-4abc-ab2d-bede931a6745",
    "title": "Asset & Wealth Management , Private Bank Lending, Underwriting, Associate, Bengaluru",
    "location": "Bengaluru",
@@ -6956,6 +7026,16 @@
    "title": "Global Banking and Market Operations-Exotic Trade Review-Associate-Bengaluru",
    "location": "Bengaluru",
    "url": "https://higher.gs.com/roles/188546",
+   "posted": "",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Goldman Sachs",
+   "id": "Goldman Sachs:188886_GS_MID_CAREER",
+   "title": "Asset & Wealth Management-AM Alts Pvt Loan Data Quality-Associate-Bengaluru",
+   "location": "Bengaluru",
+   "url": "https://higher.gs.com/roles/188886",
    "posted": "",
    "closes": "",
    "years": null
@@ -7042,40 +7122,10 @@
   },
   {
    "company": "Goldman Sachs",
-   "id": "Goldman Sachs:188886_GS_MID_CAREER",
-   "title": "Asset & Wealth Management-AM Alts Pvt Loan Data Quality-Associate-Bengaluru",
-   "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/188886",
-   "posted": "",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Goldman Sachs",
    "id": "Goldman Sachs:188834_GS_MID_CAREER",
    "title": "Global Banking & Markets Operations - Liquidity Trade Management - Associate- Hyderabad",
    "location": "Hyderabad",
    "url": "https://higher.gs.com/roles/188834",
-   "posted": "",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Goldman Sachs",
-   "id": "Goldman Sachs:188008_GS_MID_CAREER",
-   "title": "Corporate Planning & Management - Support Operations Lead - Customer Experience - Associate - Bengaluru",
-   "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/188008",
-   "posted": "",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Goldman Sachs",
-   "id": "Goldman Sachs:187896_GS_MID_CAREER",
-   "title": "Global Banking & Markets - Dcs & Listed Derivatives Ops-Senior Analyst-Bengaluru",
-   "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/187896",
    "posted": "",
    "closes": "",
    "years": null
@@ -7092,10 +7142,10 @@
   },
   {
    "company": "Goldman Sachs",
-   "id": "Goldman Sachs:186313_GS_MID_CAREER",
-   "title": "Corporate Planning & Management - Product Finance - Associate - Bengaluru",
+   "id": "Goldman Sachs:188008_GS_MID_CAREER",
+   "title": "Corporate Planning & Management - Support Operations Lead - Customer Experience - Associate - Bengaluru",
    "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/186313",
+   "url": "https://higher.gs.com/roles/188008",
    "posted": "",
    "closes": "",
    "years": null
@@ -7132,16 +7182,6 @@
   },
   {
    "company": "Goldman Sachs",
-   "id": "Goldman Sachs:190230_GS_MID_CAREER",
-   "title": "Asset & Wealth Management-Pwm Ops Accounting & Recon-Senior Analyst-Bengaluru",
-   "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/190230",
-   "posted": "",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Goldman Sachs",
    "id": "Goldman Sachs:190228_GS_MID_CAREER",
    "title": "Asset & Wealth Management - Pwm Ops Billing - Senior Analyst - Bengaluru",
    "location": "Bengaluru",
@@ -7152,10 +7192,40 @@
   },
   {
    "company": "Goldman Sachs",
+   "id": "Goldman Sachs:190230_GS_MID_CAREER",
+   "title": "Asset & Wealth Management-Pwm Ops Accounting & Recon-Senior Analyst-Bengaluru",
+   "location": "Bengaluru",
+   "url": "https://higher.gs.com/roles/190230",
+   "posted": "",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Goldman Sachs",
    "id": "Goldman Sachs:187140_GS_MID_CAREER",
    "title": "Corporate Planning & Management-Bengaluru-Analyst-Product Management",
    "location": "Bengaluru",
    "url": "https://higher.gs.com/roles/187140",
+   "posted": "",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Goldman Sachs",
+   "id": "Goldman Sachs:187896_GS_MID_CAREER",
+   "title": "Global Banking & Markets - Dcs & Listed Derivatives Ops-Senior Analyst-Bengaluru",
+   "location": "Bengaluru",
+   "url": "https://higher.gs.com/roles/187896",
+   "posted": "",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Goldman Sachs",
+   "id": "Goldman Sachs:186313_GS_MID_CAREER",
+   "title": "Corporate Planning & Management - Product Finance - Associate - Bengaluru",
+   "location": "Bengaluru",
+   "url": "https://higher.gs.com/roles/186313",
    "posted": "",
    "closes": "",
    "years": null
@@ -7312,6 +7382,16 @@
   },
   {
    "company": "Google",
+   "id": "Google:77739497864733382",
+   "title": "Technical Program Manager",
+   "location": "Bengaluru (search)",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/77739497864733382-technical-program-manager",
+   "posted": "",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Google",
    "id": "Google:143163828446601926",
    "title": "Program Manager Ii Supply Chain Inventory Planning",
    "location": "Bengaluru (search)",
@@ -7422,6 +7502,16 @@
   },
   {
    "company": "Google",
+   "id": "Google:97298435333333702",
+   "title": "Product Manager Payments Risk Management",
+   "location": "Hyderabad (search)",
+   "url": "https://www.google.com/about/careers/applications/jobs/results/97298435333333702-product-manager-payments-risk-management",
+   "posted": "",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Google",
    "id": "Google:82537748623172294",
    "title": "Senior Technical Program Manager Google Data Centers",
    "location": "Hyderabad (search)",
@@ -7452,30 +7542,10 @@
   },
   {
    "company": "Google",
-   "id": "Google:81701286293971654",
-   "title": "Gtech Ads Quality Lead Customer Growth Solutions",
-   "location": "Hyderabad (search)",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/81701286293971654-gtech-ads-quality-lead-customer-growth-solutions",
-   "posted": "",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Google",
    "id": "Google:85522224491963078",
    "title": "Program Manager Leadership Operations And Executive Initiatives",
    "location": "Hyderabad (search)",
    "url": "https://www.google.com/about/careers/applications/jobs/results/85522224491963078-program-manager-leadership-operations-and-executive-initiatives",
-   "posted": "",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Google",
-   "id": "Google:84903387350344390",
-   "title": "Strategy And Operations Senior Associate Gtech Ads Programs",
-   "location": "Hyderabad (search)",
-   "url": "https://www.google.com/about/careers/applications/jobs/results/84903387350344390-strategy-and-operations-senior-associate-gtech-ads-programs",
    "posted": "",
    "closes": "",
    "years": null
@@ -7582,16 +7652,6 @@
   },
   {
    "company": "Tesco",
-   "id": "Tesco:222557",
-   "title": "Lead-Risk&Compliance",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Lead-Risk-Compliance/222557",
-   "posted": "2026-12-14",
-   "closes": "",
-   "years": 6
-  },
-  {
-   "company": "Tesco",
    "id": "Tesco:211150",
    "title": "Lead Technical Programme Manager",
    "location": "Bengaluru, Karnataka, India",
@@ -7609,16 +7669,6 @@
    "posted": "2026-11-06",
    "closes": "",
    "years": null
-  },
-  {
-   "company": "Tesco",
-   "id": "Tesco:222899",
-   "title": "Senior Associate - Instructional Designer",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Senior-Associate-Instructional-Designer/222899",
-   "posted": "2026-12-14",
-   "closes": "",
-   "years": 3
   },
   {
    "company": "Tesco",
@@ -7659,16 +7709,6 @@
    "posted": "2026-11-03",
    "closes": "",
    "years": null
-  },
-  {
-   "company": "Tesco",
-   "id": "Tesco:221424",
-   "title": "Associate - Pensions Services",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Associate-Pensions-Services/221424",
-   "posted": "2026-12-17",
-   "closes": "",
-   "years": 1
   },
   {
    "company": "Tesco",
@@ -7744,11 +7784,11 @@
   ],
   "BrowserStack": [
    0,
-   "ValueError: no JSON from https://browserstack.wd3.myworkdayjobs.com/wday/cxs/browserstack/External/jobs: '<!DOCTYPE html>\\n<html>\\n\\n<head>\\n    <style>\\n        body {\\n  '\nTraceback (most recent call last):\n  File \"/home/runner/work/job-screener/job-screener/screener.py\", line 738, in run_source\n    return name, fn(), None\n                 ^^^^\n  File \"/home/runner/work/job-screener/job-screener/screener.py\", line 714, in <lambda>\n    s = [(n, lambda a=a: workday(*a)) for a in WORKDAY for n in [a[0]]]\n                         ^^^^^^^^^^^\nValueError: no JSON from https://browserstack.wd3.myworkdayjobs.com/wday/cxs/browserstack/External/jobs: '<!DOCTYPE html>\\n<html>\\n\\n<head>\\n    <style>\\n        body {\\n  '\n"
+   null
   ],
   "BlackRock": [
-   0,
-   "ValueError: no JSON from https://blackrock.wd1.myworkdayjobs.com/wday/cxs/blackrock/BlackRock_Professiona: '<!DOCTYPE html>\\n<html>\\n\\n<head>\\n    <style>\\n        body {\\n  '\nTraceback (most recent call last):\n  File \"/home/runner/work/job-screener/job-screener/screener.py\", line 738, in run_source\n    return name, fn(), None\n                 ^^^^\n  File \"/home/runner/work/job-screener/job-screener/screener.py\", line 714, in <lambda>\n    s = [(n, lambda a=a: workday(*a)) for a in WORKDAY for n in [a[0]]]\n                         ^^^^^^^^^^^\nValueError: no JSON from https://blackrock.wd1.myworkdayjobs.com/wday/cxs/blackrock/BlackRock_Professiona: '<!DOCTYPE html>\\n<html>\\n\\n<head>\\n    <style>\\n        body {\\n  '\n"
+   3,
+   null
   ],
   "Postman": [
    1,
@@ -7783,16 +7823,16 @@
    "ValueError: no JSON from https://philips.wd3.myworkdayjobs.com/wday/cxs/philips/jobs-and-careers/jobs: '<!DOCTYPE html>\\n<html>\\n\\n<head>\\n    <style>\\n        body {\\n  '\nTraceback (most recent call last):\n  File \"/home/runner/work/job-screener/job-screener/screener.py\", line 738, in run_source\n    return name, fn(), None\n                 ^^^^\n  File \"/home/runner/work/job-screener/job-screener/screener.py\", line 714, in <lambda>\n    s = [(n, lambda a=a: workday(*a)) for a in WORKDAY for n in [a[0]]]\n                         ^^^^^^^^^^^\nValueError: no JSON from https://philips.wd3.myworkdayjobs.com/wday/cxs/philips/jobs-and-careers/jobs: '<!DOCTYPE html>\\n<html>\\n\\n<head>\\n    <style>\\n        body {\\n  '\n"
   ],
   "Shell": [
-   0,
-   "ValueError: no JSON from https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/ShellCareers/jobs: '<!DOCTYPE html>\\n<html>\\n\\n<head>\\n    <style>\\n        body {\\n  '\nTraceback (most recent call last):\n  File \"/home/runner/work/job-screener/job-screener/screener.py\", line 738, in run_source\n    return name, fn(), None\n                 ^^^^\n  File \"/home/runner/work/job-screener/job-screener/screener.py\", line 714, in <lambda>\n    s = [(n, lambda a=a: workday(*a)) for a in WORKDAY for n in [a[0]]]\n                         ^^^^^^^^^^^\nValueError: no JSON from https://shell.wd3.myworkdayjobs.com/wday/cxs/shell/ShellCareers/jobs: '<!DOCTYPE html>\\n<html>\\n\\n<head>\\n    <style>\\n        body {\\n  '\n"
+   1,
+   null
   ],
   "Nike": [
    0,
    null
   ],
   "Fidelity": [
-   0,
-   "ValueError: no JSON from https://fmr.wd1.myworkdayjobs.com/wday/cxs/fmr/FidelityCareers/jobs: '<!DOCTYPE html>\\n<html>\\n\\n<head>\\n    <style>\\n        body {\\n  '\nTraceback (most recent call last):\n  File \"/home/runner/work/job-screener/job-screener/screener.py\", line 738, in run_source\n    return name, fn(), None\n                 ^^^^\n  File \"/home/runner/work/job-screener/job-screener/screener.py\", line 714, in <lambda>\n    s = [(n, lambda a=a: workday(*a)) for a in WORKDAY for n in [a[0]]]\n                         ^^^^^^^^^^^\nValueError: no JSON from https://fmr.wd1.myworkdayjobs.com/wday/cxs/fmr/FidelityCareers/jobs: '<!DOCTYPE html>\\n<html>\\n\\n<head>\\n    <style>\\n        body {\\n  '\n"
+   2,
+   null
   ],
   "State Street": [
    0,
@@ -7819,12 +7859,12 @@
    null
   ],
   "SS&C": [
-   0,
-   "ValueError: no JSON from https://ssctech.wd1.myworkdayjobs.com/wday/cxs/ssctech/SSCTechnologies/jobs: '<!DOCTYPE html>\\n<html>\\n\\n<head>\\n    <style>\\n        body {\\n  '\nTraceback (most recent call last):\n  File \"/home/runner/work/job-screener/job-screener/screener.py\", line 738, in run_source\n    return name, fn(), None\n                 ^^^^\n  File \"/home/runner/work/job-screener/job-screener/screener.py\", line 714, in <lambda>\n    s = [(n, lambda a=a: workday(*a)) for a in WORKDAY for n in [a[0]]]\n                         ^^^^^^^^^^^\nValueError: no JSON from https://ssctech.wd1.myworkdayjobs.com/wday/cxs/ssctech/SSCTechnologies/jobs: '<!DOCTYPE html>\\n<html>\\n\\n<head>\\n    <style>\\n        body {\\n  '\n"
+   2,
+   null
   ],
   "Millennium": [
    0,
-   "ValueError: no JSON from https://mlp.wd5.myworkdayjobs.com/wday/cxs/mlp/mlpcareers/jobs: '<!DOCTYPE html>\\n<html>\\n\\n<head>\\n    <style>\\n        body {\\n  '\nTraceback (most recent call last):\n  File \"/home/runner/work/job-screener/job-screener/screener.py\", line 738, in run_source\n    return name, fn(), None\n                 ^^^^\n  File \"/home/runner/work/job-screener/job-screener/screener.py\", line 714, in <lambda>\n    s = [(n, lambda a=a: workday(*a)) for a in WORKDAY for n in [a[0]]]\n                         ^^^^^^^^^^^\nValueError: no JSON from https://mlp.wd5.myworkdayjobs.com/wday/cxs/mlp/mlpcareers/jobs: '<!DOCTYPE html>\\n<html>\\n\\n<head>\\n    <style>\\n        body {\\n  '\n"
+   null
   ],
   "Arcesium": [
    7,
@@ -7891,7 +7931,7 @@
    null
   ],
   "Paytm": [
-   22,
+   23,
    null
   ],
   "Mindtickle": [
@@ -7951,7 +7991,7 @@
    null
   ],
   "Oracle": [
-   7,
+   8,
    null
   ],
   "JPMorgan Chase": [
@@ -7987,7 +8027,7 @@
    null
   ],
   "Standard Chartered": [
-   16,
+   13,
    null
   ],
   "Juspay": [
@@ -8051,24 +8091,17 @@
    null
   ],
   "Tesco": [
-   10,
+   7,
    null
   ]
  },
  "latest": [
-  "InMobi:8493823",
-  "Bosch:744000168174154",
-  "JPMorgan Chase:210814687",
-  "JPMorgan Chase:210817343",
-  "JPMorgan Chase:210818116",
-  "JPMorgan Chase:210814688",
-  "JPMorgan Chase:210773697",
-  "Qualcomm:446722808094",
-  "Qualcomm:446721049044",
-  "Licious:1664",
-  "Amazon:10620754",
-  "Google:88058002174550726",
-  "Tesco:223193"
+  "BlackRock:/job/Bengaluru-India/Fund-Accounting--Aladdin-Data--Associate_R267483",
+  "Shell:/job/Bangalore-RMZ-ECO-WORLD/Digital-Forensics---Insider-Risk-Analyst_R212326",
+  "Paytm:ad86b3f8-98f6-4bbe-b36e-46bd33308f0a",
+  "Oracle:354748",
+  "Google:77739497864733382",
+  "Google:97298435333333702"
  ],
- "latest_at": "21 Dec, 02:18 PM"
+ "latest_at": "22 Dec, 12:22 AM"
 }
