@@ -229,12 +229,21 @@ def closing_date(text):
 
 # ---------------------------------------------------------------- adapters
 WORKDAY_LOCK = threading.Lock()
+WORKDAY_FAILS = [0]  # failed requests in a row
 
 
 def workday_http(url, data=None):
     """Workday limits requests across all its customers' sites together, so make them one at a time."""
     with WORKDAY_LOCK:
-        return http(url, data)
+        if WORKDAY_FAILS[0] >= 2:  # it is refusing us: stop asking until the next run
+            raise ValueError("skipped, Workday is refusing requests this run")
+        try:
+            d = http(url, data)
+        except ValueError:
+            WORKDAY_FAILS[0] += 1
+            raise
+        WORKDAY_FAILS[0] = 0
+        return d
 
 
 def load_state(path, default):
