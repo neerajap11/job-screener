@@ -9,6 +9,7 @@ import json
 import re
 import subprocess
 import sys
+import threading
 import time
 import traceback
 from concurrent.futures import ThreadPoolExecutor
@@ -88,18 +89,31 @@ WORKDAY = [  # name, tenant, wdN, site
     ("Broadridge", "broadridge", "wd5", "Careers"),
     ("SS&C", "ssctech", "wd1", "SSCTechnologies"),
     ("Millennium", "mlp", "wd5", "mlpcareers"),
+    ("HUL / Unilever", "unilever", "wd3", "Unilever_Experienced_Professionals"),
+    ("Diageo", "diageo", "wd3", "Diageo_Careers"),
+    ("Mondelez", "mdlz", "wd3", "External"),
+    ("Cohesity", "cohesity", "wd5", "Cohesity_Careers"),
+    ("CrowdStrike", "crowdstrike", "wd5", "crowdstrikecareers"),
 ]
 GREENHOUSE = [("Arcesium", "arcesiumllc"), ("Razorpay", "razorpaysoftwareprivatelimited"),
               ("Groww", "groww"), ("Slice", "slice"), ("InMobi", "inmobi"),
               ("Stripe", "stripe"), ("Databricks", "databricks"), ("Okta", "okta"), ("Twilio", "twilio"),
               ("Airbnb", "airbnb"), ("Agoda", "agoda"), ("AQR", "aqr"), ("WorldQuant", "worldquant"),
-              ("Squarepoint", "squarepointcapital")]
+              ("Squarepoint", "squarepointcapital"),
+              ("Zscaler", "zscaler"), ("MongoDB", "mongodb"), ("Cloudflare", "cloudflare"), ("Rubrik", "rubrik"),
+              ("Elastic", "elastic"), ("Commvault", "commvault"), ("HighRadius", "highradius"), ("Zenoti", "zenoti"),
+              ("Observe.AI", "observeai"), ("Workato", "workato"), ("Druva", "druva"), ("TrueFoundry", "truefoundry"),
+              ("Tide India", "tide"), ("Lattice", "lattice"), ("Remote", "remote")]
 LEVER = [("CRED", "cred"), ("Meesho", "meesho"), ("Paytm", "paytm"), ("Mindtickle", "mindtickle"), ("Fi Money", "fi"),
-         ("LinkedIn", "linkedin")]
+         ("LinkedIn", "linkedin"), ("FamPay", "fampay"), ("Hevo Data", "hevodata"), ("Pocket FM", "pocketfm")]
 SMARTRECRUITERS = [("ServiceNow", "servicenow"), ("Swiggy", "swiggy"),
                    ("Freshworks", "freshworks"), ("Unacademy", "unacademy"), ("PhonePe", "PHONEPELIMITED"),
-                   ("Lendingkart", "lendingkart"), ("ixigo", "ixigo"), ("Whatfix", "whatfix"), ("Bosch", "boschgroup")]
-ASHBY = [("Snowflake", "snowflake"), ("Atlan", "atlan")]
+                   ("Lendingkart", "lendingkart"), ("ixigo", "ixigo"), ("Whatfix", "whatfix"), ("Bosch", "boschgroup"),
+                   ("Refyne", "refyne"), ("Captain Fresh", "captainfresh"), ("Skillate", "skillate")]
+ASHBY = [("Snowflake", "snowflake"), ("Atlan", "atlan"), ("Sarvam AI", "sarvam"), ("SpotDraft", "spotdraft"),
+         ("Smallest AI", "smallest"), ("Bolna", "bolna")]
+KULA = [("Acko", "acko"), ("Cashfree", "cashfree"), ("Plum", "plumhq"), ("Neysa", "neysa"), ("Scapia", "scapia"),
+        ("Multiplier", "usemultiplier"), ("CleverTap", "clevertap"), ("MoEngage", "moengage")]
 ORACLE = [("Oracle", "eeho.fa.us2.oraclecloud.com", "CX_45001"),
           ("JPMorgan Chase", "jpmc.fa.oraclecloud.com", "CX_1001"),
           ("American Express", "egug.fa.us2.oraclecloud.com", "CX_1")]
@@ -117,6 +131,8 @@ NOT_COVERED = [
     "Siemens, Walmart Global Tech (no readable job feed found)",
     "Bank of America, UBS, Societe Generale, BNP Paribas, HDFC Bank, ICICI Bank, Axis Bank, Kotak, MSCI, Qube, "
     "Addepar (no readable job feed found)",
+    "Joveo, Sense, Phenom, Eightfold, Deel, Keka, Springworks, HROne, Zimyo, Leena AI, greytHR (no readable job feed found)",
+    "P&G, Nestle, PepsiCo, Reckitt, Coca-Cola, Arista, Juniper, VMware, Akamai, Confluent (no readable job feed found)",
     "Zoho (only support/sales roles listed)",
 ]
 
@@ -212,14 +228,32 @@ def closing_date(text):
 
 
 # ---------------------------------------------------------------- adapters
+WORKDAY_LOCK = threading.Lock()
+
+
+def workday_http(url, data=None):
+    """Workday limits requests across all its customers' sites together, so make them one at a time."""
+    with WORKDAY_LOCK:
+        return http(url, data)
+
+
+def load_state(path, default):
+    try:
+        return json.loads(path.read_text())
+    except (OSError, ValueError):
+        return default
+
+
 def workday(name, tenant, wd, site):
     base = f"https://{tenant}.{wd}.myworkdayjobs.com"
     api = f"{base}/wday/cxs/{tenant}/{site}"
+    known = {j["id"]: j for j in load_state(CURRENT_FILE, {}).get("jobs", []) if j["company"] == name}
+    history = load_state(SEEN_FILE, {})
     seen, out = set(), []
     for city in ["Bengaluru", "Bangalore", "Hyderabad"]:
         offset = 0
         while offset < 5000:
-            d = http(api + "/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": city})
+            d = workday_http(api + "/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": city})
             posts = d.get("jobPostings") or []
             for p in posts:
                 if p.get("externalPath") in seen or not title_ok(p.get("title", "")):
@@ -231,11 +265,17 @@ def workday(name, tenant, wd, site):
                 break
     jobs = []
     for p, city in out:
+        jid = f"{name}:{p['externalPath']}"
+        if jid in known:  # details were fetched in an earlier run
+            jobs.append(dict(known[jid]))
+            continue
+        if (history.get(jid, {}).get("years") or 0) > MAX_YEARS:
+            continue
         loc = p.get("locationsText", "")
         posted = rel_posted(p.get("postedOn"))
         desc, closes = None, ""
         try:
-            info = http(api + p["externalPath"]).get("jobPostingInfo", {})
+            info = workday_http(api + p["externalPath"]).get("jobPostingInfo", {})
             desc = strip_html(info.get("jobDescription"))
             loc = ", ".join([info.get("location", "")] + (info.get("additionalLocations") or []))
             posted = info.get("startDate") or posted
@@ -493,11 +533,11 @@ def tesco():
     return jobs
 
 
-def hsbc():
+def eightfold(name, host, domain):
     jobs, seen = [], set()
     for city in ["Bengaluru", "Hyderabad"]:
         for start in range(0, 3000, 10):
-            d = http(f"https://portal.careers.hsbc.com/api/apply/v2/jobs?domain=hsbc.com&location={city}&start={start}&num=10")
+            d = http(f"https://{host}/api/apply/v2/jobs?domain={domain}&location={city}&start={start}&num=10")
             pos = d.get("positions") or []
             for p in pos:
                 loc = "; ".join(p.get("locations") or [p.get("location", "")])
@@ -505,7 +545,7 @@ def hsbc():
                     continue
                 seen.add(p["id"])
                 posted = datetime.fromtimestamp(p["t_create"]).date().isoformat() if p.get("t_create") else ""
-                jobs.append(job("HSBC", p["id"], p["name"], loc, p.get("canonicalPositionUrl", ""), posted))
+                jobs.append(job(name, p["id"], p["name"], loc, p.get("canonicalPositionUrl", ""), posted))
             if not pos:
                 break
     return jobs
@@ -716,14 +756,16 @@ def sources():
     s += [(n, lambda n=n, b=b: lever(n, b)) for n, b in LEVER]
     s += [(n, lambda n=n, b=b: smartrecruiters(n, b)) for n, b in SMARTRECRUITERS]
     s += [(n, lambda n=n, b=b: ashby(n, b)) for n, b in ASHBY]
+    s += [(n, lambda n=n, b=b: kula(n, b)) for n, b in KULA]
     s += [(a[0], lambda a=a: oracle(*a)) for a in ORACLE]
     s += [("Microsoft", lambda: pcsx("Microsoft", "apply.careers.microsoft.com", "microsoft.com")),
           ("Qualcomm", lambda: pcsx("Qualcomm", "careers.qualcomm.com", "qualcomm.com")),
-          ("HSBC", hsbc), ("Atlassian", atlassian), ("Apple", apple), ("Intuit", intuit),
+          ("HSBC", lambda: eightfold("HSBC", "portal.careers.hsbc.com", "hsbc.com")),
+          ("NetApp", lambda: eightfold("NetApp", "netapp.eightfold.ai", "netapp.com")), ("Atlassian", atlassian), ("Apple", apple), ("Intuit", intuit),
           ("Standard Chartered", standard_chartered), ("Juspay", juspay), ("Lenskart", lenskart),
           ("Urban Company", urban_company), ("Licious", lambda: mynexthire("Licious", "licious")),
-          ("ShareChat", lambda: mynexthire("ShareChat", "sharechat")), ("Acko", lambda: kula("Acko", "acko")),
-          ("Cashfree", lambda: kula("Cashfree", "cashfree")), ("Rippling", lambda: rippling("Rippling", "rippling")),
+          ("ShareChat", lambda: mynexthire("ShareChat", "sharechat")),
+          ("Rippling", lambda: rippling("Rippling", "rippling")),
           ("Cars24", cars24), ("Navi", lambda: turbohire("Navi", "navi", "3e818601-0baa-429c-b6f8-4b21903ae0e6")),
           ("Jupiter", lambda: keka("Jupiter", "jupiter", "b5279857-cf81-4dde-a215-fc48957ee2b5"))]
     s += [("Amazon", amazon), ("Goldman Sachs", goldman),
@@ -896,7 +938,10 @@ def main():
     seen = json.loads(SEEN_FILE.read_text()) if SEEN_FILE.exists() else {}
     today = date.today().isoformat()
     status, current, new_jobs = {}, [], []
+    prev = load_state(CURRENT_FILE, {})
     for name, jobs, err in results:
+        if err:  # keep the last known roles until the site can be read again
+            jobs = [dict(j) for j in prev.get("jobs", []) if j["company"] == name]
         status[name] = (len(jobs), err)
         for j in jobs:
             if j["id"] in seen:
@@ -914,7 +959,6 @@ def main():
     SEEN_FILE.write_text(json.dumps(seen, indent=1))
     first_run = len(seen) == len(new_jobs)
     # "Just added" keeps the last run that found something, so the tab isn't emptied by a quiet run
-    prev = json.loads(CURRENT_FILE.read_text()) if CURRENT_FILE.exists() else {}
     if new_jobs and not first_run:
         latest, latest_at = [j["id"] for j in new_jobs], datetime.now().strftime("%d %b, %I:%M %p")
     else:
@@ -924,7 +968,7 @@ def main():
     new_count = render(current, seen, status, set(latest), latest_at)
     log = [f"Run {datetime.now():%Y-%m-%d %H:%M} took {time.time() - started:.0f}s; "
            f"{len(current)} matches, {len(new_jobs)} new this run"]
-    log += [f"  {n}: {c} jobs" + (f"  ERROR {e.splitlines()[0]}" if e else "") for n, (c, e) in sorted(status.items())]
+    log += [f"  {n}: {c} jobs" + (f" (kept from earlier)  ERROR {e.splitlines()[0]}" if e else "") for n, (c, e) in sorted(status.items())]
     LOG_FILE.write_text("\n".join(log) + "\n")
     print("\n".join(log))
     if new_jobs and not first_run:
