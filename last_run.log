@@ -1,59 +1,59 @@
-Run 2026-12-23 04:42 took 2283s; 897 matches, 3 new this run
+Run 2026-12-23 13:32 took 2295s; 898 matches, 20 new this run
   AQR: 3 jobs
   Acko: 8 jobs
-  Adobe: 6 jobs
+  Adobe: 4 jobs (kept from earlier)  ERROR ValueError: no JSON from https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
   Agoda: 0 jobs
   Airbnb: 0 jobs
-  Amazon: 331 jobs
+  Amazon: 327 jobs
   American Express: 2 jobs
-  Apple: 10 jobs
-  Arcesium: 7 jobs
+  Apple: 9 jobs
+  Arcesium: 8 jobs
   Atlan: 0 jobs
   Atlassian: 0 jobs
-  Autodesk: 0 jobs
+  Autodesk: 0 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
   Barclays: 0 jobs (kept from earlier)  ERROR ValueError: no JSON from https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Site_Ba: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
   BlackRock: 3 jobs
   Bolna: 3 jobs
-  Bosch: 37 jobs
-  Broadridge: 0 jobs
-  BrowserStack: 0 jobs
+  Bosch: 33 jobs
+  Broadridge: 0 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
+  BrowserStack: 0 jobs (kept from earlier)  ERROR ValueError: no JSON from https://browserstack.wd3.myworkdayjobs.com/wday/cxs/browserstack/External/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
   CRED: 4 jobs
   Captain Fresh: 1 jobs
   Cars24: 10 jobs
   Cashfree: 9 jobs
-  Cisco: 15 jobs
+  Cisco: 14 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
   Citi: 1 jobs
   CleverTap: 0 jobs
   Cloudflare: 0 jobs
-  Cohesity: 1 jobs
+  Cohesity: 1 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
   Commvault: 1 jobs
-  CrowdStrike: 0 jobs
+  CrowdStrike: 0 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
   D. E. Shaw: 9 jobs
   Databricks: 2 jobs
   Deutsche Bank: 0 jobs (kept from earlier)  ERROR ValueError: no JSON from https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
-  Diageo: 0 jobs (kept from earlier)  ERROR ValueError: no JSON from https://diageo.wd3.myworkdayjobs.com/wday/cxs/diageo/Diageo_Careers/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
+  Diageo: 0 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
   Druva: 0 jobs
   Elastic: 0 jobs
   Expedia: 0 jobs
-  FactSet: 7 jobs
+  FactSet: 7 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
   FamPay: 1 jobs
   Fi Money: 0 jobs
-  Fidelity: 2 jobs
+  Fidelity: 2 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
   Freshworks: 0 jobs
   Goldman Sachs: 44 jobs
-  Google: 35 jobs
+  Google: 34 jobs
   Groww: 2 jobs
-  HSBC: 2 jobs
-  HUL / Unilever: 0 jobs (kept from earlier)  ERROR ValueError: no JSON from https://unilever.wd3.myworkdayjobs.com/wday/cxs/unilever/Unilever_Experienced_Pr: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
+  HSBC: 3 jobs
+  HUL / Unilever: 0 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
   Hevo Data: 6 jobs
   HighRadius: 2 jobs
   InMobi: 11 jobs
-  Intel: 0 jobs
+  Intel: 0 jobs (kept from earlier)  ERROR ValueError: no JSON from https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
   Intuit: 3 jobs
-  Invesco: 5 jobs
-  JPMorgan Chase: 48 jobs
+  Invesco: 5 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
+  JPMorgan Chase: 49 jobs
   Jupiter: 2 jobs
-  Juspay: 10 jobs
+  Juspay: 11 jobs
   Lattice: 0 jobs
   Lendingkart: 0 jobs
   Lenskart: 2 jobs
@@ -61,47 +61,47 @@ Run 2026-12-23 04:42 took 2283s; 897 matches, 3 new this run
   LinkedIn: 0 jobs
   Lowe's: 4 jobs
   Mastercard: 0 jobs
-  Meesho: 14 jobs
+  Meesho: 15 jobs
   Microsoft: 9 jobs
-  Millennium: 0 jobs
+  Millennium: 0 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
   Mindtickle: 1 jobs
   MoEngage: 2 jobs
-  Mondelez: 0 jobs (kept from earlier)  ERROR ValueError: no JSON from https://mdlz.wd3.myworkdayjobs.com/wday/cxs/mdlz/External/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
+  Mondelez: 0 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
   MongoDB: 0 jobs
-  Morgan Stanley: 1 jobs
+  Morgan Stanley: 2 jobs
   Multiplier: 13 jobs
-  Nasdaq: 0 jobs
+  Nasdaq: 0 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
   Navi: 22 jobs
   NetApp: 11 jobs
   Neysa: 0 jobs
-  Nike: 0 jobs
-  Northern Trust: 0 jobs (kept from earlier)  ERROR ValueError: no JSON from https://ntrs.wd1.myworkdayjobs.com/wday/cxs/ntrs/northerntrust/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
+  Nike: 0 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
+  Northern Trust: 0 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
   Novartis: 0 jobs (kept from earlier)  ERROR ValueError: no JSON from https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
-  Nvidia: 1 jobs
+  Nvidia: 1 jobs (kept from earlier)  ERROR ValueError: no JSON from https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jo: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
   Observe.AI: 0 jobs
   Okta: 5 jobs
   Oracle: 4 jobs
-  PayPal: 0 jobs
+  PayPal: 0 jobs (kept from earlier)  ERROR ValueError: no JSON from https://paypal.wd1.myworkdayjobs.com/wday/cxs/paypal/jobs/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
   Paytm: 23 jobs
-  Philips: 4 jobs
+  Philips: 2 jobs (kept from earlier)  ERROR ValueError: no JSON from https://philips.wd3.myworkdayjobs.com/wday/cxs/philips/jobs-and-careers/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
   PhonePe: 24 jobs
   Plum: 10 jobs
   Pocket FM: 0 jobs
   Postman: 1 jobs
-  Qualcomm: 15 jobs
-  Razorpay: 10 jobs
+  Qualcomm: 16 jobs
+  Razorpay: 11 jobs
   Refyne: 0 jobs
   Remote: 0 jobs
   Rippling: 0 jobs (kept from earlier)  ERROR ValueError: no JSON from https://ats.rippling.com/api/v2/board/rippling/jobs?page=0&pageSize=100: '<!DOCTYPE html><html lang="en-US"><head><title>Just a moment'
   Rubrik: 5 jobs
-  SS&C: 2 jobs
+  SS&C: 2 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
   Salesforce: 3 jobs
   Samsung: 0 jobs (kept from earlier)  ERROR ValueError: no JSON from https://sec.wd3.myworkdayjobs.com/wday/cxs/sec/Samsung_Careers/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
   Sarvam AI: 2 jobs
   Scapia: 0 jobs
   ServiceNow: 0 jobs
   ShareChat: 0 jobs
-  Shell: 0 jobs
+  Shell: 0 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
   Skillate: 0 jobs
   Slice: 0 jobs
   Smallest AI: 0 jobs
@@ -109,23 +109,23 @@ Run 2026-12-23 04:42 took 2283s; 897 matches, 3 new this run
   SpotDraft: 2 jobs
   Sprinklr: 0 jobs
   Squarepoint: 0 jobs
-  Standard Chartered: 14 jobs
-  State Street: 14 jobs
+  Standard Chartered: 11 jobs
+  State Street: 14 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
   Stripe: 6 jobs
   Swiggy: 9 jobs
-  Target: 4 jobs
-  Tesco: 11 jobs
+  Target: 4 jobs (kept from earlier)  ERROR ValueError: no JSON from https://target.wd5.myworkdayjobs.com/wday/cxs/target/targetcareers/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
+  Tesco: 10 jobs
   Tide India: 2 jobs
   TrueFoundry: 0 jobs
   Twilio: 0 jobs
   Unacademy: 0 jobs
   Urban Company: 1 jobs
-  Visa: 4 jobs
-  Wells Fargo: 5 jobs
+  Visa: 5 jobs
+  Wells Fargo: 9 jobs
   Whatfix: 0 jobs
   Workato: 0 jobs
-  Workday: 0 jobs
+  Workday: 0 jobs (kept from earlier)  ERROR ValueError: no JSON from https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
   WorldQuant: 0 jobs
-  Zenoti: 10 jobs
+  Zenoti: 11 jobs
   Zscaler: 2 jobs
   ixigo: 0 jobs
