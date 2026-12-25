@@ -1,7 +1,7 @@
-Run 2026-12-25 13:10 took 1151s; 885 matches, 2 new this run
+Run 2026-12-25 22:47 took 1706s; 881 matches, 0 new this run
   AQR: 3 jobs
   Acko: 8 jobs
-  Adobe: 4 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
+  Adobe: 5 jobs
   Agoda: 0 jobs
   Airbnb: 0 jobs
   Amazon: 326 jobs
@@ -11,7 +11,7 @@ Run 2026-12-25 13:10 took 1151s; 885 matches, 2 new this run
   Atlan: 0 jobs
   Atlassian: 0 jobs
   Autodesk: 0 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
-  Barclays: 0 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
+  Barclays: 0 jobs (kept from earlier)  ERROR ValueError: no JSON from https://barclays.wd3.myworkdayjobs.com/wday/cxs/barclays/External_Career_Site_Ba: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
   BlackRock: 3 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
   Bolna: 3 jobs
   Bosch: 31 jobs
@@ -22,7 +22,7 @@ Run 2026-12-25 13:10 took 1151s; 885 matches, 2 new this run
   Cars24: 10 jobs
   Cashfree: 9 jobs
   Cisco: 14 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
-  Citi: 1 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
+  Citi: 1 jobs
   CleverTap: 0 jobs
   Cloudflare: 0 jobs
   Cohesity: 1 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
@@ -30,7 +30,7 @@ Run 2026-12-25 13:10 took 1151s; 885 matches, 2 new this run
   CrowdStrike: 0 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
   D. E. Shaw: 9 jobs
   Databricks: 2 jobs
-  Deutsche Bank: 0 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
+  Deutsche Bank: 0 jobs (kept from earlier)  ERROR ValueError: no JSON from https://db.wd3.myworkdayjobs.com/wday/cxs/db/DBWebsite/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
   Diageo: 0 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
   Druva: 0 jobs
   Elastic: 0 jobs
@@ -43,7 +43,7 @@ Run 2026-12-25 13:10 took 1151s; 885 matches, 2 new this run
   Goldman Sachs: 43 jobs
   Google: 35 jobs
   Groww: 2 jobs
-  HSBC: 5 jobs
+  HSBC: 3 jobs
   HUL / Unilever: 0 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
   Hevo Data: 6 jobs
   HighRadius: 2 jobs
@@ -59,7 +59,7 @@ Run 2026-12-25 13:10 took 1151s; 885 matches, 2 new this run
   Lenskart: 2 jobs
   Licious: 2 jobs
   LinkedIn: 0 jobs
-  Lowe's: 4 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
+  Lowe's: 4 jobs (kept from earlier)  ERROR ValueError: no JSON from https://lowes.wd5.myworkdayjobs.com/wday/cxs/lowes/LWS_External_CS/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
   Mastercard: 0 jobs
   Meesho: 16 jobs
   Microsoft: 7 jobs
@@ -68,7 +68,7 @@ Run 2026-12-25 13:10 took 1151s; 885 matches, 2 new this run
   MoEngage: 2 jobs
   Mondelez: 0 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
   MongoDB: 0 jobs
-  Morgan Stanley: 1 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
+  Morgan Stanley: 1 jobs
   Multiplier: 13 jobs
   Nasdaq: 0 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
   Navi: 22 jobs
@@ -76,7 +76,7 @@ Run 2026-12-25 13:10 took 1151s; 885 matches, 2 new this run
   Neysa: 0 jobs
   Nike: 0 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
   Northern Trust: 0 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
-  Novartis: 0 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
+  Novartis: 0 jobs (kept from earlier)  ERROR ValueError: no JSON from https://novartis.wd3.myworkdayjobs.com/wday/cxs/novartis/Novartis_Careers/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
   Nvidia: 1 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
   Observe.AI: 0 jobs
   Okta: 5 jobs
@@ -95,7 +95,7 @@ Run 2026-12-25 13:10 took 1151s; 885 matches, 2 new this run
   Rippling: 0 jobs (kept from earlier)  ERROR ValueError: no JSON from https://ats.rippling.com/api/v2/board/rippling/jobs?page=0&pageSize=100: '<!DOCTYPE html><html lang="en-US"><head><title>Just a moment'
   Rubrik: 4 jobs
   SS&C: 2 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
-  Salesforce: 3 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
+  Salesforce: 3 jobs
   Samsung: 0 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
   Sarvam AI: 2 jobs
   Scapia: 0 jobs
@@ -109,11 +109,11 @@ Run 2026-12-25 13:10 took 1151s; 885 matches, 2 new this run
   SpotDraft: 2 jobs
   Sprinklr: 0 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
   Squarepoint: 0 jobs
-  Standard Chartered: 11 jobs
+  Standard Chartered: 9 jobs
   State Street: 14 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
   Stripe: 5 jobs
   Swiggy: 7 jobs
-  Target: 6 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
+  Target: 6 jobs
   Tesco: 10 jobs
   Tide India: 1 jobs
   TrueFoundry: 0 jobs
@@ -124,7 +124,7 @@ Run 2026-12-25 13:10 took 1151s; 885 matches, 2 new this run
   Wells Fargo: 3 jobs (kept from earlier)  ERROR ValueError: no JSON from https://wf.wd1.myworkdayjobs.com/wday/cxs/wf/WellsFargoJobs/jobs: '<!DOCTYPE html>\n<html>\n\n<head>\n    <style>\n        body {\n  '
   Whatfix: 0 jobs
   Workato: 0 jobs
-  Workday: 0 jobs (kept from earlier)  ERROR ValueError: skipped, Workday is refusing requests this run
+  Workday: 0 jobs
   WorldQuant: 0 jobs
   Zenoti: 12 jobs
   Zscaler: 2 jobs
