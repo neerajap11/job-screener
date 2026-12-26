@@ -4,9 +4,12 @@ Checks company job feeds, keeps MBA-type roles needing <= MAX_YEARS experience,
 tracks which jobs are new, writes jobs.html and sends a macOS notification.
 Run:  python3 screener.py
 """
+import base64
 import html
 import json
+import os
 import re
+import shutil
 import subprocess
 import sys
 import threading
@@ -22,11 +25,14 @@ SEEN_FILE = HERE / "seen_jobs.json"
 REPORT_FILE = HERE / "jobs.html"
 LOG_FILE = HERE / "last_run.log"
 CURRENT_FILE = HERE / "current_jobs.json"
+WORKDAY_FILE = HERE / "workday_jobs.json"   # fetched by the Mac, read by the GitHub run
 
 # ---------------------------------------------------------------- settings
 CITIES = ["bengaluru", "bangalore", "hyderabad"]
 MAX_YEARS = 8
 MAX_AGE_DAYS = 90            # hide roles posted longer ago than this (roles without a date are kept)
+WORKDAY_STALE_DAYS = 7       # report a Workday company as failed when the Mac has not refreshed it for this long
+REPO, REPO_USER = "neerajap11/job-screener", "neerajap11"
 NEW_DAYS = 7                 # NEW badge: posted within this many days (or first seen, when a site gives no date)
 OPEN_PAGE_WHEN_NEW = True    # open jobs.html in the browser when new jobs are found
 
@@ -243,6 +249,7 @@ def workday_http(url, data=None):
             WORKDAY_FAILS[0] += 1
             raise
         WORKDAY_FAILS[0] = 0
+        time.sleep(1)
         return d
 
 
@@ -253,49 +260,88 @@ def load_state(path, default):
         return default
 
 
-def workday(name, tenant, wd, site):
+def workday(name, tenant, wd, site, old):
+    """Fetch one company. `old` is its entry from the last fetch, so known roles are not fetched again."""
     base = f"https://{tenant}.{wd}.myworkdayjobs.com"
     api = f"{base}/wday/cxs/{tenant}/{site}"
-    known = {j["id"]: j for j in load_state(CURRENT_FILE, {}).get("jobs", []) if j["company"] == name}
-    history = load_state(SEEN_FILE, {})
-    seen, out = set(), []
+    known, elsewhere = {j["id"]: j for j in old.get("jobs", [])}, set(old.get("elsewhere", []))
+    out = {}
     for city in ["Bengaluru", "Bangalore", "Hyderabad"]:
         offset = 0
         while offset < 5000:
             d = workday_http(api + "/jobs", {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": city})
             posts = d.get("jobPostings") or []
             for p in posts:
-                if p.get("externalPath") in seen or not title_ok(p.get("title", "")):
-                    continue
-                seen.add(p["externalPath"])
-                out.append((p, city))
+                if p.get("externalPath") and title_ok(p.get("title", "")):
+                    out.setdefault(p["externalPath"], p)
             offset += 20
             if not posts or offset >= d.get("total", 0):
                 break
-    jobs = []
-    for p, city in out:
-        jid = f"{name}:{p['externalPath']}"
-        if jid in known:  # details were fetched in an earlier run
-            jobs.append(dict(known[jid]))
+    jobs, not_here = [], []
+    for path, p in out.items():
+        jid = f"{name}:{path}"
+        if jid in known:
+            jobs.append(known[jid])
             continue
-        if (history.get(jid, {}).get("years") or 0) > MAX_YEARS:
+        if jid in elsewhere:
+            not_here.append(jid)
             continue
-        loc = p.get("locationsText", "")
-        posted = rel_posted(p.get("postedOn"))
-        desc, closes = None, ""
-        try:
-            info = workday_http(api + p["externalPath"]).get("jobPostingInfo", {})
-            desc = strip_html(info.get("jobDescription"))
-            loc = ", ".join([info.get("location", "")] + (info.get("additionalLocations") or []))
-            posted = info.get("startDate") or posted
-            closes = info.get("endDate") or ""
-        except Exception:
-            pass
+        info = workday_http(api + path).get("jobPostingInfo") or {}
+        loc = ", ".join([info.get("location") or p.get("locationsText", "")] + (info.get("additionalLocations") or []))
         if not in_city(loc):
+            not_here.append(jid)
             continue
-        jobs.append(job(name, p["externalPath"], p["title"], loc, f"{base}/{site}{p['externalPath']}",
-                        posted, desc, closes))
-    return jobs
+        j = job(name, path, p["title"], loc, f"{base}/{site}{path}", info.get("startDate") or rel_posted(p.get("postedOn")),
+                strip_html(info.get("jobDescription")), info.get("endDate") or "")
+        j["years"] = min_years(j.pop("desc") or "")
+        jobs.append(j)
+    return {"at": date.today().isoformat(), "jobs": jobs, "elsewhere": not_here}
+
+
+def fetch_workday():
+    """Runs on the Mac: Workday refuses GitHub's servers. Longest-untried first, so every company
+    gets its turn even when a run is cut short or some sites keep refusing."""
+    data, done = load_state(WORKDAY_FILE, {}), 0
+    for a in sorted(WORKDAY, key=lambda a: data.get(a[0], {}).get("tried", "")):
+        if WORKDAY_FAILS[0] >= 2:
+            break
+        entry = data.setdefault(a[0], {})
+        entry["tried"] = datetime.now().isoformat(timespec="seconds")
+        try:
+            entry.update(workday(*a, entry))
+            done += 1
+        except Exception as e:
+            print(f"Workday {a[0]}: {type(e).__name__}: {str(e)[:150]}", flush=True)
+        WORKDAY_FILE.write_text(json.dumps(data, indent=1))
+    print(f"Workday: {done} of {len(WORKDAY)} companies refreshed", flush=True)
+    return done
+
+
+def push_workday():
+    """Send only workday_jobs.json to the repo, for the next GitHub run to use."""
+    gh = shutil.which("gh") or "/opt/homebrew/bin/gh"
+    token = subprocess.run([gh, "auth", "token", "--user", REPO_USER], capture_output=True, text=True, timeout=30).stdout.strip()
+    if not token:
+        raise RuntimeError(f"GitHub sign-in for {REPO_USER} not found")
+    env, api = {**os.environ, "GH_TOKEN": token}, f"repos/{REPO}/contents/{WORKDAY_FILE.name}"
+    old = subprocess.run([gh, "api", api, "--jq", ".sha"], capture_output=True, text=True, env=env, timeout=60)
+    body = {"message": "Update Workday roles from the Mac", "content": base64.b64encode(WORKDAY_FILE.read_bytes()).decode()}
+    if old.returncode == 0:
+        body["sha"] = old.stdout.strip()
+    r = subprocess.run([gh, "api", "-X", "PUT", api, "--input", "-", "--jq", ".commit.sha"], input=json.dumps(body),
+                       capture_output=True, text=True, env=env, timeout=120)
+    if r.returncode:
+        raise RuntimeError(r.stderr.strip()[:200])
+    print("Workday roles sent to GitHub:", r.stdout.strip()[:7], flush=True)
+
+
+def workday_saved(name):
+    entry = load_state(WORKDAY_FILE, {}).get(name)
+    if not entry or "at" not in entry:
+        raise ValueError("not fetched by the Mac yet")
+    if (date.today() - date.fromisoformat(entry["at"])).days > WORKDAY_STALE_DAYS:
+        raise ValueError(f"not refreshed by the Mac since {entry['at']}")
+    return entry["jobs"]
 
 
 def greenhouse(name, board):
@@ -760,7 +806,7 @@ def keka(name, sub, portal):
 
 
 def sources():
-    s = [(n, lambda a=a: workday(*a)) for a in WORKDAY for n in [a[0]]]
+    s = [(n, lambda n=n: workday_saved(n)) for n, *_ in WORKDAY]
     s += [(n, lambda n=n, b=b: greenhouse(n, b)) for n, b in GREENHOUSE]
     s += [(n, lambda n=n, b=b: lever(n, b)) for n, b in LEVER]
     s += [(n, lambda n=n, b=b: smartrecruiters(n, b)) for n, b in SMARTRECRUITERS]
@@ -941,6 +987,14 @@ def main():
         render(cur["jobs"], json.loads(SEEN_FILE.read_text()), {k: tuple(v) for k, v in cur["status"].items()},
                set(cur.get("latest", [])), cur.get("latest_at", ""))
         return
+    if ON_MAC:
+        try:
+            if fetch_workday():
+                push_workday()
+        except Exception as e:
+            print(f"Workday roles not sent to GitHub: {e}", flush=True)
+        if "--workday" in sys.argv:  # only refresh and send the Workday companies
+            return
     started = time.time()
     with ThreadPoolExecutor(8) as ex:
         results = list(ex.map(run_source, sources()))
@@ -955,7 +1009,7 @@ def main():
         for j in jobs:
             if j["id"] in seen:
                 j["years"] = seen[j["id"]].get("years")
-            else:
+            elif "years" not in j:
                 j["years"] = min_years(j.pop("desc", None) or "")
             j.pop("desc", None)
             if j["years"] is not None and j["years"] > MAX_YEARS:
