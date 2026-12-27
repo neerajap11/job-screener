@@ -1,17 +1,17 @@
-Run 2026-12-27 03:54 took 1405s; 871 matches, 0 new this run
+Run 2026-12-27 12:42 took 1185s; 864 matches, 0 new this run
   AQR: 3 jobs
   Acko: 8 jobs
   Adobe: 4 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Agoda: 0 jobs
   Airbnb: 0 jobs
-  Amazon: 324 jobs
+  Amazon: 323 jobs
   American Express: 1 jobs
   Apple: 9 jobs
   Arcesium: 8 jobs
   Atlan: 0 jobs
   Atlassian: 0 jobs
   Autodesk: 0 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
-  Barclays: 0 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
+  Barclays: 0 jobs
   BlackRock: 3 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Bolna: 3 jobs
   Bosch: 31 jobs
@@ -49,7 +49,7 @@ Run 2026-12-27 03:54 took 1405s; 871 matches, 0 new this run
   HighRadius: 2 jobs
   InMobi: 11 jobs
   Intel: 0 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
-  Intuit: 3 jobs
+  Intuit: 2 jobs
   Invesco: 5 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   JPMorgan Chase: 41 jobs
   Jupiter: 2 jobs
@@ -59,7 +59,7 @@ Run 2026-12-27 03:54 took 1405s; 871 matches, 0 new this run
   Lenskart: 2 jobs
   Licious: 2 jobs
   LinkedIn: 0 jobs
-  Lowe's: 4 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
+  Lowe's: 3 jobs
   Mastercard: 0 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Meesho: 16 jobs
   Microsoft: 7 jobs
@@ -89,7 +89,7 @@ Run 2026-12-27 03:54 took 1405s; 871 matches, 0 new this run
   Pocket FM: 0 jobs
   Postman: 1 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Qualcomm: 16 jobs
-  Razorpay: 10 jobs
+  Razorpay: 9 jobs
   Refyne: 0 jobs
   Remote: 0 jobs
   Rippling: 0 jobs (kept from earlier)  ERROR ValueError: no JSON from https://ats.rippling.com/api/v2/board/rippling/jobs?page=0&pageSize=100: '<!DOCTYPE html><html lang="en-US"><head><title>Just a moment'
@@ -109,7 +109,7 @@ Run 2026-12-27 03:54 took 1405s; 871 matches, 0 new this run
   SpotDraft: 2 jobs
   Sprinklr: 0 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Squarepoint: 0 jobs
-  Standard Chartered: 9 jobs
+  Standard Chartered: 6 jobs
   State Street: 14 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Stripe: 5 jobs
   Swiggy: 7 jobs
@@ -120,7 +120,7 @@ Run 2026-12-27 03:54 took 1405s; 871 matches, 0 new this run
   Twilio: 0 jobs
   Unacademy: 0 jobs
   Urban Company: 1 jobs
-  Visa: 5 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
+  Visa: 5 jobs
   Wells Fargo: 3 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Whatfix: 0 jobs
   Workato: 0 jobs

@@ -412,16 +412,6 @@
   },
   {
    "company": "Lowe's",
-   "id": "Lowe's:/job/Bengaluru/IND-Manager-Contact-Center-Ops_JR-02697948-1",
-   "title": "IND_Manager_Contact Center Ops",
-   "location": "Bengaluru",
-   "url": "https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Bengaluru/IND-Manager-Contact-Center-Ops_JR-02697948-1",
-   "posted": "2026-12-07",
-   "closes": "",
-   "years": 4
-  },
-  {
-   "company": "Lowe's",
    "id": "Lowe's:/job/Bengaluru/Associate---O2C_JR-02660102",
    "title": "Associate - O2C",
    "location": "Bengaluru",
@@ -892,16 +882,6 @@
   },
   {
    "company": "Razorpay",
-   "id": "Razorpay:4764692005",
-   "title": "Analyst, Risk Management",
-   "location": "Bengaluru",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764692005",
-   "posted": "2026-12-15",
-   "closes": "",
-   "years": 2
-  },
-  {
-   "company": "Razorpay",
    "id": "Razorpay:4759465005",
    "title": "Product Manager II",
    "location": "Bengaluru",
@@ -972,21 +952,21 @@
   },
   {
    "company": "Razorpay",
-   "id": "Razorpay:4749337005",
-   "title": "Senior Product Manager",
-   "location": "Bengaluru",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005",
-   "posted": "2026-11-09",
-   "closes": "",
-   "years": 2
-  },
-  {
-   "company": "Razorpay",
    "id": "Razorpay:4694507005",
    "title": "Senior Product Manager",
    "location": "Bengaluru",
    "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694507005",
    "posted": "2026-05-18",
+   "closes": "",
+   "years": 2
+  },
+  {
+   "company": "Razorpay",
+   "id": "Razorpay:4749337005",
+   "title": "Senior Product Manager",
+   "location": "Bengaluru",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005",
+   "posted": "2026-11-09",
    "closes": "",
    "years": 2
   },
@@ -3462,16 +3442,6 @@
   },
   {
    "company": "Microsoft",
-   "id": "Microsoft:1970393557114741",
-   "title": "Process Program Manager",
-   "location": "India, Karnataka, Bangalore",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114741",
-   "posted": "2026-12-14",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Microsoft",
    "id": "Microsoft:1970393557051029",
    "title": "Consulting Project Management",
    "location": "India, Uttar Pradesh, Noida; India, Maharashtra, Mumbai; India, Karnataka, Bangalore",
@@ -3482,11 +3452,21 @@
   },
   {
    "company": "Microsoft",
-   "id": "Microsoft:1970393557096844",
-   "title": "Senior Technical Program Manager, Region Design",
-   "location": "India, Telangana, Hyderabad; Singapore, Singapore, Singapore; Japan, Tokyo-to, Tokyo; Australia, New South Wales, Sydney",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557096844",
-   "posted": "2026-12-01",
+   "id": "Microsoft:1970393557114741",
+   "title": "Process Program Manager",
+   "location": "India, Karnataka, Bangalore",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557114741",
+   "posted": "2026-12-14",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Microsoft",
+   "id": "Microsoft:1970393557131477",
+   "title": "Senior Product Manager",
+   "location": "India, Telangana, Hyderabad",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557131477",
+   "posted": "2026-12-10",
    "closes": "",
    "years": null
   },
@@ -3502,11 +3482,11 @@
   },
   {
    "company": "Microsoft",
-   "id": "Microsoft:1970393557131477",
-   "title": "Senior Product Manager",
-   "location": "India, Telangana, Hyderabad",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557131477",
-   "posted": "2026-12-10",
+   "id": "Microsoft:1970393557096844",
+   "title": "Senior Technical Program Manager, Region Design",
+   "location": "India, Telangana, Hyderabad; Singapore, Singapore, Singapore; Japan, Tokyo-to, Tokyo; Australia, New South Wales, Sydney",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557096844",
+   "posted": "2026-12-01",
    "closes": "",
    "years": null
   },
@@ -3672,16 +3652,6 @@
   },
   {
    "company": "HSBC",
-   "id": "HSBC:563774612620603",
-   "title": "Fixed Income Product Specialist",
-   "location": "Bangalore, Karnataka, India",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612620603",
-   "posted": "2026-11-11",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "HSBC",
    "id": "HSBC:563774612795898",
    "title": "Actuarial Associate",
    "location": "Gurugram, Haryana, India; Bangalore, Karnataka, India",
@@ -3691,32 +3661,42 @@
    "years": null
   },
   {
-   "company": "NetApp",
-   "id": "NetApp:41449545",
-   "title": "Corporate Strategy  Analyst",
-   "location": "Bangalore, India Office (BANGALORE)",
-   "url": "https://netapp.eightfold.ai/careers/job/41449545",
-   "posted": "2026-04-14",
+   "company": "HSBC",
+   "id": "HSBC:563774612620603",
+   "title": "Fixed Income Product Specialist",
+   "location": "Bangalore, Karnataka, India",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612620603",
+   "posted": "2026-11-11",
    "closes": "",
    "years": null
   },
   {
    "company": "NetApp",
-   "id": "NetApp:45431217",
-   "title": "Finance Business Analyst",
+   "id": "NetApp:45453530",
+   "title": "NGS Program Manager",
    "location": "Bangalore, India Office (BANGALORE)",
-   "url": "https://netapp.eightfold.ai/careers/job/45431217",
-   "posted": "2026-11-09",
+   "url": "https://netapp.eightfold.ai/careers/job/45453530",
+   "posted": "2026-11-10",
    "closes": "",
    "years": null
   },
   {
    "company": "NetApp",
-   "id": "NetApp:45746557",
-   "title": "Sales Ops Program Mgr",
+   "id": "NetApp:45624884",
+   "title": "Business Analyst",
    "location": "Bangalore, India Office (BANGALORE)",
-   "url": "https://netapp.eightfold.ai/careers/job/45746557",
-   "posted": "2026-11-25",
+   "url": "https://netapp.eightfold.ai/careers/job/45624884",
+   "posted": "2026-11-19",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "NetApp",
+   "id": "NetApp:45001130",
+   "title": "Sales Ops Program Mgr( Power BI & SQL)",
+   "location": "Bangalore, India Office (BANGALORE)",
+   "url": "https://netapp.eightfold.ai/careers/job/45001130",
+   "posted": "2026-10-16",
    "closes": "",
    "years": null
   },
@@ -3762,21 +3742,31 @@
   },
   {
    "company": "NetApp",
-   "id": "NetApp:45001130",
-   "title": "Sales Ops Program Mgr( Power BI & SQL)",
+   "id": "NetApp:41449545",
+   "title": "Corporate Strategy  Analyst",
    "location": "Bangalore, India Office (BANGALORE)",
-   "url": "https://netapp.eightfold.ai/careers/job/45001130",
-   "posted": "2026-10-16",
+   "url": "https://netapp.eightfold.ai/careers/job/41449545",
+   "posted": "2026-04-14",
    "closes": "",
    "years": null
   },
   {
    "company": "NetApp",
-   "id": "NetApp:45624884",
-   "title": "Business Analyst",
+   "id": "NetApp:45431217",
+   "title": "Finance Business Analyst",
    "location": "Bangalore, India Office (BANGALORE)",
-   "url": "https://netapp.eightfold.ai/careers/job/45624884",
-   "posted": "2026-11-19",
+   "url": "https://netapp.eightfold.ai/careers/job/45431217",
+   "posted": "2026-11-09",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "NetApp",
+   "id": "NetApp:45746557",
+   "title": "Sales Ops Program Mgr",
+   "location": "Bangalore, India Office (BANGALORE)",
+   "url": "https://netapp.eightfold.ai/careers/job/45746557",
+   "posted": "2026-11-25",
    "closes": "",
    "years": null
   },
@@ -3787,16 +3777,6 @@
    "location": "Bangalore, India Office (BANGALORE)",
    "url": "https://netapp.eightfold.ai/careers/job/46306290",
    "posted": "2026-12-22",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "NetApp",
-   "id": "NetApp:45453530",
-   "title": "NGS Program Manager",
-   "location": "Bangalore, India Office (BANGALORE)",
-   "url": "https://netapp.eightfold.ai/careers/job/45453530",
-   "posted": "2026-11-10",
    "closes": "",
    "years": null
   },
@@ -3911,16 +3891,6 @@
    "years": null
   },
   {
-   "company": "Intuit",
-   "id": "Intuit:103170059872",
-   "title": "Staff Product Manager, Time & Attendance",
-   "location": "Bangalore, India",
-   "url": "https://jobs.intuit.com/job/bengaluru/staff-product-manager-time-and-attendance/27595/103170059872",
-   "posted": "",
-   "closes": "",
-   "years": null
-  },
-  {
    "company": "Standard Chartered",
    "id": "Standard Chartered:67320",
    "title": "Associate Manager, Capital Reporting ND",
@@ -3928,36 +3898,6 @@
    "url": "https://jobs.standardchartered.com/job/Associate-Manager%2C-Capital-Reporting-ND/67320-en_GB",
    "posted": "2026-12-03",
    "closes": "2027-01-09",
-   "years": null
-  },
-  {
-   "company": "Standard Chartered",
-   "id": "Standard Chartered:66677",
-   "title": "AI Ops Model Observability and Evaluation",
-   "location": "Bangalore, IND ",
-   "url": "https://jobs.standardchartered.com/job/AI-Ops-Model-Observability-and-Evaluation/66677-en_GB",
-   "posted": "2026-12-17",
-   "closes": "2027-01-17",
-   "years": null
-  },
-  {
-   "company": "Standard Chartered",
-   "id": "Standard Chartered:64511",
-   "title": "Associate Manager, Group Capital Reporting",
-   "location": "Bangalore, IND ",
-   "url": "https://jobs.standardchartered.com/job/Associate-Manager%2C-Group-Capital-Reporting/64511-en_GB",
-   "posted": "2026-12-17",
-   "closes": "2027-01-07",
-   "years": null
-  },
-  {
-   "company": "Standard Chartered",
-   "id": "Standard Chartered:67924",
-   "title": "Senior Manager, Climate Risk Models",
-   "location": "Bangalore, IND ",
-   "url": "https://jobs.standardchartered.com/job/Senior-Manager%2C-Climate-Risk-Models/67924-en_GB",
-   "posted": "2026-12-15",
-   "closes": "2026-12-31",
    "years": null
   },
   {
@@ -4509,16 +4449,6 @@
    "posted": "2026-10-23",
    "closes": "",
    "years": 2
-  },
-  {
-   "company": "Amazon",
-   "id": "Amazon:10637301",
-   "title": "SPS Associate, SPS",
-   "location": "Hyderabad, Telangana, IND",
-   "url": "https://www.amazon.jobs/en/jobs/10637301/sps-associate-sps",
-   "posted": "2026-12-24",
-   "closes": "",
-   "years": null
   },
   {
    "company": "Amazon",
@@ -7852,20 +7782,20 @@
   },
   {
    "company": "Goldman Sachs",
-   "id": "Goldman Sachs:189174_GS_MID_CAREER",
-   "title": "Asset & Wealth Management - Institutional Oversight Shared - Associate - Bengaluru",
+   "id": "Goldman Sachs:183283_GS_MID_CAREER",
+   "title": "Controllers - Investment Accounting - Associate - Bengaluru",
    "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/189174",
+   "url": "https://higher.gs.com/roles/183283",
    "posted": "",
    "closes": "",
    "years": null
   },
   {
    "company": "Goldman Sachs",
-   "id": "Goldman Sachs:183283_GS_MID_CAREER",
-   "title": "Controllers - Investment Accounting - Associate - Bengaluru",
+   "id": "Goldman Sachs:189174_GS_MID_CAREER",
+   "title": "Asset & Wealth Management - Institutional Oversight Shared - Associate - Bengaluru",
    "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/183283",
+   "url": "https://higher.gs.com/roles/189174",
    "posted": "",
    "closes": "",
    "years": null
@@ -7902,16 +7832,6 @@
   },
   {
    "company": "Goldman Sachs",
-   "id": "Goldman Sachs:187231_GS_MID_CAREER",
-   "title": "Global Banking & Markets Operations - Reg Reporting - Associate - Bengaluru",
-   "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/187231",
-   "posted": "",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Goldman Sachs",
    "id": "Goldman Sachs:190414_GS_MID_CAREER",
    "title": "Asset & Wealth Management - SMA Ops Reconciliations - Associate - Hyderabad",
    "location": "Hyderabad",
@@ -7922,10 +7842,60 @@
   },
   {
    "company": "Goldman Sachs",
+   "id": "Goldman Sachs:187231_GS_MID_CAREER",
+   "title": "Global Banking & Markets Operations - Reg Reporting - Associate - Bengaluru",
+   "location": "Bengaluru",
+   "url": "https://higher.gs.com/roles/187231",
+   "posted": "",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Goldman Sachs",
+   "id": "Goldman Sachs:a9dd85ce-d5ef-4abc-ab2d-bede931a6745",
+   "title": "Asset & Wealth Management , Private Bank Lending, Underwriting, Associate, Bengaluru",
+   "location": "Bengaluru",
+   "url": "https://higher.gs.com/roles/a9dd85ce-d5ef-4abc-ab2d-bede931a6745",
+   "posted": "",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Goldman Sachs",
+   "id": "Goldman Sachs:188821_GS_MID_CAREER",
+   "title": "Global Banking & Markets - Otc & Repo Collateral Management - Associate - Bengaluru",
+   "location": "Bengaluru",
+   "url": "https://higher.gs.com/roles/188821",
+   "posted": "",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Goldman Sachs",
+   "id": "Goldman Sachs:159964_GS_MID_CAREER",
+   "title": "Asset & Wealth Management - AM Controls & Data Governance - Associate - Bengaluru",
+   "location": "Bengaluru",
+   "url": "https://higher.gs.com/roles/159964",
+   "posted": "",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Goldman Sachs",
    "id": "Goldman Sachs:189944_GS_MID_CAREER",
    "title": "Risk - Credit Risk - Associate - Bengaluru",
    "location": "Bengaluru",
    "url": "https://higher.gs.com/roles/189944",
+   "posted": "",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Goldman Sachs",
+   "id": "Goldman Sachs:188546_GS_MID_CAREER",
+   "title": "Global Banking and Market Operations-Exotic Trade Review-Associate-Bengaluru",
+   "location": "Bengaluru",
+   "url": "https://higher.gs.com/roles/188546",
    "posted": "",
    "closes": "",
    "years": null
@@ -7946,26 +7916,6 @@
    "title": "Controllers - AWM Public Fund Accounting - Associate - Hyderabad",
    "location": "Hyderabad",
    "url": "https://higher.gs.com/roles/180909",
-   "posted": "",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Goldman Sachs",
-   "id": "Goldman Sachs:a9dd85ce-d5ef-4abc-ab2d-bede931a6745",
-   "title": "Asset & Wealth Management , Private Bank Lending, Underwriting, Associate, Bengaluru",
-   "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/a9dd85ce-d5ef-4abc-ab2d-bede931a6745",
-   "posted": "",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Goldman Sachs",
-   "id": "Goldman Sachs:188546_GS_MID_CAREER",
-   "title": "Global Banking and Market Operations-Exotic Trade Review-Associate-Bengaluru",
-   "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/188546",
    "posted": "",
    "closes": "",
    "years": null
@@ -7996,6 +7946,16 @@
    "title": "Asset & Wealth Management - -Retail SMA Oversight - Associate - Hyderabad",
    "location": "Hyderabad",
    "url": "https://higher.gs.com/roles/188893",
+   "posted": "",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Goldman Sachs",
+   "id": "Goldman Sachs:190880_GS_MID_CAREER",
+   "title": "Controllers-Bengaluru-Associate-Funding Product Control",
+   "location": "Bengaluru",
+   "url": "https://higher.gs.com/roles/190880",
    "posted": "",
    "closes": "",
    "years": null
@@ -8072,16 +8032,6 @@
   },
   {
    "company": "Goldman Sachs",
-   "id": "Goldman Sachs:190880_GS_MID_CAREER",
-   "title": "Controllers-Bengaluru-Associate-Funding Product Control",
-   "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/190880",
-   "posted": "",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Goldman Sachs",
    "id": "Goldman Sachs:187896_GS_MID_CAREER",
    "title": "Global Banking & Markets - Dcs & Listed Derivatives Ops-Senior Analyst-Bengaluru",
    "location": "Bengaluru",
@@ -8122,16 +8072,6 @@
   },
   {
    "company": "Goldman Sachs",
-   "id": "Goldman Sachs:188821_GS_MID_CAREER",
-   "title": "Global Banking & Markets - Otc & Repo Collateral Management - Associate - Bengaluru",
-   "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/188821",
-   "posted": "",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Goldman Sachs",
    "id": "Goldman Sachs:190228_GS_MID_CAREER",
    "title": "Asset & Wealth Management - Pwm Ops Billing - Senior Analyst - Bengaluru",
    "location": "Bengaluru",
@@ -8156,16 +8096,6 @@
    "title": "Corporate Planning & Management-Bengaluru-Analyst-Product Management",
    "location": "Bengaluru",
    "url": "https://higher.gs.com/roles/187140",
-   "posted": "",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Goldman Sachs",
-   "id": "Goldman Sachs:159964_GS_MID_CAREER",
-   "title": "Asset & Wealth Management - AM Controls & Data Governance - Associate - Bengaluru",
-   "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/159964",
    "posted": "",
    "closes": "",
    "years": null
@@ -8750,7 +8680,7 @@
   ],
   "Barclays": [
    0,
-   "ValueError: not fetched by the Mac yet\nTraceback (most recent call last):\n  File \"/home/runner/work/job-screener/job-screener/screener.py\", line 835, in run_source\n    return name, fn(), None\n                 ^^^^\n  File \"/home/runner/work/job-screener/job-screener/screener.py\", line 809, in <lambda>\n    s = [(n, lambda n=n: workday_saved(n)) for n, *_ in WORKDAY]\n                         ^^^^^^^^^^^^^^^^\nValueError: not fetched by the Mac yet\n"
+   null
   ],
   "Morgan Stanley": [
    1,
@@ -8766,11 +8696,11 @@
   ],
   "Visa": [
    5,
-   "ValueError: not fetched by the Mac yet\nTraceback (most recent call last):\n  File \"/home/runner/work/job-screener/job-screener/screener.py\", line 835, in run_source\n    return name, fn(), None\n                 ^^^^\n  File \"/home/runner/work/job-screener/job-screener/screener.py\", line 809, in <lambda>\n    s = [(n, lambda n=n: workday_saved(n)) for n, *_ in WORKDAY]\n                         ^^^^^^^^^^^^^^^^\nValueError: not fetched by the Mac yet\n"
+   null
   ],
   "Lowe's": [
-   4,
-   "ValueError: not fetched by the Mac yet\nTraceback (most recent call last):\n  File \"/home/runner/work/job-screener/job-screener/screener.py\", line 835, in run_source\n    return name, fn(), None\n                 ^^^^\n  File \"/home/runner/work/job-screener/job-screener/screener.py\", line 809, in <lambda>\n    s = [(n, lambda n=n: workday_saved(n)) for n, *_ in WORKDAY]\n                         ^^^^^^^^^^^^^^^^\nValueError: not fetched by the Mac yet\n"
+   3,
+   null
   ],
   "BrowserStack": [
    0,
@@ -8881,7 +8811,7 @@
    null
   ],
   "Razorpay": [
-   10,
+   9,
    null
   ],
   "Groww": [
@@ -9169,11 +9099,11 @@
    null
   ],
   "Intuit": [
-   3,
+   2,
    null
   ],
   "Standard Chartered": [
-   9,
+   6,
    null
   ],
   "Juspay": [
@@ -9213,7 +9143,7 @@
    null
   ],
   "Amazon": [
-   324,
+   323,
    null
   ],
   "Goldman Sachs": [
