@@ -972,21 +972,21 @@
   },
   {
    "company": "Razorpay",
-   "id": "Razorpay:4694507005",
-   "title": "Senior Product Manager",
-   "location": "Bengaluru",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694507005",
-   "posted": "2026-05-18",
-   "closes": "",
-   "years": 2
-  },
-  {
-   "company": "Razorpay",
    "id": "Razorpay:4749337005",
    "title": "Senior Product Manager",
    "location": "Bengaluru",
    "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005",
    "posted": "2026-11-09",
+   "closes": "",
+   "years": 2
+  },
+  {
+   "company": "Razorpay",
+   "id": "Razorpay:4694507005",
+   "title": "Senior Product Manager",
+   "location": "Bengaluru",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694507005",
+   "posted": "2026-05-18",
    "closes": "",
    "years": 2
   },
@@ -3002,16 +3002,6 @@
   },
   {
    "company": "Oracle",
-   "id": "Oracle:346215",
-   "title": "Accounts Receivable COE Project Manager",
-   "location": "BENGALURU, KARNATAKA, India",
-   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346215",
-   "posted": "2026-10-30",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Oracle",
    "id": "Oracle:340013",
    "title": "Senior Technical Program Manager- Data Center Infrastructure Delivery",
    "location": "BENGALURU, KARNATAKA, India",
@@ -3031,24 +3021,14 @@
    "years": null
   },
   {
-   "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210816523",
-   "title": "Product Manager",
-   "location": "Hyderabad, Telangana, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816523",
-   "posted": "2026-12-15",
+   "company": "Oracle",
+   "id": "Oracle:346215",
+   "title": "Accounts Receivable COE Project Manager",
+   "location": "BENGALURU, KARNATAKA, India",
+   "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/346215",
+   "posted": "2026-10-30",
    "closes": "",
-   "years": 5
-  },
-  {
-   "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210807397",
-   "title": "Senior Product Associate",
-   "location": "Hyderabad, Telangana, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807397",
-   "posted": "2026-12-21",
-   "closes": "",
-   "years": 5
+   "years": null
   },
   {
    "company": "JPMorgan Chase",
@@ -3082,16 +3062,6 @@
   },
   {
    "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210819432",
-   "title": "Associate - Financial Planning and Analysis",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210819432",
-   "posted": "2026-12-22",
-   "closes": "",
-   "years": 3
-  },
-  {
-   "company": "JPMorgan Chase",
    "id": "JPMorgan Chase:210818788",
    "title": "Fund Servicing Associate - Reconciliation",
    "location": "Bengaluru, Karnataka, India",
@@ -3122,16 +3092,6 @@
   },
   {
    "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210816565",
-   "title": "Associate, Internal and Corporate Communications, India Corporate Centers",
-   "location": "Bengaluru, Karnataka, India, Mumbai, Maharashtra, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816565",
-   "posted": "2026-12-16",
-   "closes": "",
-   "years": 6
-  },
-  {
-   "company": "JPMorgan Chase",
    "id": "JPMorgan Chase:210818281",
    "title": "Fund Servicing Associate",
    "location": "Bengaluru, Karnataka, India",
@@ -3139,6 +3099,16 @@
    "posted": "2026-12-22",
    "closes": "",
    "years": null
+  },
+  {
+   "company": "JPMorgan Chase",
+   "id": "JPMorgan Chase:210816565",
+   "title": "Associate, Internal and Corporate Communications, India Corporate Centers",
+   "location": "Bengaluru, Karnataka, India, Mumbai, Maharashtra, India",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816565",
+   "posted": "2026-12-16",
+   "closes": "",
+   "years": 6
   },
   {
    "company": "JPMorgan Chase",
@@ -3172,16 +3142,6 @@
   },
   {
    "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210807427",
-   "title": "Associate - Control Manager, Internal Controls",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807427",
-   "posted": "2026-12-11",
-   "closes": "",
-   "years": 5
-  },
-  {
-   "company": "JPMorgan Chase",
    "id": "JPMorgan Chase:210800523",
    "title": "Product Associate",
    "location": "Bengaluru, Karnataka, India",
@@ -3202,11 +3162,41 @@
   },
   {
    "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210784790",
-   "title": "Program Management - Process Improvement - Strategic Transformation - Associate",
+   "id": "JPMorgan Chase:210813912",
+   "title": "Billing Ops Payment Lifecycle",
    "location": "Bengaluru, Karnataka, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210784790",
-   "posted": "2026-12-22",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813912",
+   "posted": "2026-12-04",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "JPMorgan Chase",
+   "id": "JPMorgan Chase:210801656",
+   "title": "Data Governance Associate",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801656",
+   "posted": "2026-12-07",
+   "closes": "",
+   "years": 5
+  },
+  {
+   "company": "JPMorgan Chase",
+   "id": "JPMorgan Chase:210698409",
+   "title": "Loan Servicing Manager - Associate",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210698409",
+   "posted": "2026-02-03",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "JPMorgan Chase",
+   "id": "JPMorgan Chase:210807427",
+   "title": "Associate - Control Manager, Internal Controls",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210807427",
+   "posted": "2026-12-11",
    "closes": "",
    "years": 5
   },
@@ -3272,16 +3262,6 @@
   },
   {
    "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210790268",
-   "title": "Financial Analysis-Associate",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210790268",
-   "posted": "2026-12-10",
-   "closes": "",
-   "years": 3
-  },
-  {
-   "company": "JPMorgan Chase",
    "id": "JPMorgan Chase:210806694",
    "title": "Business Management-Analyst",
    "location": "Bengaluru, Karnataka, India",
@@ -3319,26 +3299,6 @@
    "posted": "2026-08-23",
    "closes": "",
    "years": 2
-  },
-  {
-   "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210811553",
-   "title": "Valuation Controller-Associate",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811553",
-   "posted": "2026-11-26",
-   "closes": "",
-   "years": 3
-  },
-  {
-   "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210698409",
-   "title": "Loan Servicing Manager - Associate",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210698409",
-   "posted": "2026-02-03",
-   "closes": "",
-   "years": null
   },
   {
    "company": "JPMorgan Chase",
@@ -3392,16 +3352,6 @@
   },
   {
    "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210801656",
-   "title": "Data Governance Associate",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210801656",
-   "posted": "2026-12-07",
-   "closes": "",
-   "years": 5
-  },
-  {
-   "company": "JPMorgan Chase",
    "id": "JPMorgan Chase:210801311",
    "title": "Chief Data Office - Records Retention & Destruction - Associate",
    "location": "Bengaluru, Karnataka, India",
@@ -3409,66 +3359,6 @@
    "posted": "2026-10-23",
    "closes": "",
    "years": null
-  },
-  {
-   "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210793061",
-   "title": "Quant Analytics Associate",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210793061",
-   "posted": "2026-12-18",
-   "closes": "",
-   "years": 3
-  },
-  {
-   "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210818215",
-   "title": "Senior Associate -Applied AI ML -Digital",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818215",
-   "posted": "2026-12-18",
-   "closes": "",
-   "years": 2
-  },
-  {
-   "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210813671",
-   "title": "Fund Servicing Associate",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813671",
-   "posted": "2026-12-03",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210809506",
-   "title": "Bank Controllers, LEC - Associate",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210809506",
-   "posted": "2026-11-20",
-   "closes": "",
-   "years": 3
-  },
-  {
-   "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210703314",
-   "title": "Financial Controller - Associate",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210703314",
-   "posted": "2026-02-10",
-   "closes": "",
-   "years": 4
-  },
-  {
-   "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210808191",
-   "title": "External Reporting Controllers - Market Risk Associate",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808191",
-   "posted": "2026-11-16",
-   "closes": "",
-   "years": 5
   },
   {
    "company": "JPMorgan Chase",
@@ -3482,13 +3372,63 @@
   },
   {
    "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210813912",
-   "title": "Billing Ops Payment Lifecycle",
+   "id": "JPMorgan Chase:210793061",
+   "title": "Quant Analytics Associate",
    "location": "Bengaluru, Karnataka, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813912",
-   "posted": "2026-12-04",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210793061",
+   "posted": "2026-12-18",
+   "closes": "",
+   "years": 3
+  },
+  {
+   "company": "JPMorgan Chase",
+   "id": "JPMorgan Chase:210813671",
+   "title": "Fund Servicing Associate",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210813671",
+   "posted": "2026-12-03",
    "closes": "",
    "years": null
+  },
+  {
+   "company": "JPMorgan Chase",
+   "id": "JPMorgan Chase:210818215",
+   "title": "Senior Associate -Applied AI ML -Digital",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210818215",
+   "posted": "2026-12-18",
+   "closes": "",
+   "years": 2
+  },
+  {
+   "company": "JPMorgan Chase",
+   "id": "JPMorgan Chase:210703314",
+   "title": "Financial Controller - Associate",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210703314",
+   "posted": "2026-02-10",
+   "closes": "",
+   "years": 4
+  },
+  {
+   "company": "JPMorgan Chase",
+   "id": "JPMorgan Chase:210730296",
+   "title": "Senior Associate -Applied AI ML -Digital",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210730296",
+   "posted": "2026-04-01",
+   "closes": "",
+   "years": 2
+  },
+  {
+   "company": "JPMorgan Chase",
+   "id": "JPMorgan Chase:210808191",
+   "title": "External Reporting Controllers - Market Risk Associate",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210808191",
+   "posted": "2026-11-16",
+   "closes": "",
+   "years": 5
   },
   {
    "company": "American Express",
@@ -3542,6 +3482,16 @@
   },
   {
    "company": "Microsoft",
+   "id": "Microsoft:1970393557096844",
+   "title": "Senior Technical Program Manager, Region Design",
+   "location": "India, Telangana, Hyderabad; Singapore, Singapore, Singapore; Japan, Tokyo-to, Tokyo; Australia, New South Wales, Sydney",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557096844",
+   "posted": "2026-12-01",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Microsoft",
    "id": "Microsoft:1970393557040071",
    "title": "Senior Product Manager",
    "location": "India, Telangana, Hyderabad",
@@ -3557,16 +3507,6 @@
    "location": "India, Telangana, Hyderabad",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557131477",
    "posted": "2026-12-10",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Microsoft",
-   "id": "Microsoft:1970393557096844",
-   "title": "Senior Technical Program Manager, Region Design",
-   "location": "India, Telangana, Hyderabad; Singapore, Singapore, Singapore; Japan, Tokyo-to, Tokyo; Australia, New South Wales, Sydney",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557096844",
-   "posted": "2026-12-01",
    "closes": "",
    "years": null
   },
@@ -3752,26 +3692,6 @@
   },
   {
    "company": "NetApp",
-   "id": "NetApp:45001130",
-   "title": "Sales Ops Program Mgr( Power BI & SQL)",
-   "location": "Bangalore, India Office (BANGALORE)",
-   "url": "https://netapp.eightfold.ai/careers/job/45001130",
-   "posted": "2026-10-16",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "NetApp",
-   "id": "NetApp:45624884",
-   "title": "Business Analyst",
-   "location": "Bangalore, India Office (BANGALORE)",
-   "url": "https://netapp.eightfold.ai/careers/job/45624884",
-   "posted": "2026-11-19",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "NetApp",
    "id": "NetApp:41449545",
    "title": "Corporate Strategy  Analyst",
    "location": "Bangalore, India Office (BANGALORE)",
@@ -3802,6 +3722,26 @@
   },
   {
    "company": "NetApp",
+   "id": "NetApp:44190485",
+   "title": "Sales Ops Program Mgr",
+   "location": "Bangalore, India Office (BANGALORE)",
+   "url": "https://netapp.eightfold.ai/careers/job/44190485",
+   "posted": "2026-08-27",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "NetApp",
+   "id": "NetApp:45649612",
+   "title": "Business Support Operations Program Manager",
+   "location": "Bangalore, India Office (BANGALORE)",
+   "url": "https://netapp.eightfold.ai/careers/job/45649612",
+   "posted": "2026-11-20",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "NetApp",
    "id": "NetApp:45737737",
    "title": "Customer Support Delivery (CSD) Project Manager",
    "location": "Bangalore, India Office (BANGALORE)",
@@ -3822,31 +3762,31 @@
   },
   {
    "company": "NetApp",
+   "id": "NetApp:45001130",
+   "title": "Sales Ops Program Mgr( Power BI & SQL)",
+   "location": "Bangalore, India Office (BANGALORE)",
+   "url": "https://netapp.eightfold.ai/careers/job/45001130",
+   "posted": "2026-10-16",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "NetApp",
+   "id": "NetApp:45624884",
+   "title": "Business Analyst",
+   "location": "Bangalore, India Office (BANGALORE)",
+   "url": "https://netapp.eightfold.ai/careers/job/45624884",
+   "posted": "2026-11-19",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "NetApp",
    "id": "NetApp:46306290",
    "title": "Staff Product Manager",
    "location": "Bangalore, India Office (BANGALORE)",
    "url": "https://netapp.eightfold.ai/careers/job/46306290",
    "posted": "2026-12-22",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "NetApp",
-   "id": "NetApp:44190485",
-   "title": "Sales Ops Program Mgr",
-   "location": "Bangalore, India Office (BANGALORE)",
-   "url": "https://netapp.eightfold.ai/careers/job/44190485",
-   "posted": "2026-08-27",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "NetApp",
-   "id": "NetApp:45649612",
-   "title": "Business Support Operations Program Manager",
-   "location": "Bangalore, India Office (BANGALORE)",
-   "url": "https://netapp.eightfold.ai/careers/job/45649612",
-   "posted": "2026-11-20",
    "closes": "",
    "years": null
   },
@@ -4022,42 +3962,32 @@
   },
   {
    "company": "Standard Chartered",
+   "id": "Standard Chartered:68155",
+   "title": "Manager, OTCR, Risk Reporting",
+   "location": "Bangalore, IND ",
+   "url": "https://jobs.standardchartered.com/job/Manager%2C-OTCR%2C-Risk-Reporting/68155-en_GB",
+   "posted": "2026-12-15",
+   "closes": "2026-12-31",
+   "years": null
+  },
+  {
+   "company": "Standard Chartered",
+   "id": "Standard Chartered:67879",
+   "title": "Associate Manager, Risk Review",
+   "location": "Bangalore, IND ",
+   "url": "https://jobs.standardchartered.com/job/Associate-Manager%2C-Risk-Review/67879-en_GB",
+   "posted": "2026-12-22",
+   "closes": "2027-01-30",
+   "years": null
+  },
+  {
+   "company": "Standard Chartered",
    "id": "Standard Chartered:65833",
    "title": "Associate Lead, IRRBB Reporting",
    "location": "Bangalore, IND ",
    "url": "https://jobs.standardchartered.com/job/Associate-Lead%2C-IRRBB-Reporting/65833-en_GB",
    "posted": "2026-12-01",
    "closes": "2027-01-07",
-   "years": null
-  },
-  {
-   "company": "Standard Chartered",
-   "id": "Standard Chartered:65311",
-   "title": "Associate Manager, Sourcing Services",
-   "location": "Bangalore, IND ",
-   "url": "https://jobs.standardchartered.com/job/Associate-Manager%2C-Sourcing-Services/65311-en_GB",
-   "posted": "2026-12-01",
-   "closes": "2026-12-31",
-   "years": null
-  },
-  {
-   "company": "Standard Chartered",
-   "id": "Standard Chartered:65618",
-   "title": "Process Lead - Market Ops Reference Data",
-   "location": "Bangalore, IND ",
-   "url": "https://jobs.standardchartered.com/job/Process-Lead-Market-Ops-Reference-Data/65618-en_GB",
-   "posted": "2026-12-17",
-   "closes": "2027-01-10",
-   "years": null
-  },
-  {
-   "company": "Standard Chartered",
-   "id": "Standard Chartered:68124",
-   "title": "Associate Manager",
-   "location": "Bangalore, IND ",
-   "url": "https://jobs.standardchartered.com/job/Associate-Manager/68124-en_GB",
-   "posted": "2026-12-24",
-   "closes": "2026-12-29",
    "years": null
   },
   {
@@ -8032,26 +7962,6 @@
   },
   {
    "company": "Goldman Sachs",
-   "id": "Goldman Sachs:188821_GS_MID_CAREER",
-   "title": "Global Banking & Markets - Otc & Repo Collateral Management - Associate - Bengaluru",
-   "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/188821",
-   "posted": "",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Goldman Sachs",
-   "id": "Goldman Sachs:159964_GS_MID_CAREER",
-   "title": "Asset & Wealth Management - AM Controls & Data Governance - Associate - Bengaluru",
-   "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/159964",
-   "posted": "",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Goldman Sachs",
    "id": "Goldman Sachs:188546_GS_MID_CAREER",
    "title": "Global Banking and Market Operations-Exotic Trade Review-Associate-Bengaluru",
    "location": "Bengaluru",
@@ -8152,6 +8062,16 @@
   },
   {
    "company": "Goldman Sachs",
+   "id": "Goldman Sachs:188008_GS_MID_CAREER",
+   "title": "Corporate Planning & Management - Support Operations Lead - Customer Experience - Associate - Bengaluru",
+   "location": "Bengaluru",
+   "url": "https://higher.gs.com/roles/188008",
+   "posted": "",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Goldman Sachs",
    "id": "Goldman Sachs:190880_GS_MID_CAREER",
    "title": "Controllers-Bengaluru-Associate-Funding Product Control",
    "location": "Bengaluru",
@@ -8202,10 +8122,10 @@
   },
   {
    "company": "Goldman Sachs",
-   "id": "Goldman Sachs:188008_GS_MID_CAREER",
-   "title": "Corporate Planning & Management - Support Operations Lead - Customer Experience - Associate - Bengaluru",
+   "id": "Goldman Sachs:188821_GS_MID_CAREER",
+   "title": "Global Banking & Markets - Otc & Repo Collateral Management - Associate - Bengaluru",
    "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/188008",
+   "url": "https://higher.gs.com/roles/188821",
    "posted": "",
    "closes": "",
    "years": null
@@ -8236,6 +8156,16 @@
    "title": "Corporate Planning & Management-Bengaluru-Analyst-Product Management",
    "location": "Bengaluru",
    "url": "https://higher.gs.com/roles/187140",
+   "posted": "",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Goldman Sachs",
+   "id": "Goldman Sachs:159964_GS_MID_CAREER",
+   "title": "Asset & Wealth Management - AM Controls & Data Governance - Associate - Bengaluru",
+   "location": "Bengaluru",
+   "url": "https://higher.gs.com/roles/159964",
    "posted": "",
    "closes": "",
    "years": null
@@ -9207,8 +9137,8 @@
    null
   ],
   "JPMorgan Chase": [
-   46,
-   "ValueError: no JSON from https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequi: '<html><head><meta http-equiv=\"Content-Type\" content=\"text/ht'\nTraceback (most recent call last):\n  File \"/home/runner/work/job-screener/job-screener/screener.py\", line 835, in run_source\n    return name, fn(), None\n                 ^^^^\n  File \"/home/runner/work/job-screener/job-screener/screener.py\", line 815, in <lambda>\n    s += [(a[0], lambda a=a: oracle(*a)) for a in ORACLE]\n                             ^^^^^^^^^^\nValueError: no JSON from https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequi: '<html><head><meta http-equiv=\"Content-Type\" content=\"text/ht'\n"
+   41,
+   null
   ],
   "American Express": [
    1,
@@ -9243,7 +9173,7 @@
    null
   ],
   "Standard Chartered": [
-   10,
+   9,
    null
   ],
   "Juspay": [
