@@ -123,5 +123,123 @@
  },
  "Wells Fargo": {
   "tried": "2026-12-26T21:53:13"
+ },
+ "Citi": {
+  "tried": "2026-12-27T15:56:35"
+ },
+ "Barclays": {
+  "tried": "2026-12-27T15:57:40",
+  "at": "2026-12-27",
+  "jobs": [],
+  "elsewhere": []
+ },
+ "Morgan Stanley": {
+  "tried": "2026-12-27T15:58:11"
+ },
+ "Deutsche Bank": {
+  "tried": "2026-12-27T15:59:18"
+ },
+ "Cisco": {
+  "tried": "2026-12-27T16:00:59"
+ },
+ "Visa": {
+  "tried": "2026-12-27T16:25:20",
+  "at": "2026-12-27",
+  "jobs": [
+   {
+    "company": "Visa",
+    "id": "Visa:/job/IN---Bengaluru-India/Associate-Finance-Analyst_REF092125W",
+    "title": "Associate Finance Analyst",
+    "location": "IN - Bengaluru, India",
+    "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Associate-Finance-Analyst_REF092125W",
+    "posted": "2026-12-24",
+    "closes": "",
+    "years": 1
+   },
+   {
+    "company": "Visa",
+    "id": "Visa:/job/IN---Bengaluru-India/Associate-Accountant--T-E-Auditor-1_REF091939W",
+    "title": "Associate Accountant--T&E Auditor-1",
+    "location": "IN - Bengaluru, India",
+    "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Associate-Accountant--T-E-Auditor-1_REF091939W",
+    "posted": "2026-12-24",
+    "closes": "",
+    "years": 2
+   },
+   {
+    "company": "Visa",
+    "id": "Visa:/job/IN---Bengaluru-India/Sr-Product-Manager_REF092025W",
+    "title": "Sr. Product Manager",
+    "location": "IN - Bengaluru, India",
+    "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Product-Manager_REF092025W",
+    "posted": "2026-12-23",
+    "closes": "",
+    "years": 2
+   },
+   {
+    "company": "Visa",
+    "id": "Visa:/job/IN---Bengaluru-India/Finance-Systems-Manager--Data-Product-Management--Databricks-Lakehouse--Finance-Data-Platform---8-12-years-_REF091607W",
+    "title": "Finance Systems Manager (Data Product Management, Databricks Lakehouse, Finance Data Platform) (8-12 years)",
+    "location": "IN - Bengaluru, India",
+    "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Finance-Systems-Manager--Data-Product-Management--Databricks-Lakehouse--Finance-Data-Platform---8-12-years-_REF091607W",
+    "posted": "2026-12-21",
+    "closes": "2027-01-04",
+    "years": 1
+   },
+   {
+    "company": "Visa",
+    "id": "Visa:/job/IN---Bengaluru-India/Senior-Product-Manager_REF091694W",
+    "title": "Senior Product Manager",
+    "location": "IN - Bengaluru, India",
+    "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Senior-Product-Manager_REF091694W",
+    "posted": "2026-12-18",
+    "closes": "",
+    "years": 2
+   }
+  ],
+  "elsewhere": []
+ },
+ "Lowe's": {
+  "tried": "2026-12-27T16:26:43",
+  "at": "2026-12-27",
+  "jobs": [
+   {
+    "company": "Lowe's",
+    "id": "Lowe's:/job/Bengaluru/Associate---Payment-Services-Rep_JR-02727503",
+    "title": "Associate - Payment Services Rep",
+    "location": "Bengaluru",
+    "url": "https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Bengaluru/Associate---Payment-Services-Rep_JR-02727503",
+    "posted": "2026-12-18",
+    "closes": "2027-01-04",
+    "years": 1
+   },
+   {
+    "company": "Lowe's",
+    "id": "Lowe's:/job/Bengaluru/IND-Associate-Analyst-Supply-Chain_JR-02674614",
+    "title": "IND-Associate Analyst Supply Chain",
+    "location": "Bengaluru",
+    "url": "https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Bengaluru/IND-Associate-Analyst-Supply-Chain_JR-02674614",
+    "posted": "2026-12-18",
+    "closes": "2027-01-04",
+    "years": 1
+   },
+   {
+    "company": "Lowe's",
+    "id": "Lowe's:/job/Bengaluru/Associate---O2C_JR-02660102",
+    "title": "Associate - O2C",
+    "location": "Bengaluru",
+    "url": "https://lowes.wd5.myworkdayjobs.com/LWS_External_CS/job/Bengaluru/Associate---O2C_JR-02660102",
+    "posted": "2026-10-29",
+    "closes": "",
+    "years": 2
+   }
+  ],
+  "elsewhere": []
+ },
+ "BrowserStack": {
+  "tried": "2026-12-27T16:27:59"
+ },
+ "BlackRock": {
+  "tried": "2026-12-27T16:29:03"
  }
 }
