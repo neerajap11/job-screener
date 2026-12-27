@@ -241,5 +241,65 @@
  },
  "BlackRock": {
   "tried": "2026-12-27T16:29:03"
+ },
+ "Postman": {
+  "tried": "2026-12-28T01:21:22",
+  "at": "2026-12-28",
+  "jobs": [
+   {
+    "company": "Postman",
+    "id": "Postman:/job/Bangalore-India/Senior-Product-Manager_JR1000177",
+    "title": "Senior Product Manager",
+    "location": "Bangalore, India",
+    "url": "https://postman.wd108.myworkdayjobs.com/careers/job/Bangalore-India/Senior-Product-Manager_JR1000177",
+    "posted": "2026-12-14",
+    "closes": "",
+    "years": 6
+   }
+  ],
+  "elsewhere": [
+   "Postman:/job/Austin-TX-US/Staff-Product-Manager--Technical---Fern-Docs_JR1000128",
+   "Postman:/job/Remote-UK/Business-Development-Associate_JR1000125-1",
+   "Postman:/job/San-Francisco-CA-US/Staff-Product-Manager_JR1000039"
+  ]
+ },
+ "Nvidia": {
+  "tried": "2026-12-28T01:21:47",
+  "at": "2026-12-28",
+  "jobs": [],
+  "elsewhere": []
+ },
+ "Intel": {
+  "tried": "2026-12-28T01:22:03",
+  "at": "2026-12-28",
+  "jobs": [],
+  "elsewhere": []
+ },
+ "Expedia": {
+  "tried": "2026-12-28T01:22:17",
+  "at": "2026-12-28",
+  "jobs": [],
+  "elsewhere": []
+ },
+ "Autodesk": {
+  "tried": "2026-12-28T01:22:25",
+  "at": "2026-12-28",
+  "jobs": [],
+  "elsewhere": []
+ },
+ "Sprinklr": {
+  "tried": "2026-12-28T01:22:46"
+ },
+ "Samsung": {
+  "tried": "2026-12-28T01:23:54",
+  "at": "2026-12-28",
+  "jobs": [],
+  "elsewhere": []
+ },
+ "Philips": {
+  "tried": "2026-12-28T01:25:21"
+ },
+ "Shell": {
+  "tried": "2026-12-28T01:26:25"
  }
 }
