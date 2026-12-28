@@ -1,10 +1,10 @@
-Run 2026-12-28 04:12 took 980s; 868 matches, 1 new this run
+Run 2026-12-28 15:32 took 1398s; 875 matches, 10 new this run
   AQR: 3 jobs
   Acko: 8 jobs
   Adobe: 4 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Agoda: 0 jobs
   Airbnb: 0 jobs
-  Amazon: 324 jobs
+  Amazon: 323 jobs
   American Express: 1 jobs
   Apple: 9 jobs
   Arcesium: 8 jobs
@@ -25,7 +25,7 @@ Run 2026-12-28 04:12 took 980s; 868 matches, 1 new this run
   Citi: 1 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   CleverTap: 0 jobs
   Cloudflare: 0 jobs
-  Cohesity: 1 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
+  Cohesity: 1 jobs
   Commvault: 1 jobs
   CrowdStrike: 0 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   D. E. Shaw: 9 jobs
@@ -35,16 +35,16 @@ Run 2026-12-28 04:12 took 980s; 868 matches, 1 new this run
   Druva: 0 jobs
   Elastic: 0 jobs
   Expedia: 0 jobs
-  FactSet: 7 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
+  FactSet: 7 jobs
   FamPay: 1 jobs
   Fi Money: 0 jobs
   Fidelity: 2 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Freshworks: 0 jobs
   Goldman Sachs: 43 jobs
-  Google: 35 jobs
+  Google: 33 jobs
   Groww: 2 jobs
-  HSBC: 1 jobs
-  HUL / Unilever: 0 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
+  HSBC: 3 jobs
+  HUL / Unilever: 0 jobs
   Hevo Data: 6 jobs
   HighRadius: 2 jobs
   InMobi: 11 jobs
@@ -63,28 +63,28 @@ Run 2026-12-28 04:12 took 980s; 868 matches, 1 new this run
   Mastercard: 0 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Meesho: 16 jobs
   Microsoft: 6 jobs
-  Millennium: 0 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
+  Millennium: 0 jobs
   Mindtickle: 1 jobs
   MoEngage: 2 jobs
-  Mondelez: 0 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
+  Mondelez: 0 jobs
   MongoDB: 0 jobs
   Morgan Stanley: 1 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
-  Multiplier: 13 jobs
-  Nasdaq: 0 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
+  Multiplier: 12 jobs
+  Nasdaq: 0 jobs
   Navi: 22 jobs
   NetApp: 11 jobs
   Neysa: 0 jobs
-  Nike: 0 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
-  Northern Trust: 0 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
-  Novartis: 0 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
+  Nike: 0 jobs
+  Northern Trust: 4 jobs
+  Novartis: 4 jobs
   Nvidia: 0 jobs
   Observe.AI: 0 jobs
   Okta: 5 jobs
   Oracle: 3 jobs
-  PayPal: 2 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
+  PayPal: 1 jobs
   Paytm: 23 jobs
   Philips: 2 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
-  PhonePe: 24 jobs
+  PhonePe: 26 jobs
   Plum: 10 jobs
   Pocket FM: 0 jobs
   Postman: 1 jobs
@@ -94,7 +94,7 @@ Run 2026-12-28 04:12 took 980s; 868 matches, 1 new this run
   Remote: 0 jobs
   Rippling: 0 jobs (kept from earlier)  ERROR ValueError: no JSON from https://ats.rippling.com/api/v2/board/rippling/jobs?page=0&pageSize=100: '<!DOCTYPE html><html lang="en-US"><head><title>Just a moment'
   Rubrik: 4 jobs
-  SS&C: 2 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
+  SS&C: 2 jobs
   Salesforce: 3 jobs
   Samsung: 0 jobs
   Sarvam AI: 2 jobs
@@ -109,12 +109,12 @@ Run 2026-12-28 04:12 took 980s; 868 matches, 1 new this run
   SpotDraft: 2 jobs
   Sprinklr: 0 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Squarepoint: 0 jobs
-  Standard Chartered: 12 jobs
+  Standard Chartered: 10 jobs
   State Street: 14 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Stripe: 5 jobs
   Swiggy: 7 jobs
   Target: 6 jobs
-  Tesco: 9 jobs
+  Tesco: 11 jobs
   Tide India: 1 jobs
   TrueFoundry: 0 jobs
   Twilio: 0 jobs

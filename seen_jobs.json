@@ -51,7 +51,7 @@
   "first_seen": "2026-10-30",
   "years": 2,
   "title": "Area Manager / Regional Business Manager (Dermatology Specialty Sales)",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-28"
  },
  "Novartis:/job/Hyderabad-Office/Associate-Global-Regulatory-Manager--GRSS-C_REQ-10089481": {
   "first_seen": "2026-10-30",
@@ -3021,13 +3021,13 @@
   "first_seen": "2026-10-30",
   "years": 7,
   "title": "Senior Product Analyst",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-28"
  },
  "Novartis:/job/Hyderabad-Office/Product-Specialist_REQ-10088244": {
   "first_seen": "2026-10-30",
   "years": null,
   "title": "Product Specialist",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-28"
  },
  "Wells Fargo:/job/Hyderabad-India/Product-Manager_R-575589": {
   "first_seen": "2026-10-30",
@@ -4911,7 +4911,7 @@
   "first_seen": "2026-11-03",
   "years": 5,
   "title": "Associate Specialist, Data Analytics | Advanced Microsoft Excel (incl. VBA), Microsoft Access and SQL skills, Power BI, Power Apps / Power Automate",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-28"
  },
  "Northern Trust:/job/Bangalore-India/Data-Product-Owner_R151613-1": {
   "first_seen": "2026-11-03",
@@ -11265,7 +11265,7 @@
   "first_seen": "2026-12-09",
   "years": 2,
   "title": "Associate Consultant",
-  "last_seen": "2026-12-16"
+  "last_seen": "2026-12-28"
  },
  "Razorpay:4761648005": {
   "first_seen": "2026-12-09",
@@ -11763,7 +11763,7 @@
   "first_seen": "2026-12-14",
   "years": null,
   "title": "Product Manager, AI Products",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-28"
  },
  "Lowe's:/job/Bengaluru/Senior-Product-Manager_JR-02711561": {
   "first_seen": "2026-12-14",
@@ -11967,7 +11967,7 @@
   "first_seen": "2026-12-15",
   "years": 6,
   "title": "Lead-Risk&Compliance",
-  "last_seen": "2026-12-21"
+  "last_seen": "2026-12-28"
  },
  "Tesco:222687": {
   "first_seen": "2026-12-15",
@@ -13263,7 +13263,7 @@
   "first_seen": "2026-12-22",
   "years": null,
   "title": "Risk and Control Manager",
-  "last_seen": "2026-12-23"
+  "last_seen": "2026-12-28"
  },
  "Urban Company:63dc021b-41d6-49f9-8d7f-5d37e4db34ac": {
   "first_seen": "2026-12-22",
@@ -14067,6 +14067,66 @@
   "first_seen": "2026-12-28",
   "years": 2,
   "title": "Program Manager I, Last Mile Analytics & Quality (LMAQ)",
+  "last_seen": "2026-12-28"
+ },
+ "Northern Trust:/job/Bangalore-India/Associate-Specialist_R164237": {
+  "first_seen": "2026-12-28",
+  "years": null,
+  "title": "Associate Specialist",
+  "last_seen": "2026-12-28"
+ },
+ "Northern Trust:/job/Bangalore-India/Associate-Consultant_R163560-2": {
+  "first_seen": "2026-12-28",
+  "years": 3,
+  "title": "Associate Consultant",
+  "last_seen": "2026-12-28"
+ },
+ "PhonePe:1000000000009235": {
+  "first_seen": "2026-12-28",
+  "years": 1,
+  "title": "Analyst, Credit Risk Management",
+  "last_seen": "2026-12-28"
+ },
+ "PhonePe:1000000000009212": {
+  "first_seen": "2026-12-28",
+  "years": 3,
+  "title": "Senior Analyst, Credit Risk Management",
+  "last_seen": "2026-12-28"
+ },
+ "JPMorgan Chase:210819857": {
+  "first_seen": "2026-12-28",
+  "years": 6,
+  "title": "Data Product Senior Associate",
+  "last_seen": "2026-12-28"
+ },
+ "JPMorgan Chase:210818237": {
+  "first_seen": "2026-12-28",
+  "years": null,
+  "title": "Onboarding Associate - Team Manager",
+  "last_seen": "2026-12-28"
+ },
+ "JPMorgan Chase:210817804": {
+  "first_seen": "2026-12-28",
+  "years": 8,
+  "title": "Business Manager - Associate",
+  "last_seen": "2026-12-28"
+ },
+ "HSBC:563774612729593": {
+  "first_seen": "2026-12-28",
+  "years": null,
+  "title": "Senior Associate - Research",
+  "last_seen": "2026-12-28"
+ },
+ "Google:87605845197497030": {
+  "first_seen": "2026-12-28",
+  "years": null,
+  "title": "Technical Program Manager Genai Transformation Google Cloud Business Platform",
+  "last_seen": "2026-12-28"
+ },
+ "Tesco:223558": {
+  "first_seen": "2026-12-28",
+  "years": 2,
+  "title": "Senior Associate - Travel",
   "last_seen": "2026-12-28"
  }
 }
