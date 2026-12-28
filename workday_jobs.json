@@ -1,6 +1,6 @@
 {
  "Salesforce": {
-  "at": "2026-12-26",
+  "at": "2026-12-28",
   "jobs": [
    {
     "company": "Salesforce",
@@ -34,26 +34,40 @@
    }
   ],
   "elsewhere": [],
-  "tried": "2026-12-26T21:45:08"
+  "tried": "2026-12-28T10:40:19"
  },
  "Adobe": {
-  "tried": "2026-12-26T21:45:22"
+  "tried": "2026-12-28T10:40:37"
  },
  "Workday": {
-  "tried": "2026-12-26T21:46:41",
-  "at": "2026-12-26",
+  "tried": "2026-12-28T10:41:48",
+  "at": "2026-12-28",
   "jobs": [],
   "elsewhere": []
  },
  "Mastercard": {
-  "tried": "2026-12-26T21:46:54"
+  "tried": "2026-12-28T10:42:03"
  },
  "PayPal": {
-  "tried": "2026-12-26T21:47:58"
+  "tried": "2026-12-28T10:43:36",
+  "at": "2026-12-28",
+  "jobs": [
+   {
+    "company": "PayPal",
+    "id": "PayPal:/job/Chennai-Tamil-Nadu-India/Senior-Program-Manager_R0139431",
+    "title": "Senior Program Manager, Technical",
+    "location": "Chennai, Tamil Nadu, India, Bangalore, Karnataka, India",
+    "url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/Chennai-Tamil-Nadu-India/Senior-Program-Manager_R0139431",
+    "posted": "2026-12-15",
+    "closes": "",
+    "years": 5
+   }
+  ],
+  "elsewhere": []
  },
  "Target": {
-  "tried": "2026-12-26T21:50:17",
-  "at": "2026-12-26",
+  "tried": "2026-12-28T10:43:52",
+  "at": "2026-12-28",
   "jobs": [
    {
     "company": "Target",
@@ -119,13 +133,59 @@
   "elsewhere": []
  },
  "Novartis": {
-  "tried": "2026-12-26T21:51:25"
+  "tried": "2026-12-28T10:44:10",
+  "at": "2026-12-28",
+  "jobs": [
+   {
+    "company": "Novartis",
+    "id": "Novartis:/job/Mumbai-Office/Area-Manager_REQ-10086401",
+    "title": "Area Manager / Regional Business Manager (Dermatology Specialty Sales)",
+    "location": "Mumbai (Office), Delhi (Office), Bangalore (Office)",
+    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/Mumbai-Office/Area-Manager_REQ-10086401",
+    "posted": "2026-11-12",
+    "closes": "",
+    "years": 2
+   },
+   {
+    "company": "Novartis",
+    "id": "Novartis:/job/Hyderabad-Office/Product-Specialist_REQ-10088244",
+    "title": "Product Specialist(Oncology Sales)",
+    "location": "Hyderabad (Office)",
+    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/Hyderabad-Office/Product-Specialist_REQ-10088244",
+    "posted": "2026-12-15",
+    "closes": "",
+    "years": null
+   },
+   {
+    "company": "Novartis",
+    "id": "Novartis:/job/Hyderabad-Office/Senior-Product-Analyst_REQ-10087153",
+    "title": "Senior Product Analyst",
+    "location": "Hyderabad (Office)",
+    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/Hyderabad-Office/Senior-Product-Analyst_REQ-10087153",
+    "posted": "2026-09-07",
+    "closes": "",
+    "years": 7
+   },
+   {
+    "company": "Novartis",
+    "id": "Novartis:/job/Hyderabad-Office/Product-Manager--AI-Products_REQ-10093608",
+    "title": "Product Manager, AI Products",
+    "location": "Hyderabad (Office)",
+    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/Hyderabad-Office/Product-Manager--AI-Products_REQ-10093608",
+    "posted": "2026-11-25",
+    "closes": "2026-12-31",
+    "years": 8
+   }
+  ],
+  "elsewhere": [
+   "Novartis:/job/Karnataka/Senior-Product-Specialist_REQ-10093942"
+  ]
  },
  "Wells Fargo": {
-  "tried": "2026-12-26T21:53:13"
+  "tried": "2026-12-28T10:46:13"
  },
  "Citi": {
-  "tried": "2026-12-27T15:56:35"
+  "tried": "2026-12-28T10:47:22"
  },
  "Barclays": {
   "tried": "2026-12-27T15:57:40",
@@ -301,5 +361,223 @@
  },
  "Shell": {
   "tried": "2026-12-28T01:26:25"
+ },
+ "Nike": {
+  "tried": "2026-12-28T10:27:13",
+  "at": "2026-12-28",
+  "jobs": [],
+  "elsewhere": []
+ },
+ "Fidelity": {
+  "tried": "2026-12-28T10:27:55"
+ },
+ "State Street": {
+  "tried": "2026-12-28T10:29:10"
+ },
+ "Northern Trust": {
+  "tried": "2026-12-28T10:30:32",
+  "at": "2026-12-28",
+  "jobs": [
+   {
+    "company": "Northern Trust",
+    "id": "Northern Trust:/job/Bangalore-India/Technical-Coordinator-Pune---Bangalore_R151118",
+    "title": "Associate Consultant",
+    "location": "Bangalore, India",
+    "url": "https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Bangalore-India/Technical-Coordinator-Pune---Bangalore_R151118",
+    "posted": "2026-12-28",
+    "closes": "2027-01-02",
+    "years": 2
+   },
+   {
+    "company": "Northern Trust",
+    "id": "Northern Trust:/job/Bangalore-India/Associate-Specialist--Data-Analytics_R162019",
+    "title": "Associate Specialist, Data Analytics | Advanced Microsoft Excel (incl. VBA), Microsoft Access and SQL skills, Power BI, Power Apps / Power Automate",
+    "location": "Bangalore, India",
+    "url": "https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Bangalore-India/Associate-Specialist--Data-Analytics_R162019",
+    "posted": "2026-12-18",
+    "closes": "2027-01-11",
+    "years": 5
+   },
+   {
+    "company": "Northern Trust",
+    "id": "Northern Trust:/job/Bangalore-India/Associate-Specialist_R164237",
+    "title": "Associate Specialist",
+    "location": "Bangalore, India",
+    "url": "https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Bangalore-India/Associate-Specialist_R164237",
+    "posted": "2026-12-23",
+    "closes": "2026-12-31",
+    "years": null
+   },
+   {
+    "company": "Northern Trust",
+    "id": "Northern Trust:/job/Bangalore-India/Associate-Consultant_R163560-2",
+    "title": "Associate Consultant",
+    "location": "Bangalore, India",
+    "url": "https://ntrs.wd1.myworkdayjobs.com/northerntrust/job/Bangalore-India/Associate-Consultant_R163560-2",
+    "posted": "2026-12-28",
+    "closes": "2027-01-02",
+    "years": 3
+   }
+  ],
+  "elsewhere": []
+ },
+ "Invesco": {
+  "tried": "2026-12-28T10:30:58"
+ },
+ "FactSet": {
+  "tried": "2026-12-28T10:33:53",
+  "at": "2026-12-28",
+  "jobs": [
+   {
+    "company": "FactSet",
+    "id": "FactSet:/job/Hyderabad-IND/Senior-Product-Analyst_R34060",
+    "title": "Senior Product Analyst",
+    "location": "Hyderabad, IND",
+    "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/Hyderabad-IND/Senior-Product-Analyst_R34060",
+    "posted": "2026-12-25",
+    "closes": "2026-12-29",
+    "years": 2
+   },
+   {
+    "company": "FactSet",
+    "id": "FactSet:/job/Hyderabad-IND/Associate-Product-Specialist_R34059",
+    "title": "Associate Product Specialist",
+    "location": "Hyderabad, IND",
+    "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/Hyderabad-IND/Associate-Product-Specialist_R34059",
+    "posted": "2026-12-21",
+    "closes": "2026-12-30",
+    "years": 3
+   },
+   {
+    "company": "FactSet",
+    "id": "FactSet:/job/Hyderabad-IND/Associate-Product-Manager_R34058",
+    "title": "Associate Product Manager",
+    "location": "Hyderabad, IND",
+    "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/Hyderabad-IND/Associate-Product-Manager_R34058",
+    "posted": "2026-12-16",
+    "closes": "",
+    "years": 5
+   },
+   {
+    "company": "FactSet",
+    "id": "FactSet:/job/Hyderabad-IND/Associate-Product-Manager---APIs---MCP_R33547",
+    "title": "Associate Product Manager - APIs / MCP",
+    "location": "Hyderabad, IND",
+    "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/Hyderabad-IND/Associate-Product-Manager---APIs---MCP_R33547",
+    "posted": "2026-12-14",
+    "closes": "",
+    "years": 3
+   },
+   {
+    "company": "FactSet",
+    "id": "FactSet:/job/Hyderabad-IND/Associate-Product-Manager---AI-Foundry-Data-Mesh---Partner-Integrations_R34067",
+    "title": "Associate Product Manager \u2013 AI Foundry Data Mesh & Partner Integrations",
+    "location": "Hyderabad, IND",
+    "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/Hyderabad-IND/Associate-Product-Manager---AI-Foundry-Data-Mesh---Partner-Integrations_R34067",
+    "posted": "2026-12-10",
+    "closes": "",
+    "years": 2
+   },
+   {
+    "company": "FactSet",
+    "id": "FactSet:/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/Product-Manager--FactSet-Programmatic-Environment_R34065",
+    "title": "Product Manager, FactSet Programmatic Environment",
+    "location": "India, Hyderabad, DVS, SEZ-1 \u2013 Orion B4; FL 7,8,9,11 (Hyderabad - Divyasree 3), Mumbai, IND, Chennai, IND, Hyderabad, IND, India, Mumbai, Godrej Two,  (Mumbai)",
+    "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/India-Hyderabad-DVS-SEZ-1--Orion-B4-FL-78911-Hyderabad---Divyasree-3/Product-Manager--FactSet-Programmatic-Environment_R34065",
+    "posted": "2026-12-10",
+    "closes": "",
+    "years": 5
+   },
+   {
+    "company": "FactSet",
+    "id": "FactSet:/job/Hyderabad-IND/Senior-Product-Specialist---Deep-Sector-7_R32322",
+    "title": "Senior Product Specialist - Deep Sector-7",
+    "location": "Hyderabad, IND",
+    "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/Hyderabad-IND/Senior-Product-Specialist---Deep-Sector-7_R32322",
+    "posted": "2026-11-10",
+    "closes": "",
+    "years": 5
+   }
+  ],
+  "elsewhere": []
+ },
+ "Nasdaq": {
+  "tried": "2026-12-28T10:34:26",
+  "at": "2026-12-28",
+  "jobs": [],
+  "elsewhere": []
+ },
+ "Broadridge": {
+  "tried": "2026-12-28T10:34:36"
+ },
+ "SS&C": {
+  "tried": "2026-12-28T10:35:48",
+  "at": "2026-12-28",
+  "jobs": [
+   {
+    "company": "SS&C",
+    "id": "SS&C:/job/WeWork-Bengaluru/Sales-Associate_R41707",
+    "title": "Sales Associate",
+    "location": "WeWork, Bengaluru",
+    "url": "https://ssctech.wd1.myworkdayjobs.com/SSCTechnologies/job/WeWork-Bengaluru/Sales-Associate_R41707",
+    "posted": "2026-11-01",
+    "closes": "",
+    "years": null
+   },
+   {
+    "company": "SS&C",
+    "id": "SS&C:/job/Hyderabad-India/AR-Associate_R47611",
+    "title": "AR Associate",
+    "location": "Hyderabad, India",
+    "url": "https://ssctech.wd1.myworkdayjobs.com/SSCTechnologies/job/Hyderabad-India/AR-Associate_R47611",
+    "posted": "2026-12-08",
+    "closes": "",
+    "years": 4
+   }
+  ],
+  "elsewhere": [
+   "SS&C:/job/Mumbai-India/Senior-Associate---US-Tax-1065_R35043"
+  ]
+ },
+ "Millennium": {
+  "tried": "2026-12-28T10:36:20",
+  "at": "2026-12-28",
+  "jobs": [],
+  "elsewhere": []
+ },
+ "HUL / Unilever": {
+  "tried": "2026-12-28T10:36:29",
+  "at": "2026-12-28",
+  "jobs": [],
+  "elsewhere": []
+ },
+ "Diageo": {
+  "tried": "2026-12-28T10:36:38"
+ },
+ "Mondelez": {
+  "tried": "2026-12-28T10:38:08",
+  "at": "2026-12-28",
+  "jobs": [],
+  "elsewhere": []
+ },
+ "Cohesity": {
+  "tried": "2026-12-28T10:38:18",
+  "at": "2026-12-28",
+  "jobs": [
+   {
+    "company": "Cohesity",
+    "id": "Cohesity:/job/Bangalore---India-Office/Technical-Program-Management-III_R05025",
+    "title": "Technical Program Management III",
+    "location": "Bangalore - India (Office)",
+    "url": "https://cohesity.wd5.myworkdayjobs.com/Cohesity_Careers/job/Bangalore---India-Office/Technical-Program-Management-III_R05025",
+    "posted": "2026-11-25",
+    "closes": "2026-12-31",
+    "years": 3
+   }
+  ],
+  "elsewhere": []
+ },
+ "CrowdStrike": {
+  "tried": "2026-12-28T10:39:14"
  }
 }
