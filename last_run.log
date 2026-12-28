@@ -1,10 +1,10 @@
-Run 2026-12-27 21:55 took 821s; 864 matches, 0 new this run
+Run 2026-12-28 04:12 took 980s; 868 matches, 1 new this run
   AQR: 3 jobs
   Acko: 8 jobs
   Adobe: 4 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Agoda: 0 jobs
   Airbnb: 0 jobs
-  Amazon: 323 jobs
+  Amazon: 324 jobs
   American Express: 1 jobs
   Apple: 9 jobs
   Arcesium: 8 jobs
@@ -51,7 +51,7 @@ Run 2026-12-27 21:55 took 821s; 864 matches, 0 new this run
   Intel: 0 jobs
   Intuit: 2 jobs
   Invesco: 5 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
-  JPMorgan Chase: 40 jobs (kept from earlier)  ERROR ValueError: no JSON from https://jpmc.fa.oraclecloud.com/hcmRestApi/resources/latest/recruitingCEJobRequi: '<html><head><meta http-equiv="Content-Type" content="text/ht'
+  JPMorgan Chase: 41 jobs
   Jupiter: 2 jobs
   Juspay: 11 jobs
   Lattice: 0 jobs
@@ -109,7 +109,7 @@ Run 2026-12-27 21:55 took 821s; 864 matches, 0 new this run
   SpotDraft: 2 jobs
   Sprinklr: 0 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Squarepoint: 0 jobs
-  Standard Chartered: 9 jobs
+  Standard Chartered: 12 jobs
   State Street: 14 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Stripe: 5 jobs
   Swiggy: 7 jobs
