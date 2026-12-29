@@ -4617,7 +4617,7 @@
   "first_seen": "2026-11-02",
   "years": 1,
   "title": "Program Manager, Flow Control",
-  "last_seen": "2026-12-24"
+  "last_seen": "2026-12-29"
  },
  "Amazon:10594266": {
   "first_seen": "2026-11-02",
@@ -6465,7 +6465,7 @@
   "first_seen": "2026-11-06",
   "years": 4,
   "title": "Business Management Specialist, AS",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-29"
  },
  "State Street:/job/Bangalore-India/CAO--Senior-Associate_R-794296-1": {
   "first_seen": "2026-11-06",
@@ -8559,7 +8559,7 @@
   "first_seen": "2026-11-20",
   "years": null,
   "title": "Associate Manager, Group Capital Reporting",
-  "last_seen": "2026-12-28"
+  "last_seen": "2026-12-29"
  },
  "Amazon:10610095": {
   "first_seen": "2026-11-20",
@@ -10689,7 +10689,7 @@
   "first_seen": "2026-12-04",
   "years": null,
   "title": "Associate-Colleague Help",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-29"
  },
  "FactSet:/job/Hyderabad-IND/Product-Specialist_R33981": {
   "first_seen": "2026-12-04",
@@ -10845,13 +10845,13 @@
   "first_seen": "2026-12-05",
   "years": 5,
   "title": "Regulatory Reporting, Associate",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-29"
  },
  "Deutsche Bank:/job/Bangalore-Velankani-ISC/Regulatory-Control-Analyst--AS_R0457125": {
   "first_seen": "2026-12-05",
   "years": null,
   "title": "Business Analyst - PMO and Project Coordination, AS",
-  "last_seen": "2026-12-20"
+  "last_seen": "2026-12-29"
  },
  "Bosch:744000165377628": {
   "first_seen": "2026-12-05",
@@ -10881,7 +10881,7 @@
   "first_seen": "2026-12-07",
   "years": 1,
   "title": "Associate, Performance Marketing",
-  "last_seen": "2026-12-08"
+  "last_seen": "2026-12-29"
  },
  "Razorpay:4759906005": {
   "first_seen": "2026-12-07",
@@ -12309,7 +12309,7 @@
   "first_seen": "2026-12-16",
   "years": null,
   "title": "Senior Manager, Climate Risk Models",
-  "last_seen": "2026-12-28"
+  "last_seen": "2026-12-29"
  },
  "Amazon:10630596": {
   "first_seen": "2026-12-16",
@@ -12921,7 +12921,7 @@
   "first_seen": "2026-12-19",
   "years": null,
   "title": "Senior Risk Analyst \u2013 Model Validation, AS",
-  "last_seen": "2026-12-19"
+  "last_seen": "2026-12-29"
  },
  "Oracle:354742": {
   "first_seen": "2026-12-19",
@@ -13167,7 +13167,7 @@
   "first_seen": "2026-12-22",
   "years": null,
   "title": "Associate Manager, Risk Review",
-  "last_seen": "2026-12-28"
+  "last_seen": "2026-12-29"
  },
  "Amazon:10634970": {
   "first_seen": "2026-12-22",
@@ -14127,6 +14127,120 @@
   "first_seen": "2026-12-28",
   "years": 2,
   "title": "Senior Associate - Travel",
+  "last_seen": "2026-12-29"
+ },
+ "Salesforce:/job/India---Hyderabad/Security-Solution-Product-Manager--Office-of-the-CISO_JR368736": {
+  "first_seen": "2026-12-29",
+  "years": 6,
+  "title": "Security Solution Product Manager, Office of the CISO",
+  "last_seen": "2026-12-29"
+ },
+ "Visa:/job/IN---Bengaluru-India/Sr-Product-Manager--Data-Science-Data-Analytics-_REF091924W": {
+  "first_seen": "2026-12-29",
+  "years": 2,
+  "title": "Sr. Product Manager",
+  "last_seen": "2026-12-29"
+ },
+ "Razorpay:4767351005": {
+  "first_seen": "2026-12-29",
+  "years": 4,
+  "title": "Product Manager II - Rize",
+  "last_seen": "2026-12-29"
+ },
+ "Swiggy:6000000001675277": {
+  "first_seen": "2026-12-29",
+  "years": null,
+  "title": "Assistant Manager - Growth",
+  "last_seen": "2026-12-29"
+ },
+ "Swiggy:6000000001675199": {
+  "first_seen": "2026-12-29",
+  "years": null,
+  "title": "Manager - Growth",
+  "last_seen": "2026-12-29"
+ },
+ "PhonePe:1000000000009395": {
+  "first_seen": "2026-12-29",
+  "years": 7,
+  "title": "Manager, CX-Strategy",
+  "last_seen": "2026-12-29"
+ },
+ "American Express:26018342": {
+  "first_seen": "2026-12-29",
+  "years": null,
+  "title": "Senior Analyst-Risk Management",
+  "last_seen": "2026-12-29"
+ },
+ "ShareChat:2602": {
+  "first_seen": "2026-12-29",
+  "years": 2,
+  "title": "Sr. Associate - Corp Dev & Investor Relations",
+  "last_seen": "2026-12-29"
+ },
+ "Amazon:10638348": {
+  "first_seen": "2026-12-29",
+  "years": 7,
+  "title": "Senior Risk Manager - Inspection, Finance Operations Risk, Governance, & Experience, Finance Operations Risk, Governance & Experience (FORGE)",
+  "last_seen": "2026-12-29"
+ },
+ "Amazon:10637229": {
+  "first_seen": "2026-12-29",
+  "years": 5,
+  "title": "Senior Program Manager, Workplace Support GREF",
+  "last_seen": "2026-12-29"
+ },
+ "Amazon:10636662": {
+  "first_seen": "2026-12-29",
+  "years": 2,
+  "title": "WFM Scheduling Program Manager",
+  "last_seen": "2026-12-29"
+ },
+ "Amazon:10638321": {
+  "first_seen": "2026-12-29",
+  "years": 3,
+  "title": "Sr. Technical Program Manager, WHS Tech",
+  "last_seen": "2026-12-29"
+ },
+ "Amazon:10638352": {
+  "first_seen": "2026-12-29",
+  "years": 4,
+  "title": "Manager I, MLD Ops, GO-AI",
+  "last_seen": "2026-12-29"
+ },
+ "Tesco:223430": {
+  "first_seen": "2026-12-29",
+  "years": null,
+  "title": "Associate-Chat Support",
+  "last_seen": "2026-12-29"
+ },
+ "Tesco:223428": {
+  "first_seen": "2026-12-29",
+  "years": null,
+  "title": "Associate-Chat Support",
+  "last_seen": "2026-12-29"
+ },
+ "Tesco:223427": {
+  "first_seen": "2026-12-29",
+  "years": null,
+  "title": "Associate-Chat Support",
+  "last_seen": "2026-12-29"
+ },
+ "Tesco:223425": {
+  "first_seen": "2026-12-29",
+  "years": null,
+  "title": "Associate-Chat Support",
+  "last_seen": "2026-12-29"
+ },
+ "Tesco:223420": {
+  "first_seen": "2026-12-29",
+  "years": null,
+  "title": "Associate-Chat Support",
+  "last_seen": "2026-12-29"
+ },
+ "Tesco:223434": {
+  "first_seen": "2026-12-29",
+  "years": null,
+  "title": "Senior Associate-Chat Support",
   "last_seen": "2026-12-29"
  }
 }

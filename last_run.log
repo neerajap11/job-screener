@@ -1,23 +1,23 @@
-Run 2026-12-29 01:46 took 1423s; 872 matches, 0 new this run
+Run 2026-12-29 14:34 took 1165s; 883 matches, 19 new this run
   AQR: 3 jobs
   Acko: 8 jobs
   Adobe: 4 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Agoda: 0 jobs
   Airbnb: 0 jobs
-  Amazon: 323 jobs
-  American Express: 1 jobs
+  Amazon: 327 jobs
+  American Express: 2 jobs
   Apple: 9 jobs
   Arcesium: 8 jobs
   Atlan: 0 jobs
   Atlassian: 0 jobs
   Autodesk: 0 jobs
   Barclays: 0 jobs
-  BlackRock: 3 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
+  BlackRock: 3 jobs
   Bolna: 3 jobs
   Bosch: 31 jobs
-  Broadridge: 0 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
-  BrowserStack: 0 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
-  CRED: 4 jobs
+  Broadridge: 0 jobs
+  BrowserStack: 0 jobs
+  CRED: 2 jobs
   Captain Fresh: 1 jobs
   Cars24: 10 jobs
   Cashfree: 9 jobs
@@ -27,20 +27,20 @@ Run 2026-12-29 01:46 took 1423s; 872 matches, 0 new this run
   Cloudflare: 0 jobs
   Cohesity: 1 jobs
   Commvault: 1 jobs
-  CrowdStrike: 0 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
+  CrowdStrike: 0 jobs
   D. E. Shaw: 9 jobs
   Databricks: 2 jobs
-  Deutsche Bank: 0 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
-  Diageo: 0 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
+  Deutsche Bank: 4 jobs
+  Diageo: 1 jobs
   Druva: 0 jobs
   Elastic: 0 jobs
   Expedia: 0 jobs
-  FactSet: 7 jobs
+  FactSet: 6 jobs
   FamPay: 1 jobs
   Fi Money: 0 jobs
-  Fidelity: 2 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
+  Fidelity: 0 jobs
   Freshworks: 0 jobs
-  Goldman Sachs: 43 jobs
+  Goldman Sachs: 42 jobs
   Google: 33 jobs
   Groww: 2 jobs
   HSBC: 1 jobs
@@ -51,7 +51,7 @@ Run 2026-12-29 01:46 took 1423s; 872 matches, 0 new this run
   Intel: 0 jobs
   Intuit: 2 jobs
   Invesco: 5 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
-  JPMorgan Chase: 41 jobs
+  JPMorgan Chase: 38 jobs
   Jupiter: 2 jobs
   Juspay: 11 jobs
   Lattice: 0 jobs
@@ -60,7 +60,7 @@ Run 2026-12-29 01:46 took 1423s; 872 matches, 0 new this run
   Licious: 2 jobs
   LinkedIn: 0 jobs
   Lowe's: 3 jobs
-  Mastercard: 0 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
+  Mastercard: 0 jobs
   Meesho: 16 jobs
   Microsoft: 6 jobs
   Millennium: 0 jobs
@@ -76,32 +76,32 @@ Run 2026-12-29 01:46 took 1423s; 872 matches, 0 new this run
   Neysa: 0 jobs
   Nike: 0 jobs
   Northern Trust: 4 jobs
-  Novartis: 4 jobs
+  Novartis: 3 jobs
   Nvidia: 0 jobs
   Observe.AI: 0 jobs
   Okta: 5 jobs
   Oracle: 3 jobs
   PayPal: 1 jobs
   Paytm: 23 jobs
-  Philips: 2 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
-  PhonePe: 26 jobs
+  Philips: 4 jobs
+  PhonePe: 27 jobs
   Plum: 10 jobs
   Pocket FM: 0 jobs
   Postman: 1 jobs
   Qualcomm: 16 jobs
-  Razorpay: 9 jobs
+  Razorpay: 11 jobs
   Refyne: 0 jobs
   Remote: 0 jobs
   Rippling: 0 jobs (kept from earlier)  ERROR ValueError: no JSON from https://ats.rippling.com/api/v2/board/rippling/jobs?page=0&pageSize=100: '<!DOCTYPE html><html lang="en-US"><head><title>Just a moment'
   Rubrik: 4 jobs
   SS&C: 2 jobs
-  Salesforce: 3 jobs
+  Salesforce: 4 jobs
   Samsung: 0 jobs
   Sarvam AI: 2 jobs
   Scapia: 0 jobs
   ServiceNow: 0 jobs
-  ShareChat: 0 jobs
-  Shell: 0 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
+  ShareChat: 1 jobs
+  Shell: 0 jobs
   Skillate: 0 jobs
   Slice: 0 jobs
   Smallest AI: 0 jobs
@@ -109,23 +109,23 @@ Run 2026-12-29 01:46 took 1423s; 872 matches, 0 new this run
   SpotDraft: 2 jobs
   Sprinklr: 0 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Squarepoint: 0 jobs
-  Standard Chartered: 9 jobs
+  Standard Chartered: 10 jobs
   State Street: 14 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Stripe: 5 jobs
-  Swiggy: 7 jobs
+  Swiggy: 8 jobs
   Target: 6 jobs
-  Tesco: 11 jobs
+  Tesco: 18 jobs
   Tide India: 1 jobs
   TrueFoundry: 0 jobs
   Twilio: 0 jobs
   Unacademy: 0 jobs
   Urban Company: 1 jobs
-  Visa: 5 jobs
+  Visa: 6 jobs
   Wells Fargo: 3 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Whatfix: 0 jobs
   Workato: 0 jobs
   Workday: 0 jobs
   WorldQuant: 0 jobs
   Zenoti: 12 jobs
-  Zscaler: 2 jobs
+  Zscaler: 1 jobs
   ixigo: 0 jobs
