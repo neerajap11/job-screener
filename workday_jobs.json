@@ -1,6 +1,6 @@
 {
  "Salesforce": {
-  "at": "2026-12-28",
+  "at": "2026-12-29",
   "jobs": [
    {
     "company": "Salesforce",
@@ -24,6 +24,16 @@
    },
    {
     "company": "Salesforce",
+    "id": "Salesforce:/job/India---Hyderabad/Security-Solution-Product-Manager--Office-of-the-CISO_JR368736",
+    "title": "Security Solution Product Manager, Office of the CISO",
+    "location": "India - Hyderabad",
+    "url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/India---Hyderabad/Security-Solution-Product-Manager--Office-of-the-CISO_JR368736",
+    "posted": "2026-12-28",
+    "closes": "2027-01-01",
+    "years": 6
+   },
+   {
+    "company": "Salesforce",
     "id": "Salesforce:/job/India---Hyderabad/Sales-Compensation-Tableau-Associate-Analyst_JR366514",
     "title": "Sales Compensation Associate Analyst +AI",
     "location": "India - Hyderabad",
@@ -34,23 +44,26 @@
    }
   ],
   "elsewhere": [],
-  "tried": "2026-12-28T10:40:19"
+  "tried": "2026-12-29T11:12:14"
  },
  "Adobe": {
-  "tried": "2026-12-28T10:40:37"
+  "tried": "2026-12-29T11:12:32"
  },
  "Workday": {
-  "tried": "2026-12-28T10:41:48",
-  "at": "2026-12-28",
+  "tried": "2026-12-29T11:14:03",
+  "at": "2026-12-29",
   "jobs": [],
   "elsewhere": []
  },
  "Mastercard": {
-  "tried": "2026-12-28T10:42:03"
+  "tried": "2026-12-29T11:14:16",
+  "at": "2026-12-29",
+  "jobs": [],
+  "elsewhere": []
  },
  "PayPal": {
-  "tried": "2026-12-28T10:43:36",
-  "at": "2026-12-28",
+  "tried": "2026-12-29T11:14:26",
+  "at": "2026-12-29",
   "jobs": [
    {
     "company": "PayPal",
@@ -66,7 +79,7 @@
   "elsewhere": []
  },
  "Target": {
-  "tried": "2026-12-28T10:43:52",
+  "tried": "2026-12-29T11:15:12",
   "at": "2026-12-28",
   "jobs": [
    {
@@ -133,8 +146,8 @@
   "elsewhere": []
  },
  "Novartis": {
-  "tried": "2026-12-28T10:44:10",
-  "at": "2026-12-28",
+  "tried": "2026-12-29T11:27:45",
+  "at": "2026-12-29",
   "jobs": [
    {
     "company": "Novartis",
@@ -165,16 +178,6 @@
     "posted": "2026-09-07",
     "closes": "",
     "years": 7
-   },
-   {
-    "company": "Novartis",
-    "id": "Novartis:/job/Hyderabad-Office/Product-Manager--AI-Products_REQ-10093608",
-    "title": "Product Manager, AI Products",
-    "location": "Hyderabad (Office)",
-    "url": "https://novartis.wd3.myworkdayjobs.com/Novartis_Careers/job/Hyderabad-Office/Product-Manager--AI-Products_REQ-10093608",
-    "posted": "2026-11-25",
-    "closes": "2026-12-31",
-    "years": 8
    }
   ],
   "elsewhere": [
@@ -182,30 +185,84 @@
   ]
  },
  "Wells Fargo": {
-  "tried": "2026-12-28T10:46:13"
+  "tried": "2026-12-29T11:46:42"
  },
  "Citi": {
-  "tried": "2026-12-28T10:47:22"
+  "tried": "2026-12-29T11:47:57"
  },
  "Barclays": {
-  "tried": "2026-12-27T15:57:40",
+  "tried": "2026-12-29T10:50:55",
   "at": "2026-12-27",
   "jobs": [],
   "elsewhere": []
  },
  "Morgan Stanley": {
-  "tried": "2026-12-27T15:58:11"
+  "tried": "2026-12-29T10:52:02"
  },
  "Deutsche Bank": {
-  "tried": "2026-12-27T15:59:18"
+  "tried": "2026-12-29T10:53:25",
+  "at": "2026-12-29",
+  "jobs": [
+   {
+    "company": "Deutsche Bank",
+    "id": "Deutsche Bank:/job/Bangalore-Velankani-ISC/Regulatory---Client-Classifications--Associate_R0439606",
+    "title": "Regulatory Reporting, Associate",
+    "location": "Bangalore Velankani ISC",
+    "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Bangalore-Velankani-ISC/Regulatory---Client-Classifications--Associate_R0439606",
+    "posted": "2026-12-04",
+    "closes": "",
+    "years": 5
+   },
+   {
+    "company": "Deutsche Bank",
+    "id": "Deutsche Bank:/job/Bangalore-Velankani-ISC/Business-Management-Specialist--AS_R0439501",
+    "title": "Business Management Specialist, AS",
+    "location": "Bangalore Velankani ISC",
+    "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Bangalore-Velankani-ISC/Business-Management-Specialist--AS_R0439501",
+    "posted": "2026-12-09",
+    "closes": "",
+    "years": 4
+   },
+   {
+    "company": "Deutsche Bank",
+    "id": "Deutsche Bank:/job/Bangalore-Velankani-ISC/Regulatory-Control-Analyst--AS_R0457125",
+    "title": "Business Analyst - PMO and Project Coordination, AS",
+    "location": "Bangalore Velankani ISC",
+    "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Bangalore-Velankani-ISC/Regulatory-Control-Analyst--AS_R0457125",
+    "posted": "2026-12-02",
+    "closes": "",
+    "years": null
+   },
+   {
+    "company": "Deutsche Bank",
+    "id": "Deutsche Bank:/job/Pune---Business-Bay/Senior-Risk-Analyst--AS_R0460697-1",
+    "title": "Senior Risk Analyst \u2013 Model Validation, AS",
+    "location": "Pune - Business Bay, Bangalore Velankani ISC",
+    "url": "https://db.wd3.myworkdayjobs.com/DBWebsite/job/Pune---Business-Bay/Senior-Risk-Analyst--AS_R0460697-1",
+    "posted": "2026-12-11",
+    "closes": "",
+    "years": null
+   }
+  ],
+  "elsewhere": []
  },
  "Cisco": {
-  "tried": "2026-12-27T16:00:59"
+  "tried": "2026-12-29T10:53:47"
  },
  "Visa": {
-  "tried": "2026-12-27T16:25:20",
-  "at": "2026-12-27",
+  "tried": "2026-12-29T10:54:57",
+  "at": "2026-12-29",
   "jobs": [
+   {
+    "company": "Visa",
+    "id": "Visa:/job/IN---Bengaluru-India/Sr-Product-Manager--Data-Science-Data-Analytics-_REF091924W",
+    "title": "Sr. Product Manager",
+    "location": "IN - Bengaluru, India",
+    "url": "https://visa.wd5.myworkdayjobs.com/Visa/job/IN---Bengaluru-India/Sr-Product-Manager--Data-Science-Data-Analytics-_REF091924W",
+    "posted": "2026-12-29",
+    "closes": "",
+    "years": 2
+   },
    {
     "company": "Visa",
     "id": "Visa:/job/IN---Bengaluru-India/Associate-Finance-Analyst_REF092125W",
@@ -260,8 +317,8 @@
   "elsewhere": []
  },
  "Lowe's": {
-  "tried": "2026-12-27T16:26:43",
-  "at": "2026-12-27",
+  "tried": "2026-12-29T10:55:24",
+  "at": "2026-12-29",
   "jobs": [
    {
     "company": "Lowe's",
@@ -297,14 +354,51 @@
   "elsewhere": []
  },
  "BrowserStack": {
-  "tried": "2026-12-27T16:27:59"
+  "tried": "2026-12-29T10:56:08",
+  "at": "2026-12-29",
+  "jobs": [],
+  "elsewhere": []
  },
  "BlackRock": {
-  "tried": "2026-12-27T16:29:03"
+  "tried": "2026-12-29T10:56:16",
+  "at": "2026-12-29",
+  "jobs": [
+   {
+    "company": "BlackRock",
+    "id": "BlackRock:/job/Bengaluru-India/Fund-Accounting--Aladdin-Data--Associate_R267483",
+    "title": "Fund Accounting, Aladdin Data, Associate",
+    "location": "Bengaluru, India",
+    "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Bengaluru-India/Fund-Accounting--Aladdin-Data--Associate_R267483",
+    "posted": "2026-12-21",
+    "closes": "2027-01-21",
+    "years": 4
+   },
+   {
+    "company": "BlackRock",
+    "id": "BlackRock:/job/Bengaluru-India/Associate---Fund-Accounting_R267305",
+    "title": "Associate - Fund Accounting",
+    "location": "Bengaluru, India",
+    "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Bengaluru-India/Associate---Fund-Accounting_R267305",
+    "posted": "2026-12-08",
+    "closes": "2027-01-31",
+    "years": 4
+   },
+   {
+    "company": "BlackRock",
+    "id": "BlackRock:/job/Bengaluru-India/Associate---Fund-Accounting_R266780",
+    "title": "Associate - Fund Accounting",
+    "location": "Bengaluru, India",
+    "url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional/job/Bengaluru-India/Associate---Fund-Accounting_R266780",
+    "posted": "2026-11-19",
+    "closes": "2026-12-31",
+    "years": 4
+   }
+  ],
+  "elsewhere": []
  },
  "Postman": {
-  "tried": "2026-12-28T01:21:22",
-  "at": "2026-12-28",
+  "tried": "2026-12-29T10:56:32",
+  "at": "2026-12-29",
   "jobs": [
    {
     "company": "Postman",
@@ -324,59 +418,109 @@
   ]
  },
  "Nvidia": {
-  "tried": "2026-12-28T01:21:47",
-  "at": "2026-12-28",
+  "tried": "2026-12-29T10:56:46",
+  "at": "2026-12-29",
   "jobs": [],
   "elsewhere": []
  },
  "Intel": {
-  "tried": "2026-12-28T01:22:03",
+  "tried": "2026-12-29T10:57:04",
   "at": "2026-12-28",
   "jobs": [],
   "elsewhere": []
  },
  "Expedia": {
-  "tried": "2026-12-28T01:22:17",
-  "at": "2026-12-28",
+  "tried": "2026-12-29T10:58:32",
+  "at": "2026-12-29",
   "jobs": [],
   "elsewhere": []
  },
  "Autodesk": {
-  "tried": "2026-12-28T01:22:25",
-  "at": "2026-12-28",
+  "tried": "2026-12-29T10:58:40",
+  "at": "2026-12-29",
   "jobs": [],
   "elsewhere": []
  },
  "Sprinklr": {
-  "tried": "2026-12-28T01:22:46"
+  "tried": "2026-12-29T10:59:23"
  },
  "Samsung": {
-  "tried": "2026-12-28T01:23:54",
-  "at": "2026-12-28",
+  "tried": "2026-12-29T11:00:32",
+  "at": "2026-12-29",
   "jobs": [],
   "elsewhere": []
  },
  "Philips": {
-  "tried": "2026-12-28T01:25:21"
+  "tried": "2026-12-29T11:00:42",
+  "at": "2026-12-29",
+  "jobs": [
+   {
+    "company": "Philips",
+    "id": "Philips:/job/Pune/Senior-Global-Product-Manager--Respiratory-Therapy-_585968-1",
+    "title": "Senior Global Product Manager (Respiratory Therapy)",
+    "location": "Pune, Bangalore",
+    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Pune/Senior-Global-Product-Manager--Respiratory-Therapy-_585968-1",
+    "posted": "2026-11-30",
+    "closes": "",
+    "years": 10
+   },
+   {
+    "company": "Philips",
+    "id": "Philips:/job/Bangalore/Strategist---Sleep---Respiratory-Care--S-RC-_593016-1",
+    "title": "Strategist - Sleep & Respiratory Care (S&RC)",
+    "location": "Bangalore, Pune",
+    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Strategist---Sleep---Respiratory-Care--S-RC-_593016-1",
+    "posted": "2026-10-19",
+    "closes": "",
+    "years": 10
+   },
+   {
+    "company": "Philips",
+    "id": "Philips:/job/Bangalore/Global-Product-Manager--IVP---Launch-Excellence_593018-1",
+    "title": "Global Product Manager- IVP & Launch Excellence",
+    "location": "Bangalore, Pune",
+    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Global-Product-Manager--IVP---Launch-Excellence_593018-1",
+    "posted": "2026-10-19",
+    "closes": "",
+    "years": 8
+   },
+   {
+    "company": "Philips",
+    "id": "Philips:/job/Bangalore/Global-Product-Manager--Accelerators_593019-1",
+    "title": "Global Product Manager- Accelerators",
+    "location": "Bangalore, Pune",
+    "url": "https://philips.wd3.myworkdayjobs.com/jobs-and-careers/job/Bangalore/Global-Product-Manager--Accelerators_593019-1",
+    "posted": "2026-10-19",
+    "closes": "",
+    "years": 10
+   }
+  ],
+  "elsewhere": []
  },
  "Shell": {
-  "tried": "2026-12-28T01:26:25"
+  "tried": "2026-12-29T11:01:06",
+  "at": "2026-12-29",
+  "jobs": [],
+  "elsewhere": []
  },
  "Nike": {
-  "tried": "2026-12-28T10:27:13",
-  "at": "2026-12-28",
+  "tried": "2026-12-29T11:01:15",
+  "at": "2026-12-29",
   "jobs": [],
   "elsewhere": []
  },
  "Fidelity": {
-  "tried": "2026-12-28T10:27:55"
+  "tried": "2026-12-29T11:01:35",
+  "at": "2026-12-29",
+  "jobs": [],
+  "elsewhere": []
  },
  "State Street": {
-  "tried": "2026-12-28T10:29:10"
+  "tried": "2026-12-29T11:01:44"
  },
  "Northern Trust": {
-  "tried": "2026-12-28T10:30:32",
-  "at": "2026-12-28",
+  "tried": "2026-12-29T11:03:42",
+  "at": "2026-12-29",
   "jobs": [
    {
     "company": "Northern Trust",
@@ -422,22 +566,12 @@
   "elsewhere": []
  },
  "Invesco": {
-  "tried": "2026-12-28T10:30:58"
+  "tried": "2026-12-29T11:04:06"
  },
  "FactSet": {
-  "tried": "2026-12-28T10:33:53",
-  "at": "2026-12-28",
+  "tried": "2026-12-29T11:05:31",
+  "at": "2026-12-29",
   "jobs": [
-   {
-    "company": "FactSet",
-    "id": "FactSet:/job/Hyderabad-IND/Senior-Product-Analyst_R34060",
-    "title": "Senior Product Analyst",
-    "location": "Hyderabad, IND",
-    "url": "https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/Hyderabad-IND/Senior-Product-Analyst_R34060",
-    "posted": "2026-12-25",
-    "closes": "2026-12-29",
-    "years": 2
-   },
    {
     "company": "FactSet",
     "id": "FactSet:/job/Hyderabad-IND/Associate-Product-Specialist_R34059",
@@ -502,16 +636,19 @@
   "elsewhere": []
  },
  "Nasdaq": {
-  "tried": "2026-12-28T10:34:26",
-  "at": "2026-12-28",
+  "tried": "2026-12-29T11:05:41",
+  "at": "2026-12-29",
   "jobs": [],
   "elsewhere": []
  },
  "Broadridge": {
-  "tried": "2026-12-28T10:34:36"
+  "tried": "2026-12-29T11:06:35",
+  "at": "2026-12-29",
+  "jobs": [],
+  "elsewhere": []
  },
  "SS&C": {
-  "tried": "2026-12-28T10:35:48",
+  "tried": "2026-12-29T11:06:48",
   "at": "2026-12-28",
   "jobs": [
    {
@@ -540,28 +677,42 @@
   ]
  },
  "Millennium": {
-  "tried": "2026-12-28T10:36:20",
-  "at": "2026-12-28",
+  "tried": "2026-12-29T11:07:52",
+  "at": "2026-12-29",
   "jobs": [],
   "elsewhere": []
  },
  "HUL / Unilever": {
-  "tried": "2026-12-28T10:36:29",
+  "tried": "2026-12-29T11:08:34",
   "at": "2026-12-28",
   "jobs": [],
   "elsewhere": []
  },
  "Diageo": {
-  "tried": "2026-12-28T10:36:38"
+  "tried": "2026-12-29T11:09:56",
+  "at": "2026-12-29",
+  "jobs": [
+   {
+    "company": "Diageo",
+    "id": "Diageo:/job/Bangalore-India/PAM---Product-Owner---Identity-and-Access-Management_JR1132687",
+    "title": "PAM - Product Owner - Identity and Access Management",
+    "location": "Bangalore, India",
+    "url": "https://diageo.wd3.myworkdayjobs.com/Diageo_Careers/job/Bangalore-India/PAM---Product-Owner---Identity-and-Access-Management_JR1132687",
+    "posted": "2026-11-27",
+    "closes": "",
+    "years": 10
+   }
+  ],
+  "elsewhere": []
  },
  "Mondelez": {
-  "tried": "2026-12-28T10:38:08",
-  "at": "2026-12-28",
+  "tried": "2026-12-29T11:10:22",
+  "at": "2026-12-29",
   "jobs": [],
   "elsewhere": []
  },
  "Cohesity": {
-  "tried": "2026-12-28T10:38:18",
+  "tried": "2026-12-29T11:10:32",
   "at": "2026-12-28",
   "jobs": [
    {
@@ -578,6 +729,9 @@
   "elsewhere": []
  },
  "CrowdStrike": {
-  "tried": "2026-12-28T10:39:14"
+  "tried": "2026-12-29T11:11:54",
+  "at": "2026-12-29",
+  "jobs": [],
+  "elsewhere": []
  }
 }
