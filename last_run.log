@@ -1,4 +1,4 @@
-Run 2026-12-28 15:32 took 1398s; 875 matches, 10 new this run
+Run 2026-12-29 01:46 took 1423s; 872 matches, 0 new this run
   AQR: 3 jobs
   Acko: 8 jobs
   Adobe: 4 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
@@ -43,7 +43,7 @@ Run 2026-12-28 15:32 took 1398s; 875 matches, 10 new this run
   Goldman Sachs: 43 jobs
   Google: 33 jobs
   Groww: 2 jobs
-  HSBC: 3 jobs
+  HSBC: 1 jobs
   HUL / Unilever: 0 jobs
   Hevo Data: 6 jobs
   HighRadius: 2 jobs
@@ -109,7 +109,7 @@ Run 2026-12-28 15:32 took 1398s; 875 matches, 10 new this run
   SpotDraft: 2 jobs
   Sprinklr: 0 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Squarepoint: 0 jobs
-  Standard Chartered: 10 jobs
+  Standard Chartered: 9 jobs
   State Street: 14 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Stripe: 5 jobs
   Swiggy: 7 jobs
