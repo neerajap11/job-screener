@@ -1,10 +1,10 @@
-Run 2026-12-30 13:43 took 1059s; 884 matches, 10 new this run
+Run 2026-12-30 23:27 took 1279s; 881 matches, 2 new this run
   AQR: 3 jobs
   Acko: 8 jobs
   Adobe: 4 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Agoda: 0 jobs
   Airbnb: 0 jobs
-  Amazon: 330 jobs
+  Amazon: 331 jobs
   American Express: 1 jobs
   Apple: 9 jobs
   Arcesium: 8 jobs
@@ -40,7 +40,7 @@ Run 2026-12-30 13:43 took 1059s; 884 matches, 10 new this run
   Fi Money: 0 jobs
   Fidelity: 0 jobs
   Freshworks: 0 jobs
-  Goldman Sachs: 41 jobs
+  Goldman Sachs: 39 jobs
   Google: 33 jobs
   Groww: 2 jobs
   HSBC: 2 jobs
@@ -51,7 +51,7 @@ Run 2026-12-30 13:43 took 1059s; 884 matches, 10 new this run
   Intel: 0 jobs
   Intuit: 2 jobs
   Invesco: 5 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
-  JPMorgan Chase: 37 jobs
+  JPMorgan Chase: 36 jobs
   Jupiter: 2 jobs
   Juspay: 11 jobs
   Lattice: 0 jobs
@@ -85,11 +85,11 @@ Run 2026-12-30 13:43 took 1059s; 884 matches, 10 new this run
   Paytm: 23 jobs
   Philips: 4 jobs
   PhonePe: 27 jobs
-  Plum: 10 jobs
+  Plum: 11 jobs
   Pocket FM: 0 jobs
   Postman: 1 jobs
   Qualcomm: 16 jobs
-  Razorpay: 8 jobs
+  Razorpay: 7 jobs
   Refyne: 0 jobs
   Remote: 0 jobs
   Rippling: 0 jobs (kept from earlier)  ERROR ValueError: no JSON from https://ats.rippling.com/api/v2/board/rippling/jobs?page=0&pageSize=100: '<!DOCTYPE html><html lang="en-US"><head><title>Just a moment'
@@ -114,7 +114,7 @@ Run 2026-12-30 13:43 took 1059s; 884 matches, 10 new this run
   Stripe: 5 jobs
   Swiggy: 8 jobs
   Target: 6 jobs
-  Tesco: 21 jobs
+  Tesco: 20 jobs
   Tide India: 1 jobs
   TrueFoundry: 0 jobs
   Twilio: 0 jobs
