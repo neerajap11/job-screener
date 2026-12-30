@@ -7629,7 +7629,7 @@
   "first_seen": "2026-11-16",
   "years": null,
   "title": "Fixed Income Product Specialist",
-  "last_seen": "2026-12-28"
+  "last_seen": "2026-12-30"
  },
  "HSBC:563774612513112": {
   "first_seen": "2026-11-16",
@@ -10173,7 +10173,7 @@
   "first_seen": "2026-12-01",
   "years": null,
   "title": "Associate Manager, Sourcing Services",
-  "last_seen": "2026-12-29"
+  "last_seen": "2026-12-30"
  },
  "Standard Chartered:63923": {
   "first_seen": "2026-12-01",
@@ -14253,6 +14253,66 @@
   "first_seen": "2026-12-29",
   "years": 3,
   "title": "Risk Specialist - FP, Fraud Prevention",
+  "last_seen": "2026-12-30"
+ },
+ "HSBC:563774612804921": {
+  "first_seen": "2026-12-30",
+  "years": null,
+  "title": "Analyst- Credit Risk",
+  "last_seen": "2026-12-30"
+ },
+ "Lenskart:430": {
+  "first_seen": "2026-12-30",
+  "years": null,
+  "title": "Data Ops",
+  "last_seen": "2026-12-30"
+ },
+ "Navi:9a2416f7-b9f1-4eea-b5e6-1b89bfedc2e3": {
+  "first_seen": "2026-12-30",
+  "years": 1,
+  "title": "Associate Manager II - HR Systems",
+  "last_seen": "2026-12-30"
+ },
+ "Amazon:10639106": {
+  "first_seen": "2026-12-30",
+  "years": null,
+  "title": "Associate, ML Data Operations, GO-AI Operations",
+  "last_seen": "2026-12-30"
+ },
+ "Amazon:10639056": {
+  "first_seen": "2026-12-30",
+  "years": 1,
+  "title": "Sr. Associate, Amazon Now",
+  "last_seen": "2026-12-30"
+ },
+ "Amazon:10639044": {
+  "first_seen": "2026-12-30",
+  "years": 3,
+  "title": "VRMO Risk Manager II, Fraud Prevention",
+  "last_seen": "2026-12-30"
+ },
+ "Amazon:10639043": {
+  "first_seen": "2026-12-30",
+  "years": null,
+  "title": "Senior Product Manager, Amazon Now",
+  "last_seen": "2026-12-30"
+ },
+ "Tesco:223432": {
+  "first_seen": "2026-12-30",
+  "years": null,
+  "title": "Associate-Chat Support",
+  "last_seen": "2026-12-30"
+ },
+ "Tesco:222184": {
+  "first_seen": "2026-12-30",
+  "years": null,
+  "title": "Senior Associate-Chat Support",
+  "last_seen": "2026-12-30"
+ },
+ "Tesco:222187": {
+  "first_seen": "2026-12-30",
+  "years": null,
+  "title": "Associate-Chat Support",
   "last_seen": "2026-12-30"
  }
 }

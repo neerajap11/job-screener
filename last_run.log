@@ -1,10 +1,10 @@
-Run 2026-12-30 04:33 took 1190s; 883 matches, 0 new this run
+Run 2026-12-30 13:43 took 1059s; 884 matches, 10 new this run
   AQR: 3 jobs
   Acko: 8 jobs
   Adobe: 4 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Agoda: 0 jobs
   Airbnb: 0 jobs
-  Amazon: 329 jobs
+  Amazon: 330 jobs
   American Express: 1 jobs
   Apple: 9 jobs
   Arcesium: 8 jobs
@@ -40,10 +40,10 @@ Run 2026-12-30 04:33 took 1190s; 883 matches, 0 new this run
   Fi Money: 0 jobs
   Fidelity: 0 jobs
   Freshworks: 0 jobs
-  Goldman Sachs: 42 jobs
+  Goldman Sachs: 41 jobs
   Google: 33 jobs
   Groww: 2 jobs
-  HSBC: 0 jobs
+  HSBC: 2 jobs
   HUL / Unilever: 0 jobs
   Hevo Data: 6 jobs
   HighRadius: 2 jobs
@@ -51,12 +51,12 @@ Run 2026-12-30 04:33 took 1190s; 883 matches, 0 new this run
   Intel: 0 jobs
   Intuit: 2 jobs
   Invesco: 5 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
-  JPMorgan Chase: 38 jobs
+  JPMorgan Chase: 37 jobs
   Jupiter: 2 jobs
   Juspay: 11 jobs
   Lattice: 0 jobs
   Lendingkart: 0 jobs
-  Lenskart: 2 jobs
+  Lenskart: 3 jobs
   Licious: 2 jobs
   LinkedIn: 0 jobs
   Lowe's: 3 jobs
@@ -71,7 +71,7 @@ Run 2026-12-30 04:33 took 1190s; 883 matches, 0 new this run
   Morgan Stanley: 1 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Multiplier: 12 jobs
   Nasdaq: 0 jobs
-  Navi: 22 jobs
+  Navi: 23 jobs
   NetApp: 11 jobs
   Neysa: 0 jobs
   Nike: 0 jobs
@@ -89,7 +89,7 @@ Run 2026-12-30 04:33 took 1190s; 883 matches, 0 new this run
   Pocket FM: 0 jobs
   Postman: 1 jobs
   Qualcomm: 16 jobs
-  Razorpay: 11 jobs
+  Razorpay: 8 jobs
   Refyne: 0 jobs
   Remote: 0 jobs
   Rippling: 0 jobs (kept from earlier)  ERROR ValueError: no JSON from https://ats.rippling.com/api/v2/board/rippling/jobs?page=0&pageSize=100: '<!DOCTYPE html><html lang="en-US"><head><title>Just a moment'
@@ -109,12 +109,12 @@ Run 2026-12-30 04:33 took 1190s; 883 matches, 0 new this run
   SpotDraft: 2 jobs
   Sprinklr: 0 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Squarepoint: 0 jobs
-  Standard Chartered: 10 jobs
+  Standard Chartered: 8 jobs
   State Street: 14 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Stripe: 5 jobs
   Swiggy: 8 jobs
   Target: 6 jobs
-  Tesco: 18 jobs
+  Tesco: 21 jobs
   Tide India: 1 jobs
   TrueFoundry: 0 jobs
   Twilio: 0 jobs
