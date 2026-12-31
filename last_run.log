@@ -1,4 +1,4 @@
-Run 2026-12-31 04:41 took 1013s; 878 matches, 6 new this run
+Run 2026-12-31 14:01 took 1253s; 868 matches, 7 new this run
   AQR: 3 jobs
   Acko: 8 jobs
   Adobe: 4 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
@@ -41,9 +41,9 @@ Run 2026-12-31 04:41 took 1013s; 878 matches, 6 new this run
   Fidelity: 0 jobs
   Freshworks: 0 jobs
   Goldman Sachs: 39 jobs
-  Google: 33 jobs
+  Google: 32 jobs
   Groww: 2 jobs
-  HSBC: 2 jobs
+  HSBC: 3 jobs
   HUL / Unilever: 0 jobs
   Hevo Data: 6 jobs
   HighRadius: 2 jobs
@@ -51,7 +51,7 @@ Run 2026-12-31 04:41 took 1013s; 878 matches, 6 new this run
   Intel: 0 jobs
   Intuit: 2 jobs
   Invesco: 5 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
-  JPMorgan Chase: 36 jobs
+  JPMorgan Chase: 27 jobs
   Jupiter: 2 jobs
   Juspay: 11 jobs
   Lattice: 0 jobs
@@ -88,7 +88,7 @@ Run 2026-12-31 04:41 took 1013s; 878 matches, 6 new this run
   Plum: 11 jobs
   Pocket FM: 0 jobs
   Postman: 1 jobs
-  Qualcomm: 16 jobs
+  Qualcomm: 14 jobs
   Razorpay: 7 jobs
   Refyne: 0 jobs
   Remote: 0 jobs
@@ -109,12 +109,12 @@ Run 2026-12-31 04:41 took 1013s; 878 matches, 6 new this run
   SpotDraft: 2 jobs
   Sprinklr: 0 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Squarepoint: 0 jobs
-  Standard Chartered: 10 jobs
+  Standard Chartered: 11 jobs
   State Street: 14 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Stripe: 5 jobs
   Swiggy: 8 jobs
   Target: 6 jobs
-  Tesco: 10 jobs
+  Tesco: 11 jobs
   Tide India: 1 jobs
   TrueFoundry: 0 jobs
   Twilio: 0 jobs
@@ -126,6 +126,6 @@ Run 2026-12-31 04:41 took 1013s; 878 matches, 6 new this run
   Workato: 0 jobs
   Workday: 0 jobs
   WorldQuant: 0 jobs
-  Zenoti: 12 jobs
+  Zenoti: 11 jobs
   Zscaler: 1 jobs
   ixigo: 0 jobs
