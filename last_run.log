@@ -1,10 +1,10 @@
-Run 2026-12-30 23:27 took 1279s; 881 matches, 2 new this run
+Run 2026-12-31 04:41 took 1013s; 878 matches, 6 new this run
   AQR: 3 jobs
   Acko: 8 jobs
   Adobe: 4 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Agoda: 0 jobs
   Airbnb: 0 jobs
-  Amazon: 331 jobs
+  Amazon: 336 jobs
   American Express: 1 jobs
   Apple: 9 jobs
   Arcesium: 8 jobs
@@ -109,12 +109,12 @@ Run 2026-12-30 23:27 took 1279s; 881 matches, 2 new this run
   SpotDraft: 2 jobs
   Sprinklr: 0 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Squarepoint: 0 jobs
-  Standard Chartered: 8 jobs
+  Standard Chartered: 10 jobs
   State Street: 14 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Stripe: 5 jobs
   Swiggy: 8 jobs
   Target: 6 jobs
-  Tesco: 20 jobs
+  Tesco: 10 jobs
   Tide India: 1 jobs
   TrueFoundry: 0 jobs
   Twilio: 0 jobs

@@ -992,21 +992,21 @@
   },
   {
    "company": "Razorpay",
-   "id": "Razorpay:4749337005",
-   "title": "Senior Product Manager",
-   "location": "Bengaluru",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005",
-   "posted": "2026-11-09",
-   "closes": "",
-   "years": 2
-  },
-  {
-   "company": "Razorpay",
    "id": "Razorpay:4749341005",
    "title": "Senior Product Manager",
    "location": "Bengaluru",
    "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749341005",
    "posted": "2026-11-10",
+   "closes": "",
+   "years": 2
+  },
+  {
+   "company": "Razorpay",
+   "id": "Razorpay:4749337005",
+   "title": "Senior Product Manager",
+   "location": "Bengaluru",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005",
+   "posted": "2026-11-09",
    "closes": "",
    "years": 2
   },
@@ -1352,16 +1352,6 @@
   },
   {
    "company": "HighRadius",
-   "id": "HighRadius:8226402003",
-   "title": "Project Manager",
-   "location": "Hyderabad, Telangana, India",
-   "url": "https://www.highradius.com/about/careers-list/?gh_jid=8226402003",
-   "posted": "2026-12-07",
-   "closes": "",
-   "years": 2
-  },
-  {
-   "company": "HighRadius",
    "id": "HighRadius:8042806003",
    "title": "Project Manager",
    "location": "Hyderabad, Telangana, India",
@@ -1369,6 +1359,16 @@
    "posted": "2026-12-07",
    "closes": "",
    "years": 4
+  },
+  {
+   "company": "HighRadius",
+   "id": "HighRadius:8226402003",
+   "title": "Project Manager",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://www.highradius.com/about/careers-list/?gh_jid=8226402003",
+   "posted": "2026-12-07",
+   "closes": "",
+   "years": 2
   },
   {
    "company": "Zenoti",
@@ -3132,16 +3132,6 @@
   },
   {
    "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210816565",
-   "title": "Associate, Internal and Corporate Communications, India Corporate Centers",
-   "location": "Bengaluru, Karnataka, India, Mumbai, Maharashtra, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816565",
-   "posted": "2026-12-16",
-   "closes": "",
-   "years": 6
-  },
-  {
-   "company": "JPMorgan Chase",
    "id": "JPMorgan Chase:210783028",
    "title": "Data Management Associate Senior",
    "location": "Bengaluru, Karnataka, India",
@@ -3169,6 +3159,16 @@
    "posted": "2026-12-22",
    "closes": "",
    "years": 5
+  },
+  {
+   "company": "JPMorgan Chase",
+   "id": "JPMorgan Chase:210816565",
+   "title": "Associate, Internal and Corporate Communications, India Corporate Centers",
+   "location": "Bengaluru, Karnataka, India, Mumbai, Maharashtra, India",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210816565",
+   "posted": "2026-12-16",
+   "closes": "",
+   "years": 6
   },
   {
    "company": "JPMorgan Chase",
@@ -3352,16 +3352,6 @@
   },
   {
    "company": "JPMorgan Chase",
-   "id": "JPMorgan Chase:210815162",
-   "title": "Operational Risk Controller Associate",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815162",
-   "posted": "2026-12-16",
-   "closes": "",
-   "years": 2
-  },
-  {
-   "company": "JPMorgan Chase",
    "id": "JPMorgan Chase:210793061",
    "title": "Quant Analytics Associate",
    "location": "Bengaluru, Karnataka, India",
@@ -3369,6 +3359,16 @@
    "posted": "2026-12-18",
    "closes": "",
    "years": 3
+  },
+  {
+   "company": "JPMorgan Chase",
+   "id": "JPMorgan Chase:210815162",
+   "title": "Operational Risk Controller Associate",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210815162",
+   "posted": "2026-12-16",
+   "closes": "",
+   "years": 2
   },
   {
    "company": "JPMorgan Chase",
@@ -3562,21 +3562,21 @@
   },
   {
    "company": "Qualcomm",
-   "id": "Qualcomm:446721309713",
-   "title": "Senior Android SW Product Manager",
-   "location": "Hyderabad, Telang\u0101na, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721309713",
-   "posted": "2026-12-10",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Qualcomm",
    "id": "Qualcomm:446721996687",
    "title": "Staff Product Manager - Smartphones and AI",
    "location": "Hyderabad, Telang\u0101na, India",
    "url": "https://careers.qualcomm.com/careers/job/446721996687",
    "posted": "2026-11-12",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Qualcomm",
+   "id": "Qualcomm:446721309713",
+   "title": "Senior Android SW Product Manager",
+   "location": "Hyderabad, Telang\u0101na, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721309713",
+   "posted": "2026-12-10",
    "closes": "",
    "years": null
   },
@@ -3592,21 +3592,21 @@
   },
   {
    "company": "Qualcomm",
-   "id": "Qualcomm:446722808094",
-   "title": "Senior Project Manager : OSTT Programs & Operations",
-   "location": "Hyderabad, Telang\u0101na, India",
-   "url": "https://careers.qualcomm.com/careers/job/446722808094",
-   "posted": "2026-12-21",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Qualcomm",
    "id": "Qualcomm:446722026789",
    "title": "Program Manager, Senior - Linux, Android & Open Source",
    "location": "Hyderabad, Telang\u0101na, India",
    "url": "https://careers.qualcomm.com/careers/job/446722026789",
    "posted": "2026-11-24",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Qualcomm",
+   "id": "Qualcomm:446722808094",
+   "title": "Senior Project Manager : OSTT Programs & Operations",
+   "location": "Hyderabad, Telang\u0101na, India",
+   "url": "https://careers.qualcomm.com/careers/job/446722808094",
+   "posted": "2026-12-21",
    "closes": "",
    "years": null
   },
@@ -3662,16 +3662,6 @@
   },
   {
    "company": "NetApp",
-   "id": "NetApp:46306290",
-   "title": "Staff Product Manager",
-   "location": "Bangalore, India Office (BANGALORE)",
-   "url": "https://netapp.eightfold.ai/careers/job/46306290",
-   "posted": "2026-12-22",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "NetApp",
    "id": "NetApp:44190485",
    "title": "Sales Ops Program Mgr",
    "location": "Bangalore, India Office (BANGALORE)",
@@ -3712,16 +3702,6 @@
   },
   {
    "company": "NetApp",
-   "id": "NetApp:45001130",
-   "title": "Sales Ops Program Mgr( Power BI & SQL)",
-   "location": "Bangalore, India Office (BANGALORE)",
-   "url": "https://netapp.eightfold.ai/careers/job/45001130",
-   "posted": "2026-10-16",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "NetApp",
    "id": "NetApp:45624884",
    "title": "Business Analyst",
    "location": "Bangalore, India Office (BANGALORE)",
@@ -3732,11 +3712,11 @@
   },
   {
    "company": "NetApp",
-   "id": "NetApp:45453530",
-   "title": "NGS Program Manager",
+   "id": "NetApp:45001130",
+   "title": "Sales Ops Program Mgr( Power BI & SQL)",
    "location": "Bangalore, India Office (BANGALORE)",
-   "url": "https://netapp.eightfold.ai/careers/job/45453530",
-   "posted": "2026-11-10",
+   "url": "https://netapp.eightfold.ai/careers/job/45001130",
+   "posted": "2026-10-16",
    "closes": "",
    "years": null
   },
@@ -3752,21 +3732,41 @@
   },
   {
    "company": "NetApp",
-   "id": "NetApp:45431217",
-   "title": "Finance Business Analyst",
-   "location": "Bangalore, India Office (BANGALORE)",
-   "url": "https://netapp.eightfold.ai/careers/job/45431217",
-   "posted": "2026-11-09",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "NetApp",
    "id": "NetApp:45746557",
    "title": "Sales Ops Program Mgr",
    "location": "Bangalore, India Office (BANGALORE)",
    "url": "https://netapp.eightfold.ai/careers/job/45746557",
    "posted": "2026-11-25",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "NetApp",
+   "id": "NetApp:46306290",
+   "title": "Staff Product Manager",
+   "location": "Bangalore, India Office (BANGALORE)",
+   "url": "https://netapp.eightfold.ai/careers/job/46306290",
+   "posted": "2026-12-22",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "NetApp",
+   "id": "NetApp:45453530",
+   "title": "NGS Program Manager",
+   "location": "Bangalore, India Office (BANGALORE)",
+   "url": "https://netapp.eightfold.ai/careers/job/45453530",
+   "posted": "2026-11-10",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "NetApp",
+   "id": "NetApp:45431217",
+   "title": "Finance Business Analyst",
+   "location": "Bangalore, India Office (BANGALORE)",
+   "url": "https://netapp.eightfold.ai/careers/job/45431217",
+   "posted": "2026-11-09",
    "closes": "",
    "years": null
   },
@@ -3912,16 +3912,6 @@
   },
   {
    "company": "Standard Chartered",
-   "id": "Standard Chartered:65833",
-   "title": "Associate Lead, IRRBB Reporting",
-   "location": "Bangalore, IND ",
-   "url": "https://jobs.standardchartered.com/job/Associate-Lead%2C-IRRBB-Reporting/65833-en_GB",
-   "posted": "2026-12-01",
-   "closes": "2027-01-07",
-   "years": null
-  },
-  {
-   "company": "Standard Chartered",
    "id": "Standard Chartered:66677",
    "title": "AI Ops Model Observability and Evaluation",
    "location": "Bangalore, IND ",
@@ -3932,12 +3922,42 @@
   },
   {
    "company": "Standard Chartered",
+   "id": "Standard Chartered:64511",
+   "title": "Associate Manager, Group Capital Reporting",
+   "location": "Bangalore, IND ",
+   "url": "https://jobs.standardchartered.com/job/Associate-Manager%2C-Group-Capital-Reporting/64511-en_GB",
+   "posted": "2026-12-17",
+   "closes": "2027-01-07",
+   "years": null
+  },
+  {
+   "company": "Standard Chartered",
+   "id": "Standard Chartered:65833",
+   "title": "Associate Lead, IRRBB Reporting",
+   "location": "Bangalore, IND ",
+   "url": "https://jobs.standardchartered.com/job/Associate-Lead%2C-IRRBB-Reporting/65833-en_GB",
+   "posted": "2026-12-01",
+   "closes": "2027-01-07",
+   "years": null
+  },
+  {
+   "company": "Standard Chartered",
    "id": "Standard Chartered:65618",
    "title": "Process Lead - Market Ops Reference Data",
    "location": "Bangalore, IND ",
    "url": "https://jobs.standardchartered.com/job/Process-Lead-Market-Ops-Reference-Data/65618-en_GB",
    "posted": "2026-12-17",
    "closes": "2027-01-10",
+   "years": null
+  },
+  {
+   "company": "Standard Chartered",
+   "id": "Standard Chartered:68155",
+   "title": "Manager, OTCR, Risk Reporting",
+   "location": "Bangalore, IND ",
+   "url": "https://jobs.standardchartered.com/job/Manager%2C-OTCR%2C-Risk-Reporting/68155-en_GB",
+   "posted": "2026-12-15",
+   "closes": "2026-12-31",
    "years": null
   },
   {
@@ -4562,6 +4582,56 @@
   },
   {
    "company": "Amazon",
+   "id": "Amazon:10639796",
+   "title": "Visual Design Associate, Global Shared Services - Prime Video",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10639796/visual-design-associate-global-shared-services-prime-video",
+   "posted": "2026-12-31",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Amazon",
+   "id": "Amazon:10639797",
+   "title": "Visual Design Associate, Global Shared Services - Prime Video",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10639797/visual-design-associate-global-shared-services-prime-video",
+   "posted": "2026-12-31",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Amazon",
+   "id": "Amazon:10639798",
+   "title": "Visual Design Associate, Global Shared Services - Prime Video",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10639798/visual-design-associate-global-shared-services-prime-video",
+   "posted": "2026-12-31",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Amazon",
+   "id": "Amazon:10639800",
+   "title": "Visual Design Associate, Global Shared Services - Prime Video",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10639800/visual-design-associate-global-shared-services-prime-video",
+   "posted": "2026-12-31",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Amazon",
+   "id": "Amazon:10639801",
+   "title": "Visual Design Associate, Global Shared Services - Prime Video",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10639801/visual-design-associate-global-shared-services-prime-video",
+   "posted": "2026-12-31",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Amazon",
    "id": "Amazon:10633150",
    "title": "Program Manager II,IN Relay Ops, APEX IN Relay Operations",
    "location": "Hyderabad, Telangana, IND",
@@ -4639,6 +4709,16 @@
    "posted": "2026-12-29",
    "closes": "",
    "years": 3
+  },
+  {
+   "company": "Amazon",
+   "id": "Amazon:10639802",
+   "title": "Visual Design Associate, Global Shared Services - Prime Video",
+   "location": "Bengaluru, Karnataka, IND",
+   "url": "https://www.amazon.jobs/en/jobs/10639802/visual-design-associate-global-shared-services-prime-video",
+   "posted": "2026-12-31",
+   "closes": "",
+   "years": null
   },
   {
    "company": "Amazon",
@@ -7791,16 +7871,6 @@
    "years": 1
   },
   {
-   "company": "Amazon",
-   "id": "Amazon:3152447",
-   "title": "Risk Manager I, Relay Product Excellence",
-   "location": "Bengaluru, Karnataka, IND",
-   "url": "https://www.amazon.jobs/en/jobs/3152447/risk-manager-i-relay-product-excellence",
-   "posted": "2026-01-05",
-   "closes": "",
-   "years": 2
-  },
-  {
    "company": "Goldman Sachs",
    "id": "Goldman Sachs:c7c9d153-ec79-4659-bf68-5f73029500b6",
    "title": "AWM Public - Client Solution Group (CSG) Management & Strategy - Associate - Bengaluru",
@@ -7902,6 +7972,16 @@
   },
   {
    "company": "Goldman Sachs",
+   "id": "Goldman Sachs:190414_GS_MID_CAREER",
+   "title": "Asset & Wealth Management - SMA Ops Reconciliations - Associate - Hyderabad",
+   "location": "Hyderabad",
+   "url": "https://higher.gs.com/roles/190414",
+   "posted": "",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Goldman Sachs",
    "id": "Goldman Sachs:187231_GS_MID_CAREER",
    "title": "Global Banking & Markets Operations - Reg Reporting - Associate - Bengaluru",
    "location": "Bengaluru",
@@ -7926,16 +8006,6 @@
    "title": "Controllers - AWM Public Fund Accounting - Associate - Hyderabad",
    "location": "Hyderabad",
    "url": "https://higher.gs.com/roles/180909",
-   "posted": "",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Goldman Sachs",
-   "id": "Goldman Sachs:190414_GS_MID_CAREER",
-   "title": "Asset & Wealth Management - SMA Ops Reconciliations - Associate - Hyderabad",
-   "location": "Hyderabad",
-   "url": "https://higher.gs.com/roles/190414",
    "posted": "",
    "closes": "",
    "years": null
@@ -7992,16 +8062,6 @@
   },
   {
    "company": "Goldman Sachs",
-   "id": "Goldman Sachs:191098_GS_MID_CAREER",
-   "title": "Global Banking & Markets - Loan Management & Due Diligence - Associate - Bengaluru",
-   "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/191098",
-   "posted": "",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Goldman Sachs",
    "id": "Goldman Sachs:188886_GS_MID_CAREER",
    "title": "Asset & Wealth Management-AM Alts Pvt Loan Data Quality-Associate-Bengaluru",
    "location": "Bengaluru",
@@ -8026,6 +8086,26 @@
    "title": "Asset & Wealth Management - -Retail SMA Oversight - Associate - Hyderabad",
    "location": "Hyderabad",
    "url": "https://higher.gs.com/roles/188893",
+   "posted": "",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Goldman Sachs",
+   "id": "Goldman Sachs:190880_GS_MID_CAREER",
+   "title": "Controllers-Bengaluru-Associate-Funding Product Control",
+   "location": "Bengaluru",
+   "url": "https://higher.gs.com/roles/190880",
+   "posted": "",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Goldman Sachs",
+   "id": "Goldman Sachs:188008_GS_MID_CAREER",
+   "title": "Corporate Planning & Management - Support Operations Lead - Customer Experience - Associate - Bengaluru",
+   "location": "Bengaluru",
+   "url": "https://higher.gs.com/roles/188008",
    "posted": "",
    "closes": "",
    "years": null
@@ -8082,16 +8162,6 @@
   },
   {
    "company": "Goldman Sachs",
-   "id": "Goldman Sachs:188008_GS_MID_CAREER",
-   "title": "Corporate Planning & Management - Support Operations Lead - Customer Experience - Associate - Bengaluru",
-   "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/188008",
-   "posted": "",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Goldman Sachs",
    "id": "Goldman Sachs:191836_GS_MID_CAREER",
    "title": "Corporate Planning & Management \u2013 Global Procurement \u2013 Associate, Third-Party Continuous Monitoring Operations & Threat Analyst",
    "location": "Bengaluru",
@@ -8142,16 +8212,6 @@
   },
   {
    "company": "Goldman Sachs",
-   "id": "Goldman Sachs:190880_GS_MID_CAREER",
-   "title": "Controllers-Bengaluru-Associate-Funding Product Control",
-   "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/190880",
-   "posted": "",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Goldman Sachs",
    "id": "Goldman Sachs:190228_GS_MID_CAREER",
    "title": "Asset & Wealth Management - Pwm Ops Billing - Senior Analyst - Bengaluru",
    "location": "Bengaluru",
@@ -8176,6 +8236,16 @@
    "title": "Corporate Planning & Management-Bengaluru-Analyst-Product Management",
    "location": "Bengaluru",
    "url": "https://higher.gs.com/roles/187140",
+   "posted": "",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Goldman Sachs",
+   "id": "Goldman Sachs:191098_GS_MID_CAREER",
+   "title": "Global Banking & Markets - Loan Management & Due Diligence - Associate - Bengaluru",
+   "location": "Bengaluru",
+   "url": "https://higher.gs.com/roles/191098",
    "posted": "",
    "closes": "",
    "years": null
@@ -8612,36 +8682,6 @@
   },
   {
    "company": "Tesco",
-   "id": "Tesco:222319",
-   "title": "Technical Programme Manager",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Technical-Programme-Manager/222319",
-   "posted": "2026-12-22",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Tesco",
-   "id": "Tesco:222557",
-   "title": "Lead-Risk&Compliance",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Lead-Risk-Compliance/222557",
-   "posted": "2026-12-14",
-   "closes": "",
-   "years": 6
-  },
-  {
-   "company": "Tesco",
-   "id": "Tesco:222558",
-   "title": "Lead-Risk&Compliance",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Lead-Risk-Compliance/222558",
-   "posted": "2026-12-24",
-   "closes": "",
-   "years": 6
-  },
-  {
-   "company": "Tesco",
    "id": "Tesco:223558",
    "title": "Senior Associate - Travel",
    "location": "Bengaluru, Karnataka, India",
@@ -8649,46 +8689,6 @@
    "posted": "2026-12-28",
    "closes": "",
    "years": 2
-  },
-  {
-   "company": "Tesco",
-   "id": "Tesco:223425",
-   "title": "Associate-Chat Support",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Associate-Chat-Support/223425",
-   "posted": "2026-12-29",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Tesco",
-   "id": "Tesco:223428",
-   "title": "Associate-Chat Support",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Associate-Chat-Support/223428",
-   "posted": "2026-12-29",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Tesco",
-   "id": "Tesco:223427",
-   "title": "Associate-Chat Support",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Associate-Chat-Support/223427",
-   "posted": "2026-12-29",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Tesco",
-   "id": "Tesco:223420",
-   "title": "Associate-Chat Support",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Associate-Chat-Support/223420",
-   "posted": "2026-12-29",
-   "closes": "",
-   "years": null
   },
   {
    "company": "Tesco",
@@ -8702,61 +8702,11 @@
   },
   {
    "company": "Tesco",
-   "id": "Tesco:223430",
-   "title": "Associate-Chat Support",
+   "id": "Tesco:222319",
+   "title": "Technical Programme Manager",
    "location": "Bengaluru, Karnataka, India",
-   "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Associate-Chat-Support/223430",
-   "posted": "2026-12-29",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Tesco",
-   "id": "Tesco:223434",
-   "title": "Senior Associate-Chat Support",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Senior-Associate-Chat-Support/223434",
-   "posted": "2026-12-29",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Tesco",
-   "id": "Tesco:211150",
-   "title": "Lead Technical Programme Manager",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Lead-Technical-Programme-Manager/211150",
-   "posted": "2026-11-06",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Tesco",
-   "id": "Tesco:223533",
-   "title": "Associate-Accounts Payables (P2P)",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Associate-Accounts-Payables/223533",
+   "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Technical-Programme-Manager/222319",
    "posted": "2026-12-22",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Tesco",
-   "id": "Tesco:218928",
-   "title": "Technical Programme Manager Tagetik SaaS Platform",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Technical-Programme-Manager-Tagetik-SaaS-Platform/218928",
-   "posted": "2026-11-06",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Tesco",
-   "id": "Tesco:222184",
-   "title": "Senior Associate-Chat Support",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Senior-Associate-Chat-Support/222184",
-   "posted": "2026-12-30",
    "closes": "",
    "years": null
   },
@@ -8772,31 +8722,11 @@
   },
   {
    "company": "Tesco",
-   "id": "Tesco:218339",
-   "title": "Lead Technical Programme Manager",
+   "id": "Tesco:222184",
+   "title": "Senior Associate-Chat Support",
    "location": "Bengaluru, Karnataka, India",
-   "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Lead-Technical-Programme-Manager/218339",
-   "posted": "2026-11-18",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Tesco",
-   "id": "Tesco:187506",
-   "title": "Cyber Risk and Assurance Manager",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Cyber-Risk-and-Assurance-Manager/187506",
-   "posted": "2026-06-04",
-   "closes": "",
-   "years": 7
-  },
-  {
-   "company": "Tesco",
-   "id": "Tesco:222125",
-   "title": "Associate-Colleague Help",
-   "location": "Bengaluru, Karnataka, India",
-   "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Associate-Colleague-Help/222125",
-   "posted": "2026-12-29",
+   "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Senior-Associate-Chat-Support/222184",
+   "posted": "2026-12-30",
    "closes": "",
    "years": null
   },
@@ -8809,6 +8739,46 @@
    "posted": "2026-12-22",
    "closes": "",
    "years": null
+  },
+  {
+   "company": "Tesco",
+   "id": "Tesco:218339",
+   "title": "Lead Technical Programme Manager",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Lead-Technical-Programme-Manager/218339",
+   "posted": "2026-11-18",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Tesco",
+   "id": "Tesco:218928",
+   "title": "Technical Programme Manager Tagetik SaaS Platform",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Technical-Programme-Manager-Tagetik-SaaS-Platform/218928",
+   "posted": "2026-11-06",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Tesco",
+   "id": "Tesco:211150",
+   "title": "Lead Technical Programme Manager",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Lead-Technical-Programme-Manager/211150",
+   "posted": "2026-11-06",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Tesco",
+   "id": "Tesco:187506",
+   "title": "Cyber Risk and Assurance Manager",
+   "location": "Bengaluru, Karnataka, India",
+   "url": "https://careers.tesco.com/en_GB/careers/JobDetail/Cyber-Risk-and-Assurance-Manager/187506",
+   "posted": "2026-06-04",
+   "closes": "",
+   "years": 7
   }
  ],
  "status": {
@@ -9273,7 +9243,7 @@
    null
   ],
   "Standard Chartered": [
-   8,
+   10,
    null
   ],
   "Juspay": [
@@ -9313,7 +9283,7 @@
    null
   ],
   "Amazon": [
-   331,
+   336,
    null
   ],
   "Goldman Sachs": [
@@ -9329,13 +9299,17 @@
    null
   ],
   "Tesco": [
-   20,
+   10,
    null
   ]
  },
  "latest": [
-  "Plum:71898",
-  "Amazon:10639287"
+  "Amazon:10639796",
+  "Amazon:10639797",
+  "Amazon:10639798",
+  "Amazon:10639800",
+  "Amazon:10639801",
+  "Amazon:10639802"
  ],
- "latest_at": "30 Dec, 11:27 PM"
+ "latest_at": "31 Dec, 04:41 AM"
 }
