@@ -992,6 +992,16 @@
   },
   {
    "company": "Razorpay",
+   "id": "Razorpay:4694507005",
+   "title": "Senior Product Manager",
+   "location": "Bengaluru",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694507005",
+   "posted": "2026-05-18",
+   "closes": "",
+   "years": 2
+  },
+  {
+   "company": "Razorpay",
    "id": "Razorpay:4749341005",
    "title": "Senior Product Manager",
    "location": "Bengaluru",
@@ -1007,16 +1017,6 @@
    "location": "Bengaluru",
    "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4749337005",
    "posted": "2026-11-09",
-   "closes": "",
-   "years": 2
-  },
-  {
-   "company": "Razorpay",
-   "id": "Razorpay:4694507005",
-   "title": "Senior Product Manager",
-   "location": "Bengaluru",
-   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694507005",
-   "posted": "2026-05-18",
    "closes": "",
    "years": 2
   },
@@ -1342,16 +1342,6 @@
   },
   {
    "company": "HighRadius",
-   "id": "HighRadius:8226402003",
-   "title": "Project Manager",
-   "location": "Hyderabad, Telangana, India",
-   "url": "https://www.highradius.com/about/careers-list/?gh_jid=8226402003",
-   "posted": "2026-12-07",
-   "closes": "",
-   "years": 2
-  },
-  {
-   "company": "HighRadius",
    "id": "HighRadius:8042806003",
    "title": "Project Manager",
    "location": "Hyderabad, Telangana, India",
@@ -1359,6 +1349,16 @@
    "posted": "2026-12-07",
    "closes": "",
    "years": 4
+  },
+  {
+   "company": "HighRadius",
+   "id": "HighRadius:8226402003",
+   "title": "Project Manager",
+   "location": "Hyderabad, Telangana, India",
+   "url": "https://www.highradius.com/about/careers-list/?gh_jid=8226402003",
+   "posted": "2026-12-07",
+   "closes": "",
+   "years": 2
   },
   {
    "company": "Zenoti",
@@ -3312,21 +3312,21 @@
   },
   {
    "company": "Microsoft",
-   "id": "Microsoft:1970393557075027",
-   "title": "Senior Product Manager",
-   "location": "India, Karnataka, Bangalore",
-   "url": "https://apply.careers.microsoft.com/careers/job/1970393557075027",
-   "posted": "2026-11-20",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Microsoft",
    "id": "Microsoft:1970393557135771",
    "title": "Sr Product Manager",
    "location": "India, Karnataka, Bangalore",
    "url": "https://apply.careers.microsoft.com/careers/job/1970393557135771",
    "posted": "2026-12-18",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Microsoft",
+   "id": "Microsoft:1970393557075027",
+   "title": "Senior Product Manager",
+   "location": "India, Karnataka, Bangalore",
+   "url": "https://apply.careers.microsoft.com/careers/job/1970393557075027",
+   "posted": "2026-11-20",
    "closes": "",
    "years": null
   },
@@ -3432,21 +3432,21 @@
   },
   {
    "company": "Qualcomm",
-   "id": "Qualcomm:446721996687",
-   "title": "Staff Product Manager - Smartphones and AI",
-   "location": "Hyderabad, Telang\u0101na, India",
-   "url": "https://careers.qualcomm.com/careers/job/446721996687",
-   "posted": "2026-11-12",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Qualcomm",
    "id": "Qualcomm:446721309713",
    "title": "Senior Android SW Product Manager",
    "location": "Hyderabad, Telang\u0101na, India",
    "url": "https://careers.qualcomm.com/careers/job/446721309713",
    "posted": "2026-12-10",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Qualcomm",
+   "id": "Qualcomm:446721996687",
+   "title": "Staff Product Manager - Smartphones and AI",
+   "location": "Hyderabad, Telang\u0101na, India",
+   "url": "https://careers.qualcomm.com/careers/job/446721996687",
+   "posted": "2026-11-12",
    "closes": "",
    "years": null
   },
@@ -3512,16 +3512,6 @@
   },
   {
    "company": "HSBC",
-   "id": "HSBC:563774612804921",
-   "title": "Analyst- Credit Risk",
-   "location": "Bangalore, Karnataka, India",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612804921",
-   "posted": "2026-12-10",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "HSBC",
    "id": "HSBC:563774612942034",
    "title": "Senior Associate, Employee Workplace Solutions, MSF",
    "location": "Bangalore, Karnataka, India",
@@ -3532,21 +3522,11 @@
   },
   {
    "company": "HSBC",
-   "id": "HSBC:563774612620603",
-   "title": "Fixed Income Product Specialist",
+   "id": "HSBC:563774612804921",
+   "title": "Analyst- Credit Risk",
    "location": "Bangalore, Karnataka, India",
-   "url": "https://portal.careers.hsbc.com/careers/job/563774612620603",
-   "posted": "2026-11-11",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "NetApp",
-   "id": "NetApp:46306290",
-   "title": "Staff Product Manager",
-   "location": "Bangalore, India Office (BANGALORE)",
-   "url": "https://netapp.eightfold.ai/careers/job/46306290",
-   "posted": "2026-12-22",
+   "url": "https://portal.careers.hsbc.com/careers/job/563774612804921",
+   "posted": "2026-12-10",
    "closes": "",
    "years": null
   },
@@ -3562,61 +3542,11 @@
   },
   {
    "company": "NetApp",
-   "id": "NetApp:45624884",
-   "title": "Business Analyst",
-   "location": "Bangalore, India Office (BANGALORE)",
-   "url": "https://netapp.eightfold.ai/careers/job/45624884",
-   "posted": "2026-11-19",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "NetApp",
-   "id": "NetApp:45431217",
-   "title": "Finance Business Analyst",
-   "location": "Bangalore, India Office (BANGALORE)",
-   "url": "https://netapp.eightfold.ai/careers/job/45431217",
-   "posted": "2026-11-09",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "NetApp",
-   "id": "NetApp:45746557",
-   "title": "Sales Ops Program Mgr",
-   "location": "Bangalore, India Office (BANGALORE)",
-   "url": "https://netapp.eightfold.ai/careers/job/45746557",
-   "posted": "2026-11-25",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "NetApp",
    "id": "NetApp:44190485",
    "title": "Sales Ops Program Mgr",
    "location": "Bangalore, India Office (BANGALORE)",
    "url": "https://netapp.eightfold.ai/careers/job/44190485",
    "posted": "2026-08-27",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "NetApp",
-   "id": "NetApp:45001130",
-   "title": "Sales Ops Program Mgr( Power BI & SQL)",
-   "location": "Bangalore, India Office (BANGALORE)",
-   "url": "https://netapp.eightfold.ai/careers/job/45001130",
-   "posted": "2026-10-16",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "NetApp",
-   "id": "NetApp:41449545",
-   "title": "Corporate Strategy  Analyst",
-   "location": "Bangalore, India Office (BANGALORE)",
-   "url": "https://netapp.eightfold.ai/careers/job/41449545",
-   "posted": "2026-04-14",
    "closes": "",
    "years": null
   },
@@ -3647,6 +3577,66 @@
    "location": "Bangalore, India Office (BANGALORE)",
    "url": "https://netapp.eightfold.ai/careers/job/45804891",
    "posted": "2026-11-28",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "NetApp",
+   "id": "NetApp:45001130",
+   "title": "Sales Ops Program Mgr( Power BI & SQL)",
+   "location": "Bangalore, India Office (BANGALORE)",
+   "url": "https://netapp.eightfold.ai/careers/job/45001130",
+   "posted": "2026-10-16",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "NetApp",
+   "id": "NetApp:45624884",
+   "title": "Business Analyst",
+   "location": "Bangalore, India Office (BANGALORE)",
+   "url": "https://netapp.eightfold.ai/careers/job/45624884",
+   "posted": "2026-11-19",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "NetApp",
+   "id": "NetApp:41449545",
+   "title": "Corporate Strategy  Analyst",
+   "location": "Bangalore, India Office (BANGALORE)",
+   "url": "https://netapp.eightfold.ai/careers/job/41449545",
+   "posted": "2026-04-14",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "NetApp",
+   "id": "NetApp:45746557",
+   "title": "Sales Ops Program Mgr",
+   "location": "Bangalore, India Office (BANGALORE)",
+   "url": "https://netapp.eightfold.ai/careers/job/45746557",
+   "posted": "2026-11-25",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "NetApp",
+   "id": "NetApp:46306290",
+   "title": "Staff Product Manager",
+   "location": "Bangalore, India Office (BANGALORE)",
+   "url": "https://netapp.eightfold.ai/careers/job/46306290",
+   "posted": "2026-12-22",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "NetApp",
+   "id": "NetApp:45431217",
+   "title": "Finance Business Analyst",
+   "location": "Bangalore, India Office (BANGALORE)",
+   "url": "https://netapp.eightfold.ai/careers/job/45431217",
+   "posted": "2026-11-09",
    "closes": "",
    "years": null
   },
@@ -3788,6 +3778,36 @@
    "url": "https://jobs.standardchartered.com/job/Associate-Manager%2C-Risk-Review/67879-en_GB",
    "posted": "2026-12-22",
    "closes": "2027-01-30",
+   "years": null
+  },
+  {
+   "company": "Standard Chartered",
+   "id": "Standard Chartered:66677",
+   "title": "AI Ops Model Observability and Evaluation",
+   "location": "Bangalore, IND ",
+   "url": "https://jobs.standardchartered.com/job/AI-Ops-Model-Observability-and-Evaluation/66677-en_GB",
+   "posted": "2026-12-17",
+   "closes": "2027-01-17",
+   "years": null
+  },
+  {
+   "company": "Standard Chartered",
+   "id": "Standard Chartered:65618",
+   "title": "Process Lead - Market Ops Reference Data",
+   "location": "Bangalore, IND ",
+   "url": "https://jobs.standardchartered.com/job/Process-Lead-Market-Ops-Reference-Data/65618-en_GB",
+   "posted": "2026-12-17",
+   "closes": "2027-01-10",
+   "years": null
+  },
+  {
+   "company": "Standard Chartered",
+   "id": "Standard Chartered:65833",
+   "title": "Associate Lead, IRRBB Reporting",
+   "location": "Bangalore, IND ",
+   "url": "https://jobs.standardchartered.com/job/Associate-Lead%2C-IRRBB-Reporting/65833-en_GB",
+   "posted": "2026-12-01",
+   "closes": "2027-01-07",
    "years": null
   },
   {
@@ -7612,20 +7632,20 @@
   },
   {
    "company": "Goldman Sachs",
-   "id": "Goldman Sachs:188162_GS_MID_CAREER",
-   "title": "Tax Operations-New Bus & Tax Reg Compliance-Associate-Bengaluru",
+   "id": "Goldman Sachs:189668_GS_MID_CAREER",
+   "title": "Tax-Data Analytics & Reporting-Associate-Bengaluru",
    "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/188162",
+   "url": "https://higher.gs.com/roles/189668",
    "posted": "",
    "closes": "",
    "years": null
   },
   {
    "company": "Goldman Sachs",
-   "id": "Goldman Sachs:189668_GS_MID_CAREER",
-   "title": "Tax-Data Analytics & Reporting-Associate-Bengaluru",
+   "id": "Goldman Sachs:188162_GS_MID_CAREER",
+   "title": "Tax Operations-New Bus & Tax Reg Compliance-Associate-Bengaluru",
    "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/189668",
+   "url": "https://higher.gs.com/roles/188162",
    "posted": "",
    "closes": "",
    "years": null
@@ -7712,16 +7732,6 @@
   },
   {
    "company": "Goldman Sachs",
-   "id": "Goldman Sachs:189174_GS_MID_CAREER",
-   "title": "Asset & Wealth Management - Institutional Oversight Shared - Associate - Bengaluru",
-   "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/189174",
-   "posted": "",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Goldman Sachs",
    "id": "Goldman Sachs:189944_GS_MID_CAREER",
    "title": "Risk - Credit Risk - Associate - Bengaluru",
    "location": "Bengaluru",
@@ -7732,10 +7742,30 @@
   },
   {
    "company": "Goldman Sachs",
+   "id": "Goldman Sachs:189174_GS_MID_CAREER",
+   "title": "Asset & Wealth Management - Institutional Oversight Shared - Associate - Bengaluru",
+   "location": "Bengaluru",
+   "url": "https://higher.gs.com/roles/189174",
+   "posted": "",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Goldman Sachs",
    "id": "Goldman Sachs:187231_GS_MID_CAREER",
    "title": "Global Banking & Markets Operations - Reg Reporting - Associate - Bengaluru",
    "location": "Bengaluru",
    "url": "https://higher.gs.com/roles/187231",
+   "posted": "",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Goldman Sachs",
+   "id": "Goldman Sachs:180909_GS_MID_CAREER",
+   "title": "Controllers - AWM Public Fund Accounting - Associate - Hyderabad",
+   "location": "Hyderabad",
+   "url": "https://higher.gs.com/roles/180909",
    "posted": "",
    "closes": "",
    "years": null
@@ -7782,16 +7812,6 @@
   },
   {
    "company": "Goldman Sachs",
-   "id": "Goldman Sachs:180909_GS_MID_CAREER",
-   "title": "Controllers - AWM Public Fund Accounting - Associate - Hyderabad",
-   "location": "Hyderabad",
-   "url": "https://higher.gs.com/roles/180909",
-   "posted": "",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Goldman Sachs",
    "id": "Goldman Sachs:190227_GS_MID_CAREER",
    "title": "Asset & Wealth Management - Pwm Ops Billing - Associate - Bengaluru",
    "location": "Bengaluru",
@@ -7806,26 +7826,6 @@
    "title": "Asset & Wealth Management - -Retail SMA Oversight - Associate - Hyderabad",
    "location": "Hyderabad",
    "url": "https://higher.gs.com/roles/188893",
-   "posted": "",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Goldman Sachs",
-   "id": "Goldman Sachs:188886_GS_MID_CAREER",
-   "title": "Asset & Wealth Management-AM Alts Pvt Loan Data Quality-Associate-Bengaluru",
-   "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/188886",
-   "posted": "",
-   "closes": "",
-   "years": null
-  },
-  {
-   "company": "Goldman Sachs",
-   "id": "Goldman Sachs:188008_GS_MID_CAREER",
-   "title": "Corporate Planning & Management - Support Operations Lead - Customer Experience - Associate - Bengaluru",
-   "location": "Bengaluru",
-   "url": "https://higher.gs.com/roles/188008",
    "posted": "",
    "closes": "",
    "years": null
@@ -7876,6 +7876,26 @@
    "title": "Asset & Wealth Management - Pwm Ops Billing - Senior Associate - Bengaluru",
    "location": "Bengaluru",
    "url": "https://higher.gs.com/roles/190226",
+   "posted": "",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Goldman Sachs",
+   "id": "Goldman Sachs:188886_GS_MID_CAREER",
+   "title": "Asset & Wealth Management-AM Alts Pvt Loan Data Quality-Associate-Bengaluru",
+   "location": "Bengaluru",
+   "url": "https://higher.gs.com/roles/188886",
+   "posted": "",
+   "closes": "",
+   "years": null
+  },
+  {
+   "company": "Goldman Sachs",
+   "id": "Goldman Sachs:188008_GS_MID_CAREER",
+   "title": "Corporate Planning & Management - Support Operations Lead - Customer Experience - Associate - Bengaluru",
+   "location": "Bengaluru",
+   "url": "https://higher.gs.com/roles/188008",
    "posted": "",
    "closes": "",
    "years": null
@@ -8863,7 +8883,7 @@
    null
   ],
   "HSBC": [
-   3,
+   2,
    null
   ],
   "NetApp": [
@@ -8883,7 +8903,7 @@
    null
   ],
   "Standard Chartered": [
-   4,
+   7,
    null
   ],
   "Juspay": [
