@@ -1,10 +1,10 @@
-Run 2027-01-01 04:59 took 1110s; 845 matches, 1 new this run
+Run 2027-01-01 14:34 took 1366s; 842 matches, 1 new this run
   AQR: 3 jobs
   Acko: 8 jobs
   Adobe: 4 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Agoda: 0 jobs
   Airbnb: 0 jobs
-  Amazon: 334 jobs
+  Amazon: 332 jobs
   American Express: 1 jobs
   Apple: 9 jobs
   Arcesium: 8 jobs
@@ -26,7 +26,7 @@ Run 2027-01-01 04:59 took 1110s; 845 matches, 1 new this run
   CleverTap: 0 jobs
   Cloudflare: 0 jobs
   Cohesity: 1 jobs
-  Commvault: 1 jobs
+  Commvault: 0 jobs
   CrowdStrike: 0 jobs
   D. E. Shaw: 9 jobs
   Databricks: 2 jobs
@@ -51,7 +51,7 @@ Run 2027-01-01 04:59 took 1110s; 845 matches, 1 new this run
   Intel: 0 jobs
   Intuit: 2 jobs
   Invesco: 5 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
-  JPMorgan Chase: 28 jobs
+  JPMorgan Chase: 27 jobs
   Jupiter: 2 jobs
   Juspay: 11 jobs
   Lattice: 0 jobs
@@ -114,7 +114,7 @@ Run 2027-01-01 04:59 took 1110s; 845 matches, 1 new this run
   Stripe: 5 jobs
   Swiggy: 8 jobs
   Target: 6 jobs
-  Tesco: 5 jobs
+  Tesco: 6 jobs
   Tide India: 1 jobs
   TrueFoundry: 0 jobs
   Twilio: 0 jobs
