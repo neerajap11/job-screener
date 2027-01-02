@@ -1,4 +1,4 @@
-Run 2027-01-01 23:20 took 1185s; 844 matches, 0 new this run
+Run 2027-01-02 04:22 took 955s; 842 matches, 0 new this run
   AQR: 3 jobs
   Acko: 8 jobs
   Adobe: 4 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
@@ -109,7 +109,7 @@ Run 2027-01-01 23:20 took 1185s; 844 matches, 0 new this run
   SpotDraft: 2 jobs
   Sprinklr: 0 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Squarepoint: 0 jobs
-  Standard Chartered: 7 jobs
+  Standard Chartered: 5 jobs
   State Street: 14 jobs (kept from earlier)  ERROR ValueError: not fetched by the Mac yet
   Stripe: 5 jobs
   Swiggy: 8 jobs
